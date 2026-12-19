@@ -1,0 +1,19 @@
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets: keys live in Colab Secrets, never in the repo
+.env
+*.key
+secrets*.json
+
+# large run data (kept on Drive, not in git)
+hidden_*/
+*.npy
+*.npz
+*.pkl
+*.jsonl
+*.jsonl.gz
+bm25_*/
+dry_run/
