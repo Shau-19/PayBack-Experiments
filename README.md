@@ -2,7 +2,7 @@
 
 Code and executed notebooks for the paper **"Do Agent Failure Monitors Pay for Themselves? PAYBACK: a Break-Even Framework for Early Stopping in LLM Agents"**.
 
-The paper asks whether a monitor that stops or prunes failing LLM-agent attempts beats the best no-monitor policy at the same cost. Every notebook here was run on Google Colab, and each one is saved **with its outputs**, so the printed numbers and lock hashes can be checked without rerunning anything.
+The paper asks whether a monitor that stops or prunes failing LLM-agent attempts beats the best no-monitor policy at the same cost. Every notebook here was run on Google Colab, and each one is saved **with its outputs**, so the printed numbers and lock hashes can be checked without rerunning anything. The analysis notebooks (5 and 9) can also be re-run on a CPU from this repository alone; see [Re-running the analysis](#re-running-the-analysis).
 
 ## What is in this repository
 
@@ -10,6 +10,7 @@ The paper asks whether a monitor that stops or prunes failing LLM-agent attempts
 notebooks/   the nine notebooks behind the paper's numbers, in the order below
 code/        helper modules the notebooks import
 locks/       the pre-registration lock files (SHA-256 hashed before each test replay)
+data/        the per-run records and replay tables that notebooks 5 and 9 read (about 90 MB)
 results/     the tables written by the E2 and final notebooks
 ```
 
@@ -35,9 +36,42 @@ results/     the tables written by the E2 and final notebooks
 
 The other settings used the same code with a different `MODEL_KEY`. Their lock files are in `locks/`.
 
-**Post hoc analyses.** The last cells of notebooks 5 and 9 were added after all locks. They hold the dev-chosen frontier, the multiplicity corrections, the price-weighted cost regimes and the theory-versus-base-rate check, and the paper labels them post hoc.
+**Post hoc analyses.** The last cells of notebooks 5 and 9 were added after all locks, and the paper labels their results post hoc. Their titles number the points of a pre-submission review ("Major 1", "Major 2", ...); point 3 needed no new analysis, so there is no "Major 3" cell.
 
-## How to run
+| Notebook | Cell title starts with | What it adds | Paper |
+|---|---|---|---|
+| 5 | `Majors 1 + 2 for the six re-scored settings` | Dev-chosen frontier, corrected counts and smallest detectable gain for the re-scored settings | 6.4 |
+| 9 | `Major 1 check` | The locked frontier compared with a frontier chosen on dev tasks only | 3.4, 6.2 |
+| 9 | `Major 2` | Counts in every cost regime, uncorrected and with BH and Holm corrections; smallest detectable gain; 90% intervals for H2 and H5 | 3.7, 6.5 |
+| 9 | `Major 4` | Price-weighted costs (DeepSeek V4-Flash prices, and output at 5 times the input) | 3.5, 6.3 |
+| 9 | `f = share of a run's cost` | The share of a run's cost spent by each gate, per cost regime | 6.3 |
+| 9 | `Major 5` | Theory verdicts compared with the locked replay and with always guessing "does not pay" | 4.6 |
+
+**One change after the Colab run.** In notebook 9, the `f = share of a run's cost` cell uses `PRICES`, which the `Major 4` cell defines. The two cells are now in the order they were run, so "Run all" works. No code or output changed.
+
+## Re-running the analysis
+
+Notebooks 5 and 9 need only a CPU and the files in this repository. Each takes about a minute.
+
+```bash
+pip install numpy pandas scipy scikit-learn matplotlib jupyter
+W=$PWD/work; mkdir -p $W/e4 $W/e3 $W/final $W/e2
+
+# Notebook 9: Study 3 tables and figures, theory checks, post hoc analyses
+cp locks/e4_lock_*.json results/e4/*.json data/study3/compact_*.pkl data/study3/e4_replay_*.csv $W/e4/
+cp data/study3/manifest_e3_*.json $W/e3/
+AGENTFAIL_E4_DIR=$W/e4 AGENTFAIL_E3_DIR=$W/e3 AGENTFAIL_FINAL_OUT=$W/final AGENTFAIL_CODE=$PWD/code \
+  jupyter nbconvert --to notebook --execute notebooks/agentfail_final_synthesis.ipynb --output-dir $W
+
+# Notebook 5: the re-scored Week 1 and Week 2 settings
+cp data/e2/replays/*.csv $W/e2/    # optional: without them the notebook recomputes identical replays (about 2 min)
+AGENTFAIL_W1_DIR=$PWD/data/e2/week1 AGENTFAIL_W2_DIR=$PWD/data/e2/week2 AGENTFAIL_E2_OUT=$W/e2 AGENTFAIL_CODE=$PWD/code \
+  jupyter nbconvert --to notebook --execute notebooks/agentfail_e2_reanalysis.ipynb --output-dir $W
+```
+
+Notebook 9 first checks that the four lock hashes match the table below and that the saved replays reproduce every locked result (largest difference 0.00005). The CSV and LaTeX tables it writes to `work/final/` match `results/final/` byte for byte, and the tables notebook 5 writes to `work/e2/` match `results/e2/`.
+
+## Running the full pipeline on Colab
 
 1. Copy the files in `code/` to Google Drive under `agentfail/code/`. Every notebook reads its helpers from there.
 2. Open a notebook in Colab, set `DRY_RUN = False` (or `True` for a quick offline test), and run all cells. Each notebook installs what it needs in its setup cell and writes its outputs to `Drive/agentfail/<notebook folder>/`.
@@ -48,6 +82,12 @@ The other settings used the same code with a different `MODEL_KEY`. Their lock f
 
    No key is written in any notebook.
 4. Run in the order of the table. Notebooks 6 and 7 must finish before notebook 8 for the same setting, and notebook 8 must finish for all four settings before notebook 9.
+
+## Software versions
+
+The notebooks install their packages without pinned versions. The GPU runs (notebooks 1, 6 and 7) used vLLM in float16 on Colab T4, L4 and A100 GPUs in December 2026; the exact vLLM, PyTorch and Transformers versions were not recorded. As a check on the serving stack, each Study 3 setting compares the first generated token after a checkpoint and its log-probability, as logged by vLLM, with a Transformers re-computation: the token was the same in 100% of checks (4,618 to 4,800 per setting), with median log-probability differences of 1e-5 to 4e-5 (the `exactness` field of each manifest in `data/study3/`).
+
+The CPU re-run above was done on 19 December 2026 with Python 3.13, NumPy 2.5, pandas 3.0, SciPy 1.18, scikit-learn 1.9 and Matplotlib 3.11.
 
 ## Lock files
 
@@ -78,4 +118,4 @@ The data comes from public datasets and tools:
 - AgentGym's TextCraft environment at commit `3ef9235` and the AgentEval TextCraft test split (Hugging Face `AgentGym/AgentEval`).
 - nebius/SWE-agent-trajectories (CC-BY-4.0).
 
-The raw run files and hidden states (about 750 MB per Study 3 setting) are too large for this repository and are not included.
+`data/` holds the per-run records and replay tables that the analysis reads (see `data/README.md`). The raw run files (about 160–280 MB each) and the hidden states (about 750 MB per Study 3 setting) are too large for this repository and are not included; they are needed only to re-train the probes or redo the rollouts.

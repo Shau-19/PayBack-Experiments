@@ -1,0 +1,24 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "run_file": "runs/e3_qwen25_7b_ag_46db73.jsonl",
+ "hidden_dir": "hidden_e3_qwen25_7b_ag_46db73",
+ "tasks_sha": "69cb3d54c282",
+ "n_runs": 1600,
+ "success": 0.34,
+ "layers": [
+  7,
+  14,
+  20,
+  28
+ ],
+ "store_rounds": 10,
+ "exactness": {
+  "n": 4628,
+  "same_token": 1.0,
+  "median_abs_lp_diff": 9.417155524715781e-06,
+  "share_within_0.1": 0.9680207433016422
+ },
+ "hidden_mb": 746,
+ "run_sha256": "c89b8a3a2b2784bc8c7d174769692c84730597a8082e0edc83047bf6fc754444",
+ "run_lines": 1600
+}

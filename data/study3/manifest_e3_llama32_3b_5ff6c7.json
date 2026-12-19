@@ -1,0 +1,22 @@
+{
+ "model": "meta-llama/Llama-3.2-3B-Instruct",
+ "run_file": "runs/e3_llama32_3b_5ff6c7.jsonl",
+ "hidden_dir": "hidden_e3_llama32_3b_5ff6c7",
+ "tasks_sha": "d4d004d2cac1",
+ "n_runs": 1600,
+ "success": 0.211875,
+ "layers": [
+  7,
+  14,
+  20,
+  28
+ ],
+ "store_rounds": 10,
+ "exactness": {
+  "n": 4800,
+  "same_token": 1.0,
+  "median_abs_lp_diff": 1.0964839020743966e-05,
+  "share_within_0.1": 0.999375
+ },
+ "hidden_mb": 742
+}

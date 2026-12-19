@@ -13,7 +13,11 @@ hidden_*/
 *.npy
 *.npz
 *.pkl
+!data/**/*.pkl
 *.jsonl
 *.jsonl.gz
 bm25_*/
 dry_run/
+
+# outputs of re-running the analysis (see README)
+work/

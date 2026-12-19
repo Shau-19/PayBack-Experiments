@@ -9,4 +9,4 @@ Files as written by the notebooks on Google Drive, unchanged.
 | `e4/` | `agentfail_e4_probes_breakeven.ipynb` | Locked test results for the four Study 3 settings. Each file's `lock_hash` matches its lock in `locks/` |
 | `weeks/` | Week 1, 2 and 3 notebooks | Week 1 results, the Week 2 locked-replay results and the Week 3 live A/B result (its `pred_hash` matches the Week 3 lock) |
 
-Per-task replay tables (about 65 MB for E2, plus the E4 replays) and raw runs are not included because of their size.
+The per-task replay tables and per-run records that produce these files are in `data/`. The raw runs and hidden states are not included because of their size.
