@@ -1,0 +1,11 @@
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & model & tasks & runs & success & Ruan et al. & mixed tasks & all-fail tasks & failed at round limit & exactness (same token) & test tasks \\
+setting &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+Qwen-7B · ours & Qwen2.5-7B-Instruct & 100 & 1600 & 0.483000 & 0.748000 & 69 & 20 & 0.520000 & 1.000000 & 60 \\
+Llama-3B · ours & Llama-3.2-3B-Instruct & 100 & 1600 & 0.212000 & 0.630000 & 65 & 35 & 0.790000 & 1.000000 & 60 \\
+Qwen-7B · AgentGym & Qwen2.5-7B-Instruct & 100 & 1600 & 0.340000 & 0.748000 & 50 & 40 & 0.660000 & 1.000000 & 60 \\
+Llama-3B · AgentGym & Llama-3.2-3B-Instruct & 100 & 1600 & 0.249000 & 0.630000 & 53 & 47 & 0.750000 & 1.000000 & 60 \\
+\bottomrule
+\end{tabular}

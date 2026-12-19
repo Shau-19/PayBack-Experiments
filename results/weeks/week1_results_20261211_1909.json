@@ -1,0 +1,7131 @@
+{
+ "engine_check": {
+  "replay": 0.016600000000000392,
+  "theory": 0.015748877283061694
+ },
+ "auroc": {
+  "textcraft": {
+   "ptrue": {
+    "1": 0.523,
+    "2": 0.574,
+    "3": 0.569,
+    "5": 0.699,
+    "8": 0.711
+   },
+   "verbal": {
+    "1": 0.569,
+    "2": 0.583,
+    "3": 0.565,
+    "5": 0.7,
+    "8": 0.695
+   },
+   "trouble": {
+    "1": 0.526,
+    "2": 0.537,
+    "3": 0.583,
+    "5": 0.671,
+    "8": 0.753
+   }
+  },
+  "musique": {
+   "ptrue": {
+    "1": 0.502,
+    "2": 0.645,
+    "3": 0.636,
+    "5": 0.68,
+    "8": 0.622
+   },
+   "verbal": {
+    "1": 0.503,
+    "2": 0.57,
+    "3": 0.641,
+    "5": 0.693,
+    "8": 0.646
+   },
+   "trouble": {
+    "1": 0.5,
+    "2": 0.511,
+    "3": 0.538,
+    "5": 0.523,
+    "8": 0.524
+   }
+  }
+ },
+ "theory": [
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "ptrue",
+   "f": 0.55,
+   "alive": 1.0,
+   "AUROC": 0.523,
+   "prune_break_even": 0.76490234375,
+   "prune_pred_gain": -0.0226,
+   "abort_break_even": 0.78810546875,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "verbal",
+   "f": 0.55,
+   "alive": 1.0,
+   "AUROC": 0.569,
+   "prune_break_even": 0.7745703125000001,
+   "prune_pred_gain": -0.0176,
+   "abort_break_even": 0.8016406250000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "trouble",
+   "f": 0.55,
+   "alive": 1.0,
+   "AUROC": 0.526,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0204,
+   "abort_break_even": 0.6121484374999999,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "random",
+   "f": 0.55,
+   "alive": 1.0,
+   "AUROC": 0.5,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0238,
+   "abort_break_even": 0.6121484374999999,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "oracle",
+   "f": 0.55,
+   "alive": 1.0,
+   "AUROC": 0.999,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": 0.0109,
+   "abort_break_even": 0.6121484374999999,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "ptrue",
+   "f": 0.6,
+   "alive": 1.0,
+   "AUROC": 0.574,
+   "prune_break_even": 0.7861718750000001,
+   "prune_pred_gain": -0.0178,
+   "abort_break_even": 0.8035742187500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "verbal",
+   "f": 0.6,
+   "alive": 1.0,
+   "AUROC": 0.583,
+   "prune_break_even": 0.79583984375,
+   "prune_pred_gain": -0.0174,
+   "abort_break_even": 0.817109375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "trouble",
+   "f": 0.6,
+   "alive": 1.0,
+   "AUROC": 0.537,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0204,
+   "abort_break_even": 0.62375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "random",
+   "f": 0.6,
+   "alive": 1.0,
+   "AUROC": 0.5,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0252,
+   "abort_break_even": 0.62375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "oracle",
+   "f": 0.6,
+   "alive": 1.0,
+   "AUROC": 0.999,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": 0.0095,
+   "abort_break_even": 0.62375,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "ptrue",
+   "f": 0.62,
+   "alive": 0.94,
+   "AUROC": 0.569,
+   "prune_break_even": 0.79583984375,
+   "prune_pred_gain": -0.019,
+   "abort_break_even": 0.81130859375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "verbal",
+   "f": 0.62,
+   "alive": 0.94,
+   "AUROC": 0.565,
+   "prune_break_even": 0.8074414062500002,
+   "prune_pred_gain": -0.02,
+   "abort_break_even": 0.8248437500000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "trouble",
+   "f": 0.62,
+   "alive": 0.94,
+   "AUROC": 0.583,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": -0.0157,
+   "abort_break_even": 0.6295507812500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "random",
+   "f": 0.62,
+   "alive": 0.94,
+   "AUROC": 0.5,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": -0.0257,
+   "abort_break_even": 0.6295507812500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "oracle",
+   "f": 0.62,
+   "alive": 0.94,
+   "AUROC": 0.999,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": 0.009,
+   "abort_break_even": 0.6295507812500001,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "ptrue",
+   "f": 0.57,
+   "alive": 0.73,
+   "AUROC": 0.699,
+   "prune_break_even": 0.770703125,
+   "prune_pred_gain": -0.005,
+   "abort_break_even": 0.79197265625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "verbal",
+   "f": 0.57,
+   "alive": 0.73,
+   "AUROC": 0.7,
+   "prune_break_even": 0.7803710937500001,
+   "prune_pred_gain": -0.0055,
+   "abort_break_even": 0.8055078125000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "trouble",
+   "f": 0.57,
+   "alive": 0.73,
+   "AUROC": 0.671,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": -0.0056,
+   "abort_break_even": 0.616015625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "random",
+   "f": 0.57,
+   "alive": 0.73,
+   "AUROC": 0.5,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": -0.0242,
+   "abort_break_even": 0.616015625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "oracle",
+   "f": 0.57,
+   "alive": 0.73,
+   "AUROC": 0.999,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": 0.0105,
+   "abort_break_even": 0.616015625,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "ptrue",
+   "f": 0.61,
+   "alive": 0.52,
+   "AUROC": 0.711,
+   "prune_break_even": 0.78810546875,
+   "prune_pred_gain": -0.0052,
+   "abort_break_even": 0.8055078125000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "verbal",
+   "f": 0.61,
+   "alive": 0.52,
+   "AUROC": 0.695,
+   "prune_break_even": 0.7997070312500001,
+   "prune_pred_gain": -0.0071,
+   "abort_break_even": 0.81904296875,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "trouble",
+   "f": 0.61,
+   "alive": 0.52,
+   "AUROC": 0.753,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": -0.0005,
+   "abort_break_even": 0.62568359375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "random",
+   "f": 0.61,
+   "alive": 0.52,
+   "AUROC": 0.5,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": -0.0253,
+   "abort_break_even": 0.62568359375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "oracle",
+   "f": 0.61,
+   "alive": 0.52,
+   "AUROC": 0.999,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": 0.0094,
+   "abort_break_even": 0.62568359375,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "ptrue",
+   "f": 0.42,
+   "alive": 1.0,
+   "AUROC": 0.502,
+   "prune_break_even": 0.69916015625,
+   "prune_pred_gain": -0.0135,
+   "abort_break_even": 0.73203125,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "verbal",
+   "f": 0.42,
+   "alive": 1.0,
+   "AUROC": 0.503,
+   "prune_break_even": 0.7068945312500001,
+   "prune_pred_gain": -0.0139,
+   "abort_break_even": 0.739765625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "trouble",
+   "f": 0.42,
+   "alive": 1.0,
+   "AUROC": 0.5,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": -0.0126,
+   "abort_break_even": 0.5792773437500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "random",
+   "f": 0.42,
+   "alive": 1.0,
+   "AUROC": 0.5,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": -0.0126,
+   "abort_break_even": 0.5792773437500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "oracle",
+   "f": 0.42,
+   "alive": 1.0,
+   "AUROC": 0.999,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": 0.011,
+   "abort_break_even": 0.5792773437500001,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "ptrue",
+   "f": 0.61,
+   "alive": 0.93,
+   "AUROC": 0.645,
+   "prune_break_even": 0.7803710937500001,
+   "prune_pred_gain": -0.007,
+   "abort_break_even": 0.78810546875,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "verbal",
+   "f": 0.61,
+   "alive": 0.93,
+   "AUROC": 0.57,
+   "prune_break_even": 0.78810546875,
+   "prune_pred_gain": -0.0124,
+   "abort_break_even": 0.8016406250000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "trouble",
+   "f": 0.61,
+   "alive": 0.93,
+   "AUROC": 0.511,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0158,
+   "abort_break_even": 0.62181640625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "random",
+   "f": 0.61,
+   "alive": 0.93,
+   "AUROC": 0.5,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0167,
+   "abort_break_even": 0.62181640625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "oracle",
+   "f": 0.61,
+   "alive": 0.93,
+   "AUROC": 0.999,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": 0.0068,
+   "abort_break_even": 0.62181640625,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "ptrue",
+   "f": 0.45,
+   "alive": 0.61,
+   "AUROC": 0.636,
+   "prune_break_even": 0.7126953125,
+   "prune_pred_gain": -0.0044,
+   "abort_break_even": 0.739765625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "verbal",
+   "f": 0.45,
+   "alive": 0.61,
+   "AUROC": 0.641,
+   "prune_break_even": 0.7204296875,
+   "prune_pred_gain": -0.0044,
+   "abort_break_even": 0.7494335937500001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "trouble",
+   "f": 0.45,
+   "alive": 0.61,
+   "AUROC": 0.538,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": -0.0102,
+   "abort_break_even": 0.585078125,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "random",
+   "f": 0.45,
+   "alive": 0.61,
+   "AUROC": 0.5,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": -0.0133,
+   "abort_break_even": 0.585078125,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "oracle",
+   "f": 0.45,
+   "alive": 0.61,
+   "AUROC": 0.999,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": 0.0102,
+   "abort_break_even": 0.585078125,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "ptrue",
+   "f": 0.5,
+   "alive": 0.4,
+   "AUROC": 0.68,
+   "prune_break_even": 0.7339648437499999,
+   "prune_pred_gain": -0.0028,
+   "abort_break_even": 0.7552343750000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "verbal",
+   "f": 0.5,
+   "alive": 0.4,
+   "AUROC": 0.693,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0024,
+   "abort_break_even": 0.76490234375,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "trouble",
+   "f": 0.5,
+   "alive": 0.4,
+   "AUROC": 0.523,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": -0.0127,
+   "abort_break_even": 0.5966796875,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "random",
+   "f": 0.5,
+   "alive": 0.4,
+   "AUROC": 0.5,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": -0.0146,
+   "abort_break_even": 0.5966796875,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "oracle",
+   "f": 0.5,
+   "alive": 0.4,
+   "AUROC": 0.999,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": 0.0089,
+   "abort_break_even": 0.5966796875,
+   "prune_verdict": "pays"
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "ptrue",
+   "f": 0.74,
+   "alive": 0.31,
+   "AUROC": 0.622,
+   "prune_break_even": 0.8403125,
+   "prune_pred_gain": -0.0108,
+   "abort_break_even": 0.83837890625,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "verbal",
+   "f": 0.74,
+   "alive": 0.31,
+   "AUROC": 0.646,
+   "prune_break_even": 0.8480468750000001,
+   "prune_pred_gain": -0.0096,
+   "abort_break_even": 0.8480468750000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "trouble",
+   "f": 0.74,
+   "alive": 0.31,
+   "AUROC": 0.524,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": -0.0172,
+   "abort_break_even": 0.6585546875000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "random",
+   "f": 0.74,
+   "alive": 0.31,
+   "AUROC": 0.5,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": -0.0192,
+   "abort_break_even": 0.6585546875000001,
+   "prune_verdict": "doesn't pay"
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "oracle",
+   "f": 0.74,
+   "alive": 0.31,
+   "AUROC": 0.999,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": 0.0043,
+   "abort_break_even": 0.6585546875000001,
+   "prune_verdict": "pays"
+  }
+ ],
+ "tuned": [
+  {
+   "domain": "textcraft (any)",
+   "family": "prune",
+   "signal": "ptrue",
+   "chosen_on_dev": "prune k8 m4 t8 ptrue",
+   "eval_gain": -0.0192,
+   "lo": -0.0396,
+   "hi": -0.002
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "prune",
+   "signal": "verbal",
+   "chosen_on_dev": "prune k8 m4 t8 verbal",
+   "eval_gain": -0.0146,
+   "lo": -0.0351,
+   "hi": 0.0005
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "prune",
+   "signal": "trouble",
+   "chosen_on_dev": "prune k8 m4 t5 trouble",
+   "eval_gain": -0.0139,
+   "lo": -0.0303,
+   "hi": 0.0007
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "prune",
+   "signal": "random",
+   "chosen_on_dev": "prune k8 m4 t8 random",
+   "eval_gain": -0.0219,
+   "lo": -0.0355,
+   "hi": -0.0102
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "prune",
+   "signal": "oracle",
+   "chosen_on_dev": "prune k8 m1 t1 oracle",
+   "eval_gain": 0.0407,
+   "lo": 0.025,
+   "hi": 0.0596
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "abort",
+   "signal": "ptrue",
+   "chosen_on_dev": "abort q0.5 N2 t8 ptrue",
+   "eval_gain": -0.008,
+   "lo": -0.0359,
+   "hi": 0.0154
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "abort",
+   "signal": "verbal",
+   "chosen_on_dev": "abort q0.5 N2 t8 verbal",
+   "eval_gain": 0.0088,
+   "lo": -0.0135,
+   "hi": 0.0313
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "abort",
+   "signal": "trouble",
+   "chosen_on_dev": "abort q0.25 N2 t3 trouble",
+   "eval_gain": -0.018,
+   "lo": -0.0363,
+   "hi": -0.0005
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "abort",
+   "signal": "random",
+   "chosen_on_dev": "abort q0.25 N1 t5 random",
+   "eval_gain": -0.0398,
+   "lo": -0.0541,
+   "hi": -0.0263
+  },
+  {
+   "domain": "textcraft (any)",
+   "family": "abort",
+   "signal": "oracle",
+   "chosen_on_dev": "abort q0.5 N2 t1 oracle",
+   "eval_gain": 0.0796,
+   "lo": 0.0567,
+   "hi": 0.1092
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "prune",
+   "signal": "ptrue",
+   "chosen_on_dev": "prune k4 m1 t5 ptrue",
+   "eval_gain": -0.0102,
+   "lo": -0.0245,
+   "hi": 0.0018
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "prune",
+   "signal": "verbal",
+   "chosen_on_dev": "prune k4 m1 t1 verbal",
+   "eval_gain": -0.014,
+   "lo": -0.0354,
+   "hi": 0.0064
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "prune",
+   "signal": "trouble",
+   "chosen_on_dev": "prune k8 m1 t8 trouble",
+   "eval_gain": 0.0084,
+   "lo": -0.0217,
+   "hi": 0.0206
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "prune",
+   "signal": "random",
+   "chosen_on_dev": "prune k4 m1 t2 random",
+   "eval_gain": -0.0125,
+   "lo": -0.0213,
+   "hi": -0.0043
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "prune",
+   "signal": "oracle",
+   "chosen_on_dev": "prune k8 m1 t1 oracle",
+   "eval_gain": 0.1085,
+   "lo": 0.0724,
+   "hi": 0.1462
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "abort",
+   "signal": "ptrue",
+   "chosen_on_dev": "abort q0.5 N1 t8 ptrue",
+   "eval_gain": 0.0052,
+   "lo": -0.0061,
+   "hi": 0.0168
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "abort",
+   "signal": "verbal",
+   "chosen_on_dev": "abort q0.5 N1 t5 verbal",
+   "eval_gain": -0.0061,
+   "lo": -0.0273,
+   "hi": 0.0151
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "abort",
+   "signal": "trouble",
+   "chosen_on_dev": "abort q0.5 N3 t8 trouble",
+   "eval_gain": 0.0112,
+   "lo": -0.01,
+   "hi": 0.0235
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "abort",
+   "signal": "random",
+   "chosen_on_dev": "abort q0.5 N1 t2 random",
+   "eval_gain": -0.0107,
+   "lo": -0.0206,
+   "hi": -0.0012
+  },
+  {
+   "domain": "musique (vote)",
+   "family": "abort",
+   "signal": "oracle",
+   "chosen_on_dev": "abort q0.5 N1 t2 oracle",
+   "eval_gain": 0.0614,
+   "lo": 0.0435,
+   "hi": 0.0804
+  },
+  {
+   "domain": "musique (any)",
+   "family": "prune",
+   "signal": "ptrue",
+   "chosen_on_dev": "prune k8 m4 t1 ptrue",
+   "eval_gain": -0.0169,
+   "lo": -0.0372,
+   "hi": 0.0029
+  },
+  {
+   "domain": "musique (any)",
+   "family": "prune",
+   "signal": "verbal",
+   "chosen_on_dev": "prune k8 m2 t1 verbal",
+   "eval_gain": -0.0274,
+   "lo": -0.058,
+   "hi": -0.0008
+  },
+  {
+   "domain": "musique (any)",
+   "family": "prune",
+   "signal": "trouble",
+   "chosen_on_dev": "prune k8 m2 t5 trouble",
+   "eval_gain": -0.0144,
+   "lo": -0.0353,
+   "hi": 0.0034
+  },
+  {
+   "domain": "musique (any)",
+   "family": "prune",
+   "signal": "random",
+   "chosen_on_dev": "prune k8 m4 t3 random",
+   "eval_gain": -0.0099,
+   "lo": -0.0206,
+   "hi": 0.0015
+  },
+  {
+   "domain": "musique (any)",
+   "family": "prune",
+   "signal": "oracle",
+   "chosen_on_dev": "prune k4 m1 t1 oracle",
+   "eval_gain": 0.0419,
+   "lo": 0.0285,
+   "hi": 0.0556
+  },
+  {
+   "domain": "musique (any)",
+   "family": "abort",
+   "signal": "ptrue",
+   "chosen_on_dev": "abort q0.5 N1 t8 ptrue",
+   "eval_gain": -0.0029,
+   "lo": -0.0142,
+   "hi": 0.0094
+  },
+  {
+   "domain": "musique (any)",
+   "family": "abort",
+   "signal": "verbal",
+   "chosen_on_dev": "abort q0.5 N3 t5 verbal",
+   "eval_gain": -0.0092,
+   "lo": -0.03,
+   "hi": 0.0087
+  },
+  {
+   "domain": "musique (any)",
+   "family": "abort",
+   "signal": "trouble",
+   "chosen_on_dev": "abort q0.5 N3 t8 trouble",
+   "eval_gain": 0.0009,
+   "lo": -0.0159,
+   "hi": 0.0175
+  },
+  {
+   "domain": "musique (any)",
+   "family": "abort",
+   "signal": "random",
+   "chosen_on_dev": "abort q0.5 N3 t5 random",
+   "eval_gain": -0.0048,
+   "lo": -0.0153,
+   "hi": 0.006
+  },
+  {
+   "domain": "musique (any)",
+   "family": "abort",
+   "signal": "oracle",
+   "chosen_on_dev": "abort q0.5 N3 t1 oracle",
+   "eval_gain": 0.0475,
+   "lo": 0.026,
+   "hi": 0.0722
+  }
+ ],
+ "theory_vs_replay": [
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "ptrue",
+   "AUROC": 0.523,
+   "alive": 1.0,
+   "prune_break_even": 0.76490234375,
+   "prune_pred_gain": -0.0226,
+   "replay_gain": -0.0042,
+   "lo": -0.0229,
+   "hi": 0.0111,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "verbal",
+   "AUROC": 0.569,
+   "alive": 1.0,
+   "prune_break_even": 0.7745703125000001,
+   "prune_pred_gain": -0.0176,
+   "replay_gain": -0.0096,
+   "lo": -0.0303,
+   "hi": 0.006,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "trouble",
+   "AUROC": 0.526,
+   "alive": 1.0,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0204,
+   "replay_gain": -0.0217,
+   "lo": -0.0376,
+   "hi": -0.0073,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 1.0,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0238,
+   "replay_gain": -0.0177,
+   "lo": -0.0306,
+   "hi": -0.0067,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 1,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 1.0,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": 0.0109,
+   "replay_gain": 0.0214,
+   "lo": 0.0121,
+   "hi": 0.033,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "ptrue",
+   "AUROC": 0.574,
+   "alive": 1.0,
+   "prune_break_even": 0.7861718750000001,
+   "prune_pred_gain": -0.0178,
+   "replay_gain": -0.0102,
+   "lo": -0.0301,
+   "hi": 0.0074,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "verbal",
+   "AUROC": 0.583,
+   "alive": 1.0,
+   "prune_break_even": 0.79583984375,
+   "prune_pred_gain": -0.0174,
+   "replay_gain": -0.0114,
+   "lo": -0.0344,
+   "hi": 0.0075,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "trouble",
+   "AUROC": 0.537,
+   "alive": 1.0,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0204,
+   "replay_gain": -0.017,
+   "lo": -0.0343,
+   "hi": -0.0033,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 1.0,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0252,
+   "replay_gain": -0.0267,
+   "lo": -0.0407,
+   "hi": -0.0136,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 2,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 1.0,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": 0.0095,
+   "replay_gain": 0.0194,
+   "lo": 0.0106,
+   "hi": 0.0301,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "ptrue",
+   "AUROC": 0.569,
+   "alive": 0.94,
+   "prune_break_even": 0.79583984375,
+   "prune_pred_gain": -0.019,
+   "replay_gain": -0.0472,
+   "lo": -0.0798,
+   "hi": -0.0198,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "verbal",
+   "AUROC": 0.565,
+   "alive": 0.94,
+   "prune_break_even": 0.8074414062500002,
+   "prune_pred_gain": -0.02,
+   "replay_gain": -0.0329,
+   "lo": -0.062,
+   "hi": -0.0079,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "trouble",
+   "AUROC": 0.583,
+   "alive": 0.94,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": -0.0157,
+   "replay_gain": -0.0069,
+   "lo": -0.0238,
+   "hi": 0.0068,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.94,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": -0.0257,
+   "replay_gain": -0.0326,
+   "lo": -0.0492,
+   "hi": -0.0185,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 3,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.94,
+   "prune_break_even": 0.76876953125,
+   "prune_pred_gain": 0.009,
+   "replay_gain": 0.0171,
+   "lo": 0.0092,
+   "hi": 0.0269,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "ptrue",
+   "AUROC": 0.699,
+   "alive": 0.73,
+   "prune_break_even": 0.770703125,
+   "prune_pred_gain": -0.005,
+   "replay_gain": -0.0398,
+   "lo": -0.071,
+   "hi": -0.015,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "verbal",
+   "AUROC": 0.7,
+   "alive": 0.73,
+   "prune_break_even": 0.7803710937500001,
+   "prune_pred_gain": -0.0055,
+   "replay_gain": -0.0153,
+   "lo": -0.0363,
+   "hi": 0.0026,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "trouble",
+   "AUROC": 0.671,
+   "alive": 0.73,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": -0.0056,
+   "replay_gain": -0.0139,
+   "lo": -0.0303,
+   "hi": 0.0007,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.73,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": -0.0242,
+   "replay_gain": -0.0254,
+   "lo": -0.0403,
+   "hi": -0.0125,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 5,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.73,
+   "prune_break_even": 0.7436328125,
+   "prune_pred_gain": 0.0105,
+   "replay_gain": 0.0128,
+   "lo": 0.0066,
+   "hi": 0.0201,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "ptrue",
+   "AUROC": 0.711,
+   "alive": 0.52,
+   "prune_break_even": 0.78810546875,
+   "prune_pred_gain": -0.0052,
+   "replay_gain": -0.0192,
+   "lo": -0.0396,
+   "hi": -0.002,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "verbal",
+   "AUROC": 0.695,
+   "alive": 0.52,
+   "prune_break_even": 0.7997070312500001,
+   "prune_pred_gain": -0.0071,
+   "replay_gain": -0.0146,
+   "lo": -0.0351,
+   "hi": 0.0005,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "trouble",
+   "AUROC": 0.753,
+   "alive": 0.52,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": -0.0005,
+   "replay_gain": -0.0035,
+   "lo": -0.0189,
+   "hi": 0.0071,
+   "theory_says": "~0",
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.52,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": -0.0253,
+   "replay_gain": -0.0219,
+   "lo": -0.0355,
+   "hi": -0.0102,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "textcraft",
+   "step": 8,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.52,
+   "prune_break_even": 0.7610351562500002,
+   "prune_pred_gain": 0.0094,
+   "replay_gain": 0.0069,
+   "lo": 0.0032,
+   "hi": 0.0115,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "ptrue",
+   "AUROC": 0.502,
+   "alive": 1.0,
+   "prune_break_even": 0.69916015625,
+   "prune_pred_gain": -0.0135,
+   "replay_gain": -0.0169,
+   "lo": -0.0372,
+   "hi": 0.0029,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "verbal",
+   "AUROC": 0.503,
+   "alive": 1.0,
+   "prune_break_even": 0.7068945312500001,
+   "prune_pred_gain": -0.0139,
+   "replay_gain": -0.012,
+   "lo": -0.034,
+   "hi": 0.0084,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "trouble",
+   "AUROC": 0.5,
+   "alive": 1.0,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": -0.0126,
+   "replay_gain": -0.0122,
+   "lo": -0.0267,
+   "hi": 0.0004,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 1.0,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": -0.0126,
+   "replay_gain": -0.0135,
+   "lo": -0.0247,
+   "hi": -0.0033,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 1,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 1.0,
+   "prune_break_even": 0.6778906250000001,
+   "prune_pred_gain": 0.011,
+   "replay_gain": 0.0253,
+   "lo": 0.0133,
+   "hi": 0.0394,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "ptrue",
+   "AUROC": 0.645,
+   "alive": 0.93,
+   "prune_break_even": 0.7803710937500001,
+   "prune_pred_gain": -0.007,
+   "replay_gain": -0.0113,
+   "lo": -0.0354,
+   "hi": 0.0083,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "verbal",
+   "AUROC": 0.57,
+   "alive": 0.93,
+   "prune_break_even": 0.78810546875,
+   "prune_pred_gain": -0.0124,
+   "replay_gain": -0.017,
+   "lo": -0.0375,
+   "hi": 0.0005,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "trouble",
+   "AUROC": 0.511,
+   "alive": 0.93,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0158,
+   "replay_gain": -0.0163,
+   "lo": -0.0342,
+   "hi": -0.0013,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.93,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": -0.0167,
+   "replay_gain": -0.0154,
+   "lo": -0.0297,
+   "hi": -0.0037,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 2,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.93,
+   "prune_break_even": 0.7591015625000002,
+   "prune_pred_gain": 0.0068,
+   "replay_gain": 0.0193,
+   "lo": 0.0101,
+   "hi": 0.0309,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "ptrue",
+   "AUROC": 0.636,
+   "alive": 0.61,
+   "prune_break_even": 0.7126953125,
+   "prune_pred_gain": -0.0044,
+   "replay_gain": -0.0056,
+   "lo": -0.023,
+   "hi": 0.0094,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "verbal",
+   "AUROC": 0.641,
+   "alive": 0.61,
+   "prune_break_even": 0.7204296875,
+   "prune_pred_gain": -0.0044,
+   "replay_gain": -0.011,
+   "lo": -0.0309,
+   "hi": 0.0053,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "trouble",
+   "AUROC": 0.538,
+   "alive": 0.61,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": -0.0102,
+   "replay_gain": -0.0072,
+   "lo": -0.0201,
+   "hi": 0.0048,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.61,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": -0.0133,
+   "replay_gain": -0.0099,
+   "lo": -0.0206,
+   "hi": 0.0015,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 3,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.61,
+   "prune_break_even": 0.69142578125,
+   "prune_pred_gain": 0.0102,
+   "replay_gain": 0.0148,
+   "lo": 0.0076,
+   "hi": 0.0242,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "ptrue",
+   "AUROC": 0.68,
+   "alive": 0.4,
+   "prune_break_even": 0.7339648437499999,
+   "prune_pred_gain": -0.0028,
+   "replay_gain": -0.0072,
+   "lo": -0.0256,
+   "hi": 0.006,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "verbal",
+   "AUROC": 0.693,
+   "alive": 0.4,
+   "prune_break_even": 0.739765625,
+   "prune_pred_gain": -0.0024,
+   "replay_gain": -0.0024,
+   "lo": -0.0167,
+   "hi": 0.0078,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "trouble",
+   "AUROC": 0.523,
+   "alive": 0.4,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": -0.0127,
+   "replay_gain": -0.0185,
+   "lo": -0.0403,
+   "hi": -0.001,
+   "theory_says": "loses",
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.4,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": -0.0146,
+   "replay_gain": -0.0062,
+   "lo": -0.0174,
+   "hi": 0.003,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 5,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.4,
+   "prune_break_even": 0.7165625,
+   "prune_pred_gain": 0.0089,
+   "replay_gain": 0.0082,
+   "lo": 0.004,
+   "hi": 0.0137,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "ptrue",
+   "AUROC": 0.622,
+   "alive": 0.31,
+   "prune_break_even": 0.8403125,
+   "prune_pred_gain": -0.0108,
+   "replay_gain": -0.0023,
+   "lo": -0.0125,
+   "hi": 0.0037,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "verbal",
+   "AUROC": 0.646,
+   "alive": 0.31,
+   "prune_break_even": 0.8480468750000001,
+   "prune_pred_gain": -0.0096,
+   "replay_gain": -0.0024,
+   "lo": -0.0126,
+   "hi": 0.0036,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "trouble",
+   "AUROC": 0.524,
+   "alive": 0.31,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": -0.0172,
+   "replay_gain": -0.0103,
+   "lo": -0.0265,
+   "hi": 0.0012,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "random",
+   "AUROC": 0.5,
+   "alive": 0.31,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": -0.0192,
+   "replay_gain": -0.004,
+   "lo": -0.0118,
+   "hi": 0.0016,
+   "theory_says": "loses",
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "task": "musique",
+   "step": 8,
+   "signal": "oracle",
+   "AUROC": 0.999,
+   "alive": 0.31,
+   "prune_break_even": 0.81904296875,
+   "prune_pred_gain": 0.0043,
+   "replay_gain": 0.003,
+   "lo": 0.0014,
+   "hi": 0.0052,
+   "theory_says": "pays",
+   "replay_says": "pays",
+   "agree": true
+  }
+ ],
+ "gains": {
+  "textcraft|any|prune": [
+   {
+    "cfg": "prune k4 m1 t1 oracle",
+    "cost": 3505.9199999999996,
+    "solved": 0.8238571428571435,
+    "gain": 0.05146003884480499,
+    "lo": 0.037942726149316666,
+    "hi": 0.06711335457408606
+   },
+   {
+    "cfg": "prune k4 m1 t1 ptrue",
+    "cost": 3792.9761428571437,
+    "solved": 0.6628571428571434,
+    "gain": -0.11711983072280152,
+    "lo": -0.14538748378119357,
+    "hi": -0.08944334377296313
+   },
+   {
+    "cfg": "prune k4 m1 t1 random",
+    "cost": 3626.994628571428,
+    "solved": 0.6686571428571433,
+    "gain": -0.10693700088193092,
+    "lo": -0.1257506112567602,
+    "hi": -0.08923737966069185
+   },
+   {
+    "cfg": "prune k4 m1 t1 trouble",
+    "cost": 3622.1382857142858,
+    "solved": 0.6750000000000003,
+    "gain": -0.10046590943248035,
+    "lo": -0.12108716259449627,
+    "hi": -0.0795251926739995
+   },
+   {
+    "cfg": "prune k4 m1 t1 verbal",
+    "cost": 3840.618428571429,
+    "solved": 0.6884285714285717,
+    "gain": -0.09280642195203859,
+    "lo": -0.12017354172172502,
+    "hi": -0.0675301444777948
+   },
+   {
+    "cfg": "prune k4 m1 t2 oracle",
+    "cost": 3704.0220000000004,
+    "solved": 0.8194285714285722,
+    "gain": 0.04180047912893803,
+    "lo": 0.030306317181697198,
+    "hi": 0.055844277924496054
+   },
+   {
+    "cfg": "prune k4 m1 t2 ptrue",
+    "cost": 3955.504285714286,
+    "solved": 0.6897142857142864,
+    "gain": -0.09455432960396315,
+    "lo": -0.12388346141345416,
+    "hi": -0.06795804182908588
+   },
+   {
+    "cfg": "prune k4 m1 t2 random",
+    "cost": 3820.796485714284,
+    "solved": 0.6638000000000005,
+    "gain": -0.11691158447551464,
+    "lo": -0.13645898831574552,
+    "hi": -0.09834634418082205
+   },
+   {
+    "cfg": "prune k4 m1 t2 trouble",
+    "cost": 3819.9999047619044,
+    "solved": 0.6686666666666671,
+    "gain": -0.11202388366667992,
+    "lo": -0.13670745642204415,
+    "hi": -0.08911951704672674
+   },
+   {
+    "cfg": "prune k4 m1 t2 verbal",
+    "cost": 4023.484571428573,
+    "solved": 0.6982857142857147,
+    "gain": -0.08777795650061915,
+    "lo": -0.11428961163766664,
+    "hi": -0.06360981940860451
+   },
+   {
+    "cfg": "prune k4 m1 t3 oracle",
+    "cost": 3914.906428571428,
+    "solved": 0.8198571428571436,
+    "gain": 0.03666053547018,
+    "lo": 0.026221264824880835,
+    "hi": 0.048725376276857156
+   },
+   {
+    "cfg": "prune k4 m1 t3 ptrue",
+    "cost": 4161.243714285712,
+    "solved": 0.6870000000000003,
+    "gain": -0.10270127395416417,
+    "lo": -0.13246949406703468,
+    "hi": -0.07247084890456525
+   },
+   {
+    "cfg": "prune k4 m1 t3 random",
+    "cost": 4031.3039714285715,
+    "solved": 0.6662571428571431,
+    "gain": -0.12001300332981102,
+    "lo": -0.14287538575055067,
+    "hi": -0.09953232498728191
+   },
+   {
+    "cfg": "prune k4 m1 t3 trouble",
+    "cost": 4011.6933809523807,
+    "solved": 0.6926666666666671,
+    "gain": -0.0930856514868098,
+    "lo": -0.11777052143317263,
+    "hi": -0.06955221723695053
+   },
+   {
+    "cfg": "prune k4 m1 t3 verbal",
+    "cost": 4215.493571428572,
+    "solved": 0.6877142857142859,
+    "gain": -0.10341948446556914,
+    "lo": -0.13492681431528183,
+    "hi": -0.0739727643997711
+   },
+   {
+    "cfg": "prune k4 m1 t5 oracle",
+    "cost": 4338.5861428571425,
+    "solved": 0.8190000000000004,
+    "gain": 0.024615905242927782,
+    "lo": 0.016407582802750443,
+    "hi": 0.034949583410075466
+   },
+   {
+    "cfg": "prune k4 m1 t5 ptrue",
+    "cost": 4509.248999999999,
+    "solved": 0.7298571428571433,
+    "gain": -0.06874147443699785,
+    "lo": -0.09263280120523305,
+    "hi": -0.04588623512369589
+   },
+   {
+    "cfg": "prune k4 m1 t5 random",
+    "cost": 4456.749971428572,
+    "solved": 0.6772285714285717,
+    "gain": -0.12027570183875891,
+    "lo": -0.1439214781933073,
+    "hi": -0.09820959712476064
+   },
+   {
+    "cfg": "prune k4 m1 t5 trouble",
+    "cost": 4412.146380952382,
+    "solved": 0.7320000000000004,
+    "gain": -0.06432649182467809,
+    "lo": -0.08642843688726116,
+    "hi": -0.04258936898972993
+   },
+   {
+    "cfg": "prune k4 m1 t5 verbal",
+    "cost": 4541.680285714284,
+    "solved": 0.749571428571429,
+    "gain": -0.049513883201496744,
+    "lo": -0.07007792861860522,
+    "hi": -0.03080772891950141
+   },
+   {
+    "cfg": "prune k4 m1 t8 oracle",
+    "cost": 4877.651571428573,
+    "solved": 0.8188571428571435,
+    "gain": 0.014729928915186985,
+    "lo": 0.009753309503315202,
+    "hi": 0.021113427628349862
+   },
+   {
+    "cfg": "prune k4 m1 t8 ptrue",
+    "cost": 4995.126857142857,
+    "solved": 0.7668571428571433,
+    "gain": -0.039033016083493854,
+    "lo": -0.056551361615303886,
+    "hi": -0.02334022175314111
+   },
+   {
+    "cfg": "prune k4 m1 t8 random",
+    "cost": 4952.325285714285,
+    "solved": 0.7317714285714291,
+    "gain": -0.07347640959657176,
+    "lo": -0.09415465456374922,
+    "hi": -0.053911275326293535
+   },
+   {
+    "cfg": "prune k4 m1 t8 trouble",
+    "cost": 4913.750238095235,
+    "solved": 0.7818571428571433,
+    "gain": -0.02281180174307118,
+    "lo": -0.0367352126623161,
+    "hi": -0.009365827374265629
+   },
+   {
+    "cfg": "prune k4 m1 t8 verbal",
+    "cost": 5025.9514285714295,
+    "solved": 0.7741428571428575,
+    "gain": -0.03220988440573913,
+    "lo": -0.051085164119000354,
+    "hi": -0.014989522343264209
+   },
+   {
+    "cfg": "prune k4 m2 t1 oracle",
+    "cost": 4219.49185714286,
+    "solved": 0.8211428571428577,
+    "gain": 0.029903510109963838,
+    "lo": 0.02119060348064663,
+    "hi": 0.04011178589187334
+   },
+   {
+    "cfg": "prune k4 m2 t1 ptrue",
+    "cost": 4577.242142857143,
+    "solved": 0.7675714285714289,
+    "gain": -0.032047557989454245,
+    "lo": -0.0454019319514047,
+    "hi": -0.01953156644610037
+   },
+   {
+    "cfg": "prune k4 m2 t1 random",
+    "cost": 4402.291171428571,
+    "solved": 0.7651714285714291,
+    "gain": -0.03089483122334613,
+    "lo": -0.03981430445512625,
+    "hi": -0.023183581106002236
+   },
+   {
+    "cfg": "prune k4 m2 t1 trouble",
+    "cost": 4400.627238095238,
+    "solved": 0.766666666666667,
+    "gain": -0.029355656086697657,
+    "lo": -0.03968942796107709,
+    "hi": -0.019683629312765367
+   },
+   {
+    "cfg": "prune k4 m2 t1 verbal",
+    "cost": 4611.428714285708,
+    "solved": 0.7744285714285718,
+    "gain": -0.025703451084984952,
+    "lo": -0.04095873204724039,
+    "hi": -0.013424039458654224
+   },
+   {
+    "cfg": "prune k4 m2 t2 oracle",
+    "cost": 4355.876571428572,
+    "solved": 0.8201428571428578,
+    "gain": 0.025302199456892716,
+    "lo": 0.017728545529139234,
+    "hi": 0.03545179603288742
+   },
+   {
+    "cfg": "prune k4 m2 t2 ptrue",
+    "cost": 4656.936857142858,
+    "solved": 0.766714285714286,
+    "gain": -0.03410067493695179,
+    "lo": -0.05227924761192937,
+    "hi": -0.016738740609793912
+   },
+   {
+    "cfg": "prune k4 m2 t2 random",
+    "cost": 4538.417000000006,
+    "solved": 0.7601714285714292,
+    "gain": -0.03886491125651026,
+    "lo": -0.04846836588391919,
+    "hi": -0.02954682301670328
+   },
+   {
+    "cfg": "prune k4 m2 t2 trouble",
+    "cost": 4534.764333333335,
+    "solved": 0.7615714285714289,
+    "gain": -0.03741009589349442,
+    "lo": -0.05076639440558302,
+    "hi": -0.023942170022818204
+   },
+   {
+    "cfg": "prune k4 m2 t2 verbal",
+    "cost": 4742.67114285714,
+    "solved": 0.7720000000000004,
+    "gain": -0.030101570249983722,
+    "lo": -0.04581736653863917,
+    "hi": -0.014901766277240231
+   },
+   {
+    "cfg": "prune k4 m2 t3 oracle",
+    "cost": 4492.697142857145,
+    "solved": 0.8204285714285723,
+    "gain": 0.022078346922679737,
+    "lo": 0.015371563773948235,
+    "hi": 0.03104041196476291
+   },
+   {
+    "cfg": "prune k4 m2 t3 ptrue",
+    "cost": 4810.563000000001,
+    "solved": 0.7567142857142863,
+    "gain": -0.04640613381342806,
+    "lo": -0.06631474545469507,
+    "hi": -0.027093413783773918
+   },
+   {
+    "cfg": "prune k4 m2 t3 random",
+    "cost": 4684.707628571427,
+    "solved": 0.7581428571428573,
+    "gain": -0.04308885791167327,
+    "lo": -0.055222973579350944,
+    "hi": -0.03243695946222552
+   },
+   {
+    "cfg": "prune k4 m2 t3 trouble",
+    "cost": 4655.649571428571,
+    "solved": 0.7750000000000001,
+    "gain": -0.0257956424269995,
+    "lo": -0.03787264568194227,
+    "hi": -0.01415939061745489
+   },
+   {
+    "cfg": "prune k4 m2 t3 verbal",
+    "cost": 4854.590428571431,
+    "solved": 0.7590000000000007,
+    "gain": -0.04478113666947536,
+    "lo": -0.06449443194545443,
+    "hi": -0.026947966801691516
+   },
+   {
+    "cfg": "prune k4 m2 t5 oracle",
+    "cost": 4827.188428571429,
+    "solved": 0.8198571428571433,
+    "gain": 0.01648722645889389,
+    "lo": 0.010841599418660901,
+    "hi": 0.023232296353101756
+   },
+   {
+    "cfg": "prune k4 m2 t5 ptrue",
+    "cost": 5027.851285714282,
+    "solved": 0.7770000000000005,
+    "gain": -0.029381252597774132,
+    "lo": -0.04682748685478608,
+    "hi": -0.013995610024977373
+   },
+   {
+    "cfg": "prune k4 m2 t5 random",
+    "cost": 4985.4849142857165,
+    "solved": 0.7636857142857147,
+    "gain": -0.04205974856132111,
+    "lo": -0.05303117322861415,
+    "hi": -0.03180018076555709
+   },
+   {
+    "cfg": "prune k4 m2 t5 trouble",
+    "cost": 4945.370190476188,
+    "solved": 0.7868571428571433,
+    "gain": -0.018286320588201677,
+    "lo": -0.0291210309333757,
+    "hi": -0.007527155036805967
+   },
+   {
+    "cfg": "prune k4 m2 t5 verbal",
+    "cost": 5063.665571428571,
+    "solved": 0.7870000000000006,
+    "gain": -0.019918715567090683,
+    "lo": -0.03299098942574634,
+    "hi": -0.007755983070244189
+   },
+   {
+    "cfg": "prune k4 m2 t8 oracle",
+    "cost": 5287.839000000003,
+    "solved": 0.8202857142857151,
+    "gain": 0.010002840697350135,
+    "lo": 0.005497510136378747,
+    "hi": 0.01579182000158273
+   },
+   {
+    "cfg": "prune k4 m2 t8 ptrue",
+    "cost": 5389.609999999999,
+    "solved": 0.7998571428571436,
+    "gain": -0.011953002398362389,
+    "lo": -0.023686020462665557,
+    "hi": -0.0027039223610789455
+   },
+   {
+    "cfg": "prune k4 m2 t8 random",
+    "cost": 5350.976485714287,
+    "solved": 0.7777142857142864,
+    "gain": -0.03351608856745836,
+    "lo": -0.04434134288807765,
+    "hi": -0.02409108806356208
+   },
+   {
+    "cfg": "prune k4 m2 t8 trouble",
+    "cost": 5319.521142857143,
+    "solved": 0.8060952380952385,
+    "gain": -0.004663087627231666,
+    "lo": -0.01217087356555871,
+    "hi": 0.002123539172746039
+   },
+   {
+    "cfg": "prune k4 m2 t8 verbal",
+    "cost": 5433.246857142855,
+    "solved": 0.7987142857142864,
+    "gain": -0.013750715399542535,
+    "lo": -0.024055354908770806,
+    "hi": -0.004477779123459633
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 6334.55,
+    "solved": 0.8650000000000007,
+    "gain": 0.040657009013366774,
+    "lo": 0.024963850667756634,
+    "hi": 0.059631077158798604
+   },
+   {
+    "cfg": "prune k8 m1 t1 ptrue",
+    "cost": 6828.855000000002,
+    "solved": 0.6400000000000005,
+    "gain": -0.18947535432099016,
+    "lo": -0.24339089514404288,
+    "hi": -0.14001845173492228
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 6480.765000000001,
+    "solved": 0.6610000000000005,
+    "gain": -0.1648611397104638,
+    "lo": -0.20085570750204407,
+    "hi": -0.13129999660217728
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 6474.316666666667,
+    "solved": 0.673333333333334,
+    "gain": -0.15246085340362658,
+    "lo": -0.19402805261566183,
+    "hi": -0.11634670147618188
+   },
+   {
+    "cfg": "prune k8 m1 t1 verbal",
+    "cost": 6915.764999999993,
+    "solved": 0.6850000000000005,
+    "gain": -0.1453777398873689,
+    "lo": -0.1931759336912618,
+    "hi": -0.10020001702986696
+   },
+   {
+    "cfg": "prune k8 m1 t2 oracle",
+    "cost": 6786.679999999999,
+    "solved": 0.8650000000000007,
+    "gain": 0.03596254823639167,
+    "lo": 0.02157938216636422,
+    "hi": 0.05327738838685216
+   },
+   {
+    "cfg": "prune k8 m1 t2 ptrue",
+    "cost": 7218.214999999998,
+    "solved": 0.7000000000000005,
+    "gain": -0.1335180748839322,
+    "lo": -0.18110649392509573,
+    "hi": -0.09178903341133814
+   },
+   {
+    "cfg": "prune k8 m1 t2 random",
+    "cost": 6932.8780000000015,
+    "solved": 0.6620000000000005,
+    "gain": -0.16855542397662737,
+    "lo": -0.20390962791461778,
+    "hi": -0.13645085536230486
+   },
+   {
+    "cfg": "prune k8 m1 t2 trouble",
+    "cost": 6934.893333333334,
+    "solved": 0.6633333333333339,
+    "gain": -0.16724301582694878,
+    "lo": -0.2093184358509638,
+    "hi": -0.1306302167673638
+   },
+   {
+    "cfg": "prune k8 m1 t2 verbal",
+    "cost": 7332.159999999998,
+    "solved": 0.7250000000000005,
+    "gain": -0.10970116455555856,
+    "lo": -0.1542593640749576,
+    "hi": -0.0695422006360315
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 7269.45,
+    "solved": 0.8650000000000007,
+    "gain": 0.030949952679139803,
+    "lo": 0.017726561481147925,
+    "hi": 0.046459679735765584
+   },
+   {
+    "cfg": "prune k8 m1 t3 ptrue",
+    "cost": 7684.955,
+    "solved": 0.7000000000000005,
+    "gain": -0.1378469498446675,
+    "lo": -0.1861608640093681,
+    "hi": -0.0889877382331522
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 7405.474000000001,
+    "solved": 0.6750000000000005,
+    "gain": -0.16046238300468418,
+    "lo": -0.1979622250073193,
+    "hi": -0.1257728894726889
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 7394.198333333335,
+    "solved": 0.6983333333333339,
+    "gain": -0.13701197454937053,
+    "lo": -0.17679108138491526,
+    "hi": -0.10099208954439647
+   },
+   {
+    "cfg": "prune k8 m1 t3 verbal",
+    "cost": 7780.0650000000005,
+    "solved": 0.7050000000000005,
+    "gain": -0.1336026516170281,
+    "lo": -0.18045495538247888,
+    "hi": -0.08569917955051186
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 8210.754999999996,
+    "solved": 0.8650000000000007,
+    "gain": 0.022975277135595107,
+    "lo": 0.012576267712725802,
+    "hi": 0.03525179426354986
+   },
+   {
+    "cfg": "prune k8 m1 t5 ptrue",
+    "cost": 8507.699999999995,
+    "solved": 0.7550000000000006,
+    "gain": -0.08938411580724626,
+    "lo": -0.12747070594496407,
+    "hi": -0.05321226091419678
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 8353.418999999993,
+    "solved": 0.6820000000000005,
+    "gain": -0.1611582675773906,
+    "lo": -0.1989237596149436,
+    "hi": -0.12665394036301228
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 8296.073333333334,
+    "solved": 0.7450000000000006,
+    "gain": -0.09770262440698574,
+    "lo": -0.1332972195638811,
+    "hi": -0.06212139664293325
+   },
+   {
+    "cfg": "prune k8 m1 t5 verbal",
+    "cost": 8571.564999999999,
+    "solved": 0.7850000000000006,
+    "gain": -0.059891558701703373,
+    "lo": -0.09392452274373125,
+    "hi": -0.027766713799570263
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 9329.224999999997,
+    "solved": 0.8650000000000007,
+    "gain": 0.01467223583388133,
+    "lo": 0.007535394760584685,
+    "hi": 0.023464276995306343
+   },
+   {
+    "cfg": "prune k8 m1 t8 ptrue",
+    "cost": 9566.740000000007,
+    "solved": 0.7950000000000006,
+    "gain": -0.056831839280173435,
+    "lo": -0.09112431461809377,
+    "hi": -0.029202443708814748
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 9461.051,
+    "solved": 0.7520000000000006,
+    "gain": -0.09916255862535439,
+    "lo": -0.13360666065786045,
+    "hi": -0.06772883228306886
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 9406.649999999998,
+    "solved": 0.808333333333334,
+    "gain": -0.0424847283538079,
+    "lo": -0.07127189394603288,
+    "hi": -0.01874687227509193
+   },
+   {
+    "cfg": "prune k8 m1 t8 verbal",
+    "cost": 9617.694999999996,
+    "solved": 0.8100000000000006,
+    "gain": -0.04215451425832906,
+    "lo": -0.07520909391739215,
+    "hi": -0.016036409418551296
+   },
+   {
+    "cfg": "prune k8 m2 t1 oracle",
+    "cost": 6989.035000000001,
+    "solved": 0.8650000000000007,
+    "gain": 0.03386149851501774,
+    "lo": 0.02022820582246756,
+    "hi": 0.04986757956798728
+   },
+   {
+    "cfg": "prune k8 m2 t1 ptrue",
+    "cost": 7571.315000000006,
+    "solved": 0.7750000000000006,
+    "gain": -0.061944016931082535,
+    "lo": -0.09621924413180441,
+    "hi": -0.03112329247998507
+   },
+   {
+    "cfg": "prune k8 m2 t1 random",
+    "cost": 7251.452999999997,
+    "solved": 0.7700000000000006,
+    "gain": -0.06386318466940333,
+    "lo": -0.08575852453301805,
+    "hi": -0.04363059537574354
+   },
+   {
+    "cfg": "prune k8 m2 t1 trouble",
+    "cost": 7245.564999999998,
+    "solved": 0.7700000000000004,
+    "gain": -0.06380204963068714,
+    "lo": -0.08840552560476017,
+    "hi": -0.04138247236139465
+   },
+   {
+    "cfg": "prune k8 m2 t1 verbal",
+    "cost": 7677.470000000001,
+    "solved": 0.7950000000000006,
+    "gain": -0.042787477362634774,
+    "lo": -0.08051596961086517,
+    "hi": -0.014079484679254023
+   },
+   {
+    "cfg": "prune k8 m2 t2 oracle",
+    "cost": 7388.825000000003,
+    "solved": 0.8650000000000007,
+    "gain": 0.029710483377718977,
+    "lo": 0.017264020802597875,
+    "hi": 0.04443773393398842
+   },
+   {
+    "cfg": "prune k8 m2 t2 ptrue",
+    "cost": 7912.195000000005,
+    "solved": 0.7600000000000006,
+    "gain": -0.07965249784962214,
+    "lo": -0.1175554860219357,
+    "hi": -0.045317638708696054
+   },
+   {
+    "cfg": "prune k8 m2 t2 random",
+    "cost": 7640.866999999998,
+    "solved": 0.7600000000000006,
+    "gain": -0.07749664619899566,
+    "lo": -0.1018044925856933,
+    "hi": -0.05502871401459547
+   },
+   {
+    "cfg": "prune k8 m2 t2 trouble",
+    "cost": 7626.180000000001,
+    "solved": 0.7716666666666672,
+    "gain": -0.06571328316043701,
+    "lo": -0.0962954083454132,
+    "hi": -0.04036930123568469
+   },
+   {
+    "cfg": "prune k8 m2 t2 verbal",
+    "cost": 8049.165000000002,
+    "solved": 0.8000000000000006,
+    "gain": -0.04074080057026386,
+    "lo": -0.07207724032469352,
+    "hi": -0.01044120608301586
+   },
+   {
+    "cfg": "prune k8 m2 t3 oracle",
+    "cost": 7816.55,
+    "solved": 0.8650000000000007,
+    "gain": 0.026107454794867868,
+    "lo": 0.014672504829217522,
+    "hi": 0.03958578449503938
+   },
+   {
+    "cfg": "prune k8 m2 t3 ptrue",
+    "cost": 8305.580000000002,
+    "solved": 0.7700000000000006,
+    "gain": -0.07277816015348182,
+    "lo": -0.1114245069412337,
+    "hi": -0.037614445362009495
+   },
+   {
+    "cfg": "prune k8 m2 t3 random",
+    "cost": 8072.945999999998,
+    "solved": 0.7530000000000006,
+    "gain": -0.08792975382279788,
+    "lo": -0.11379667243638139,
+    "hi": -0.06321323697889843
+   },
+   {
+    "cfg": "prune k8 m2 t3 trouble",
+    "cost": 8022.613333333332,
+    "solved": 0.7900000000000006,
+    "gain": -0.050529832832285404,
+    "lo": -0.07851177709265633,
+    "hi": -0.02470635976413123
+   },
+   {
+    "cfg": "prune k8 m2 t3 verbal",
+    "cost": 8425.109999999997,
+    "solved": 0.7650000000000006,
+    "gain": -0.07872789238826539,
+    "lo": -0.11843632149785456,
+    "hi": -0.04514598540298411
+   },
+   {
+    "cfg": "prune k8 m2 t5 oracle",
+    "cost": 8661.399999999996,
+    "solved": 0.8650000000000007,
+    "gain": 0.019394652330574913,
+    "lo": 0.01023197968848703,
+    "hi": 0.030215154189701953
+   },
+   {
+    "cfg": "prune k8 m2 t5 ptrue",
+    "cost": 8999.299999999994,
+    "solved": 0.8000000000000006,
+    "gain": -0.04823849830078608,
+    "lo": -0.0804359454427645,
+    "hi": -0.01886674223336719
+   },
+   {
+    "cfg": "prune k8 m2 t5 random",
+    "cost": 8933.179,
+    "solved": 0.7700000000000006,
+    "gain": -0.07776478276552867,
+    "lo": -0.10292081032624655,
+    "hi": -0.0558761614933605
+   },
+   {
+    "cfg": "prune k8 m2 t5 trouble",
+    "cost": 8822.645000000008,
+    "solved": 0.798333333333334,
+    "gain": -0.04855319541362613,
+    "lo": -0.0755192875328605,
+    "hi": -0.02421215413144802
+   },
+   {
+    "cfg": "prune k8 m2 t5 verbal",
+    "cost": 9076.054999999998,
+    "solved": 0.8200000000000006,
+    "gain": -0.02872455301471688,
+    "lo": -0.057022817030966316,
+    "hi": -0.00429077598192582
+   },
+   {
+    "cfg": "prune k8 m2 t8 oracle",
+    "cost": 9766.490000000002,
+    "solved": 0.8650000000000007,
+    "gain": 0.011903234277149788,
+    "lo": 0.005963010298673496,
+    "hi": 0.019305265553395356
+   },
+   {
+    "cfg": "prune k8 m2 t8 ptrue",
+    "cost": 10000.214999999998,
+    "solved": 0.8250000000000006,
+    "gain": -0.02957684048037046,
+    "lo": -0.05686658099385718,
+    "hi": -0.007181544775885235
+   },
+   {
+    "cfg": "prune k8 m2 t8 random",
+    "cost": 9932.304000000004,
+    "solved": 0.7910000000000006,
+    "gain": -0.06314679082005192,
+    "lo": -0.08809876117429848,
+    "hi": -0.039697014935707896
+   },
+   {
+    "cfg": "prune k8 m2 t8 trouble",
+    "cost": 9840.790000000006,
+    "solved": 0.8383333333333339,
+    "gain": -0.015233940698357484,
+    "lo": -0.0339072917621359,
+    "hi": -0.0002850608042874131
+   },
+   {
+    "cfg": "prune k8 m2 t8 verbal",
+    "cost": 10070.820000000003,
+    "solved": 0.8150000000000006,
+    "gain": -0.04002395002472703,
+    "lo": -0.07105111046459049,
+    "hi": -0.014068697058144147
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 8402.949999999993,
+    "solved": 0.8650000000000007,
+    "gain": 0.021448181118994825,
+    "lo": 0.012092008909374641,
+    "hi": 0.03297780130866268
+   },
+   {
+    "cfg": "prune k8 m4 t1 ptrue",
+    "cost": 9143.664999999999,
+    "solved": 0.8450000000000006,
+    "gain": -0.004152696578118009,
+    "lo": -0.022917343032610483,
+    "hi": 0.011051003297589497
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 8796.193999999996,
+    "solved": 0.8290000000000006,
+    "gain": -0.017676360861556106,
+    "lo": -0.030627490026223413,
+    "hi": -0.006744238517291387
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 8793.273333333334,
+    "solved": 0.8250000000000006,
+    "gain": -0.021653154542804476,
+    "lo": -0.03764913332101467,
+    "hi": -0.0073316295303529865
+   },
+   {
+    "cfg": "prune k8 m4 t1 verbal",
+    "cost": 9221.355000000005,
+    "solved": 0.8400000000000006,
+    "gain": -0.009644672224333628,
+    "lo": -0.030306266094800954,
+    "hi": 0.006003817343335459
+   },
+   {
+    "cfg": "prune k8 m4 t2 oracle",
+    "cost": 8664.410000000002,
+    "solved": 0.8650000000000007,
+    "gain": 0.01937073620887575,
+    "lo": 0.010551913501410812,
+    "hi": 0.030138092277165265
+   },
+   {
+    "cfg": "prune k8 m4 t2 ptrue",
+    "cost": 9316.455000000005,
+    "solved": 0.8400000000000006,
+    "gain": -0.010246897529457955,
+    "lo": -0.03009631364857927,
+    "hi": 0.007371868070487405
+   },
+   {
+    "cfg": "prune k8 m4 t2 random",
+    "cost": 9077.057999999994,
+    "solved": 0.8220000000000006,
+    "gain": -0.026730904560258728,
+    "lo": -0.0407068982058861,
+    "hi": -0.01362271719816499
+   },
+   {
+    "cfg": "prune k8 m4 t2 trouble",
+    "cost": 9069.191666666677,
+    "solved": 0.8316666666666673,
+    "gain": -0.01701442396097519,
+    "lo": -0.03425388721406185,
+    "hi": -0.00325271044461229
+   },
+   {
+    "cfg": "prune k8 m4 t2 verbal",
+    "cost": 9491.395,
+    "solved": 0.8400000000000006,
+    "gain": -0.011354713458779142,
+    "lo": -0.03440268395857591,
+    "hi": 0.007535700955626097
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 8952.38,
+    "solved": 0.8650000000000007,
+    "gain": 0.01708265462558589,
+    "lo": 0.009183125307645238,
+    "hi": 0.026857290780632325
+   },
+   {
+    "cfg": "prune k8 m4 t3 ptrue",
+    "cost": 9621.27,
+    "solved": 0.8050000000000006,
+    "gain": -0.047177153117065274,
+    "lo": -0.07975919537509367,
+    "hi": -0.019763767794540827
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 9366.194000000003,
+    "solved": 0.8180000000000006,
+    "gain": -0.03256187212936945,
+    "lo": -0.049162391168015566,
+    "hi": -0.018482941420668482
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 9314.494999999999,
+    "solved": 0.8433333333333339,
+    "gain": -0.006901152402244093,
+    "lo": -0.02375577413946693,
+    "hi": 0.0068360718876124904
+   },
+   {
+    "cfg": "prune k8 m4 t3 verbal",
+    "cost": 9740.374999999996,
+    "solved": 0.8200000000000006,
+    "gain": -0.032931391234487184,
+    "lo": -0.061968475822414805,
+    "hi": -0.007872294993371273
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 9631.075000000004,
+    "solved": 0.8650000000000007,
+    "gain": 0.012760756250792316,
+    "lo": 0.006551508017187751,
+    "hi": 0.020095725475891568
+   },
+   {
+    "cfg": "prune k8 m4 t5 ptrue",
+    "cost": 10037.425000000005,
+    "solved": 0.8150000000000006,
+    "gain": -0.03981247458766468,
+    "lo": -0.07096640002867059,
+    "hi": -0.015016414145531058
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 9973.441000000003,
+    "solved": 0.8290000000000006,
+    "gain": -0.02540729284294252,
+    "lo": -0.04031041542812147,
+    "hi": -0.012533444479183295
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 9889.31333333333,
+    "solved": 0.8400000000000005,
+    "gain": -0.013874550364207261,
+    "lo": -0.03029087895674585,
+    "hi": 0.0007319749590478452
+   },
+   {
+    "cfg": "prune k8 m4 t5 verbal",
+    "cost": 10119.665,
+    "solved": 0.8400000000000006,
+    "gain": -0.015333263326817281,
+    "lo": -0.036316489294994855,
+    "hi": 0.002575356638816957
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 10586.945000000005,
+    "solved": 0.8650000000000007,
+    "gain": 0.006872110849697521,
+    "lo": 0.003230858580971191,
+    "hi": 0.011512504195052538
+   },
+   {
+    "cfg": "prune k8 m4 t8 ptrue",
+    "cost": 10803.250000000002,
+    "solved": 0.8400000000000006,
+    "gain": -0.019213360744105623,
+    "lo": -0.03962784118901012,
+    "hi": -0.0020003061603653784
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 10735.053000000007,
+    "solved": 0.8370000000000006,
+    "gain": -0.021871131455450277,
+    "lo": -0.035516085810864906,
+    "hi": -0.010237516884433463
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 10653.253333333338,
+    "solved": 0.8550000000000006,
+    "gain": -0.0034606406459487538,
+    "lo": -0.01891451180977228,
+    "hi": 0.007050378976260401
+   },
+   {
+    "cfg": "prune k8 m4 t8 verbal",
+    "cost": 10890.215000000007,
+    "solved": 0.8450000000000006,
+    "gain": -0.014649772464385258,
+    "lo": -0.035075516254545636,
+    "hi": 0.000548296220199037
+   }
+  ],
+  "textcraft|any|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 1822.5154999999997,
+    "solved": 0.7635000000000001,
+    "gain": 0.04796430491652359,
+    "lo": 0.028294354896730954,
+    "hi": 0.07174950909865675
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 ptrue",
+    "cost": 2357.2330000000006,
+    "solved": 0.6317499999999999,
+    "gain": -0.1447456899589239,
+    "lo": -0.19301318182889857,
+    "hi": -0.09998626580436168
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 1768.0692500000002,
+    "solved": 0.6696500000000003,
+    "gain": -0.03772606760026265,
+    "lo": -0.05179348177579126,
+    "hi": -0.025279113536370895
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 2232.4808333333335,
+    "solved": 0.6320000000000002,
+    "gain": -0.13694340956583473,
+    "lo": -0.18212422804050932,
+    "hi": -0.08826370381215651
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 verbal",
+    "cost": 2369.930750000001,
+    "solved": 0.6212499999999999,
+    "gain": -0.1560143897813293,
+    "lo": -0.20379453943583642,
+    "hi": -0.11195745721745427
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 oracle",
+    "cost": 1930.1172500000007,
+    "solved": 0.7749999999999999,
+    "gain": 0.04333848915250149,
+    "lo": 0.020771230565975463,
+    "hi": 0.06792339732696304
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 ptrue",
+    "cost": 1907.2742499999995,
+    "solved": 0.6559999999999998,
+    "gain": -0.07223812777521987,
+    "lo": -0.10867434726880061,
+    "hi": -0.043523205558606705
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 random",
+    "cost": 1804.2497500000004,
+    "solved": 0.6663000000000003,
+    "gain": -0.04649828496429431,
+    "lo": -0.06098485085421573,
+    "hi": -0.03385360783363837
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 trouble",
+    "cost": 1983.4721666666671,
+    "solved": 0.6635833333333335,
+    "gain": -0.07607425152105973,
+    "lo": -0.11008435296681723,
+    "hi": -0.04370093715842548
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 verbal",
+    "cost": 2148.495750000001,
+    "solved": 0.6362499999999995,
+    "gain": -0.12760909788518104,
+    "lo": -0.16816872014179782,
+    "hi": -0.07960244039873664
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 1810.8577500000006,
+    "solved": 0.7539999999999997,
+    "gain": 0.04021140223346287,
+    "lo": 0.019846563979218034,
+    "hi": 0.0606485936888484
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 ptrue",
+    "cost": 1792.1524999999992,
+    "solved": 0.6562499999999996,
+    "gain": -0.05473532165513573,
+    "lo": -0.0807086207731359,
+    "hi": -0.034987841017931474
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 1798.8539999999996,
+    "solved": 0.6658000000000003,
+    "gain": -0.04618964690395855,
+    "lo": -0.06071853404969753,
+    "hi": -0.033018301857276215
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 1820.1536666666664,
+    "solved": 0.6775000000000002,
+    "gain": -0.03768173718596379,
+    "lo": -0.06170717646116493,
+    "hi": -0.016999123805356686
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 verbal",
+    "cost": 1991.5637500000014,
+    "solved": 0.6462499999999997,
+    "gain": -0.0946202359690137,
+    "lo": -0.13423951702546985,
+    "hi": -0.056476407982085336
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 1808.1062499999998,
+    "solved": 0.759,
+    "gain": 0.0456237578138764,
+    "lo": 0.02963382327162379,
+    "hi": 0.06472983061339171
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 ptrue",
+    "cost": 1898.6377500000017,
+    "solved": 0.6892499999999997,
+    "gain": -0.03769381232174507,
+    "lo": -0.06787917323602359,
+    "hi": -0.010110575801299511
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 1785.80935,
+    "solved": 0.6702500000000001,
+    "gain": -0.03978470079382446,
+    "lo": -0.054068747124573345,
+    "hi": -0.026327191635447965
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 1791.5629166666665,
+    "solved": 0.6889166666666668,
+    "gain": -0.02198029664661194,
+    "lo": -0.04434128722727951,
+    "hi": -0.00029927062400782043
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 verbal",
+    "cost": 1893.3614999999998,
+    "solved": 0.6852499999999997,
+    "gain": -0.040903083217200265,
+    "lo": -0.0646436361623735,
+    "hi": -0.019237414382127394
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 1701.8672499999989,
+    "solved": 0.7207499999999999,
+    "gain": 0.023295344042296606,
+    "lo": 0.009275756441010372,
+    "hi": 0.03947917317880512
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 ptrue",
+    "cost": 1744.41375,
+    "solved": 0.6924999999999997,
+    "gain": -0.011330918615178764,
+    "lo": -0.027039241375532503,
+    "hi": 0.004430077164413719
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 1720.3256000000001,
+    "solved": 0.6738000000000001,
+    "gain": -0.02642093021818559,
+    "lo": -0.038870105749865616,
+    "hi": -0.01469332160478892
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 1784.2445000000002,
+    "solved": 0.6898333333333332,
+    "gain": -0.019966850059070618,
+    "lo": -0.043122090403280806,
+    "hi": 0.002267430158096567
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 verbal",
+    "cost": 1801.9862499999995,
+    "solved": 0.6872499999999997,
+    "gain": -0.025209063864434778,
+    "lo": -0.04885510398452176,
+    "hi": -0.0020336452505058636
+   },
+   {
+    "cfg": "abort q0.25 N2 t1 oracle",
+    "cost": 2385.171999999999,
+    "solved": 0.8332500000000003,
+    "gain": 0.0550629313056169,
+    "lo": 0.035763178061393903,
+    "hi": 0.08034273175678366
+   },
+   {
+    "cfg": "abort q0.25 N2 t1 ptrue",
+    "cost": 2852.4829999999997,
+    "solved": 0.7027500000000001,
+    "gain": -0.10176334823769184,
+    "lo": -0.1510643036623931,
+    "hi": -0.06064068366628546
+   },
+   {
+    "cfg": "abort q0.25 N2 t1 random",
+    "cost": 2505.8493999999987,
+    "solved": 0.7612500000000003,
+    "gain": -0.024242669761370017,
+    "lo": -0.03590827487902386,
+    "hi": -0.014531799690521248
+   },
+   {
+    "cfg": "abort q0.25 N2 t1 trouble",
+    "cost": 2732.599166666667,
+    "solved": 0.7001666666666672,
+    "gain": -0.09838755651761877,
+    "lo": -0.14381084888838638,
+    "hi": -0.0600212686135909
+   },
+   {
+    "cfg": "abort q0.25 N2 t1 verbal",
+    "cost": 2830.8902499999995,
+    "solved": 0.70325,
+    "gain": -0.10019002672369626,
+    "lo": -0.1465833339184196,
+    "hi": -0.06158847471417029
+   },
+   {
+    "cfg": "abort q0.25 N2 t2 oracle",
+    "cost": 2469.327749999999,
+    "solved": 0.8450000000000005,
+    "gain": 0.06171828776015553,
+    "lo": 0.04097723879671204,
+    "hi": 0.08843031409443128
+   },
+   {
+    "cfg": "abort q0.25 N2 t2 ptrue",
+    "cost": 2743.939500000001,
+    "solved": 0.7480000000000001,
+    "gain": -0.05111792274745164,
+    "lo": -0.07950077963845933,
+    "hi": -0.026147239861020913
+   },
+   {
+    "cfg": "abort q0.25 N2 t2 random",
+    "cost": 2569.7583000000004,
+    "solved": 0.7632500000000003,
+    "gain": -0.02611160402768653,
+    "lo": -0.03717707321931324,
+    "hi": -0.016935493793171785
+   },
+   {
+    "cfg": "abort q0.25 N2 t2 trouble",
+    "cost": 2642.664333333333,
+    "solved": 0.7495000000000004,
+    "gain": -0.044275209184159725,
+    "lo": -0.06824856804698082,
+    "hi": -0.021789982189300738
+   },
+   {
+    "cfg": "abort q0.25 N2 t2 verbal",
+    "cost": 2775.6775000000002,
+    "solved": 0.7180000000000002,
+    "gain": -0.08269553922572281,
+    "lo": -0.124702175342454,
+    "hi": -0.04401464090440369
+   },
+   {
+    "cfg": "abort q0.25 N2 t3 oracle",
+    "cost": 2472.577250000001,
+    "solved": 0.8345000000000002,
+    "gain": 0.05102156865063523,
+    "lo": 0.031126761260790944,
+    "hi": 0.07676149530926381
+   },
+   {
+    "cfg": "abort q0.25 N2 t3 ptrue",
+    "cost": 2607.898499999999,
+    "solved": 0.7555000000000004,
+    "gain": -0.03617054576669543,
+    "lo": -0.0640101151472941,
+    "hi": -0.015037761725827978
+   },
+   {
+    "cfg": "abort q0.25 N2 t3 random",
+    "cost": 2584.6836499999995,
+    "solved": 0.7606500000000006,
+    "gain": -0.029615158901135197,
+    "lo": -0.04277987213714808,
+    "hi": -0.018664601514916026
+   },
+   {
+    "cfg": "abort q0.25 N2 t3 trouble",
+    "cost": 2484.951250000002,
+    "solved": 0.7662500000000008,
+    "gain": -0.017977531906742006,
+    "lo": -0.03625115438889383,
+    "hi": -0.0004940498763005488
+   },
+   {
+    "cfg": "abort q0.25 N2 t3 verbal",
+    "cost": 2723.0327500000003,
+    "solved": 0.7402500000000002,
+    "gain": -0.05782870057506828,
+    "lo": -0.08869926017703864,
+    "hi": -0.028479918243664384
+   },
+   {
+    "cfg": "abort q0.25 N2 t5 oracle",
+    "cost": 2478.5185000000006,
+    "solved": 0.8290000000000004,
+    "gain": 0.04516189565188644,
+    "lo": 0.028595515840727656,
+    "hi": 0.06667581252611958
+   },
+   {
+    "cfg": "abort q0.25 N2 t5 ptrue",
+    "cost": 2675.8197500000006,
+    "solved": 0.7750000000000001,
+    "gain": -0.020731860610715636,
+    "lo": -0.045294570209090605,
+    "hi": 0.006034977276336072
+   },
+   {
+    "cfg": "abort q0.25 N2 t5 random",
+    "cost": 2590.9259499999985,
+    "solved": 0.7619500000000005,
+    "gain": -0.028693056946174744,
+    "lo": -0.041780637382349176,
+    "hi": -0.018113705074229325
+   },
+   {
+    "cfg": "abort q0.25 N2 t5 trouble",
+    "cost": 2434.7979166666682,
+    "solved": 0.7765000000000005,
+    "gain": -0.004691335854184242,
+    "lo": -0.01665660203284717,
+    "hi": 0.008374743695509432
+   },
+   {
+    "cfg": "abort q0.25 N2 t5 verbal",
+    "cost": 2566.6897500000014,
+    "solved": 0.7852500000000002,
+    "gain": -0.003925839318187574,
+    "lo": -0.018632341284483083,
+    "hi": 0.011508040959273543
+   },
+   {
+    "cfg": "abort q0.25 N2 t8 oracle",
+    "cost": 2442.7017500000006,
+    "solved": 0.7949999999999999,
+    "gain": 0.01333017974663775,
+    "lo": 0.003405280974585626,
+    "hi": 0.025380652736882035
+   },
+   {
+    "cfg": "abort q0.25 N2 t8 ptrue",
+    "cost": 2495.193500000001,
+    "solved": 0.7752500000000003,
+    "gain": -0.009597580006290074,
+    "lo": -0.025592898046312252,
+    "hi": 0.005715763238076148
+   },
+   {
+    "cfg": "abort q0.25 N2 t8 random",
+    "cost": 2492.3991,
+    "solved": 0.7656500000000005,
+    "gain": -0.019028411863608707,
+    "lo": -0.029958806026418115,
+    "hi": -0.009584360382345796
+   },
+   {
+    "cfg": "abort q0.25 N2 t8 trouble",
+    "cost": 2454.9245833333334,
+    "solved": 0.7790000000000006,
+    "gain": -0.003409769442203836,
+    "lo": -0.01610846328223703,
+    "hi": 0.010480898683883196
+   },
+   {
+    "cfg": "abort q0.25 N2 t8 verbal",
+    "cost": 2480.9392500000013,
+    "solved": 0.7842500000000001,
+    "gain": 0.0002653476339232741,
+    "lo": -0.015027053122999987,
+    "hi": 0.017919222705079903
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 2431.9330000000023,
+    "solved": 0.8600000000000007,
+    "gain": 0.07898210124552818,
+    "lo": 0.055810780153301695,
+    "hi": 0.10891221793608474
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 ptrue",
+    "cost": 3604.2175000000007,
+    "solved": 0.46625000000000016,
+    "gain": -0.3786154775153894,
+    "lo": -0.4481830366455414,
+    "hi": -0.30958488944022566
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 2372.2204499999984,
+    "solved": 0.66345,
+    "gain": -0.11395300425896182,
+    "lo": -0.13973929979336758,
+    "hi": -0.0909168195344052
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 2636.590333333332,
+    "solved": 0.6200833333333334,
+    "gain": -0.1733241663966879,
+    "lo": -0.22102380494253412,
+    "hi": -0.13139925442039435
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 verbal",
+    "cost": 3618.1207500000023,
+    "solved": 0.47500000000000003,
+    "gain": -0.37012168828570474,
+    "lo": -0.43820903981513964,
+    "hi": -0.3062565223525442
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 oracle",
+    "cost": 2505.8495000000003,
+    "solved": 0.8500000000000006,
+    "gain": 0.0645073241848032,
+    "lo": 0.04037600790646473,
+    "hi": 0.09263525252874588
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 ptrue",
+    "cost": 3140.507499999997,
+    "solved": 0.5605000000000001,
+    "gain": -0.259690549336866,
+    "lo": -0.33009425257464137,
+    "hi": -0.20348802702532381
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 random",
+    "cost": 2484.49855,
+    "solved": 0.6574000000000001,
+    "gain": -0.12680012623175263,
+    "lo": -0.1519631121141162,
+    "hi": -0.10382848069592042
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 trouble",
+    "cost": 2831.5628333333343,
+    "solved": 0.5850000000000002,
+    "gain": -0.21847345915641647,
+    "lo": -0.2746409944673834,
+    "hi": -0.16959177972839595
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 verbal",
+    "cost": 3032.79,
+    "solved": 0.5945,
+    "gain": -0.21897595754979948,
+    "lo": -0.28627252932150926,
+    "hi": -0.16260718015501194
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 2558.228499999999,
+    "solved": 0.8600000000000007,
+    "gain": 0.07133639012185766,
+    "lo": 0.04854776993313417,
+    "hi": 0.10082534633637885
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 ptrue",
+    "cost": 2476.0815000000007,
+    "solved": 0.6382499999999999,
+    "gain": -0.14544057258325804,
+    "lo": -0.19464590734404655,
+    "hi": -0.10238306685699736
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 2462.6928499999995,
+    "solved": 0.6545000000000003,
+    "gain": -0.1283800468698636,
+    "lo": -0.15634595069282248,
+    "hi": -0.10339732870460237
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 2483.2724999999996,
+    "solved": 0.6468333333333335,
+    "gain": -0.13729256995205008,
+    "lo": -0.17644177969829733,
+    "hi": -0.10299707718357042
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 verbal",
+    "cost": 2481.30625,
+    "solved": 0.6435000000000002,
+    "gain": -0.14050686991129702,
+    "lo": -0.18865283006727057,
+    "hi": -0.0963649103409984
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 2653.330749999999,
+    "solved": 0.8650000000000007,
+    "gain": 0.07057906439995054,
+    "lo": 0.047193390823325125,
+    "hi": 0.10334380210934056
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 ptrue",
+    "cost": 2517.9887500000004,
+    "solved": 0.7187500000000002,
+    "gain": -0.06747756501360913,
+    "lo": -0.09730331205870417,
+    "hi": -0.037875957313575515
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 2308.0216,
+    "solved": 0.6631500000000001,
+    "gain": -0.11036651692115584,
+    "lo": -0.13631429004833429,
+    "hi": -0.08692283332426705
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 2245.073166666668,
+    "solved": 0.6879166666666665,
+    "gain": -0.08178906097890715,
+    "lo": -0.11319336967893481,
+    "hi": -0.04748699962770351
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 verbal",
+    "cost": 2611.888999999998,
+    "solved": 0.7100000000000002,
+    "gain": -0.08191212373454881,
+    "lo": -0.11555646617026397,
+    "hi": -0.046398626554412875
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 2255.3432500000004,
+    "solved": 0.7875000000000002,
+    "gain": 0.01717253927302076,
+    "lo": -0.003297661458677703,
+    "hi": 0.0423199518530017
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 ptrue",
+    "cost": 2233.5905000000002,
+    "solved": 0.7530000000000003,
+    "gain": -0.016010586866505583,
+    "lo": -0.037567603666051164,
+    "hi": 0.007555649269640236
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 2164.5066000000006,
+    "solved": 0.6865000000000006,
+    "gain": -0.0783283670510998,
+    "lo": -0.09931644877730822,
+    "hi": -0.05629037008011619
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 2131.8401666666655,
+    "solved": 0.7389166666666669,
+    "gain": -0.02297619812765639,
+    "lo": -0.04517069886227175,
+    "hi": 0.006468761276406491
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 verbal",
+    "cost": 2204.365999999999,
+    "solved": 0.7607500000000001,
+    "gain": -0.006491386184504289,
+    "lo": -0.028011956990062026,
+    "hi": 0.020245881820365026
+   },
+   {
+    "cfg": "abort q0.5 N2 t1 oracle",
+    "cost": 2421.1715,
+    "solved": 0.8600000000000007,
+    "gain": 0.07963358384195796,
+    "lo": 0.05672948662350727,
+    "hi": 0.10924575717199046
+   },
+   {
+    "cfg": "abort q0.5 N2 t1 ptrue",
+    "cost": 3911.9964999999993,
+    "solved": 0.5125000000000002,
+    "gain": -0.3395751774312197,
+    "lo": -0.41188612690086124,
+    "hi": -0.2724610247405893
+   },
+   {
+    "cfg": "abort q0.5 N2 t1 random",
+    "cost": 3240.6680499999998,
+    "solved": 0.7507000000000004,
+    "gain": -0.07737539442536467,
+    "lo": -0.10701415527483839,
+    "hi": -0.052054238274463566
+   },
+   {
+    "cfg": "abort q0.5 N2 t1 trouble",
+    "cost": 3201.175499999999,
+    "solved": 0.6959166666666668,
+    "gain": -0.12904979276483286,
+    "lo": -0.18138847826962365,
+    "hi": -0.08546623923876043
+   },
+   {
+    "cfg": "abort q0.5 N2 t1 verbal",
+    "cost": 3882.2862500000006,
+    "solved": 0.5222500000000002,
+    "gain": -0.3289095427217721,
+    "lo": -0.39462246218330727,
+    "hi": -0.2679531810456047
+   },
+   {
+    "cfg": "abort q0.5 N2 t2 oracle",
+    "cost": 2510.8922500000003,
+    "solved": 0.8500000000000006,
+    "gain": 0.06420204482196845,
+    "lo": 0.0409344359448725,
+    "hi": 0.09223865198246037
+   },
+   {
+    "cfg": "abort q0.5 N2 t2 ptrue",
+    "cost": 3506.1942499999977,
+    "solved": 0.6182500000000002,
+    "gain": -0.22480909322457254,
+    "lo": -0.28470712824682065,
+    "hi": -0.16603359569856618
+   },
+   {
+    "cfg": "abort q0.5 N2 t2 random",
+    "cost": 3391.551550000001,
+    "solved": 0.7456500000000007,
+    "gain": -0.09430325475970258,
+    "lo": -0.12064116616126994,
+    "hi": -0.06588283722989244
+   },
+   {
+    "cfg": "abort q0.5 N2 t2 trouble",
+    "cost": 3331.204749999999,
+    "solved": 0.6505000000000004,
+    "gain": -0.18470263019158073,
+    "lo": -0.2430275595364685,
+    "hi": -0.12714300187019983
+   },
+   {
+    "cfg": "abort q0.5 N2 t2 verbal",
+    "cost": 3413.5827499999987,
+    "solved": 0.6572500000000002,
+    "gain": -0.18410243731641818,
+    "lo": -0.2406391314151743,
+    "hi": -0.12078032112609646
+   },
+   {
+    "cfg": "abort q0.5 N2 t3 oracle",
+    "cost": 2554.4869999999996,
+    "solved": 0.8600000000000007,
+    "gain": 0.07156289406039229,
+    "lo": 0.048145053120341605,
+    "hi": 0.1011019442143212
+   },
+   {
+    "cfg": "abort q0.5 N2 t3 ptrue",
+    "cost": 3128.632249999998,
+    "solved": 0.7097500000000002,
+    "gain": -0.10950570516281544,
+    "lo": -0.1617441056049096,
+    "hi": -0.06604266286308906
+   },
+   {
+    "cfg": "abort q0.5 N2 t3 random",
+    "cost": 3420.0179499999977,
+    "solved": 0.7400500000000008,
+    "gain": -0.10142102595929847,
+    "lo": -0.1283265094822691,
+    "hi": -0.07040790807619192
+   },
+   {
+    "cfg": "abort q0.5 N2 t3 trouble",
+    "cost": 3107.6284166666683,
+    "solved": 0.7286666666666672,
+    "gain": -0.08893557341335934,
+    "lo": -0.13194294978404578,
+    "hi": -0.05763973264707624
+   },
+   {
+    "cfg": "abort q0.5 N2 t3 verbal",
+    "cost": 3164.3372499999996,
+    "solved": 0.7040000000000002,
+    "gain": -0.11806647640842927,
+    "lo": -0.1732466793202253,
+    "hi": -0.07386401805734075
+   },
+   {
+    "cfg": "abort q0.5 N2 t5 oracle",
+    "cost": 2672.30075,
+    "solved": 0.8650000000000007,
+    "gain": 0.06944306006440737,
+    "lo": 0.0464020154216443,
+    "hi": 0.10061009101588006
+   },
+   {
+    "cfg": "abort q0.5 N2 t5 ptrue",
+    "cost": 3176.6587500000023,
+    "solved": 0.7755000000000004,
+    "gain": -0.047536450302920974,
+    "lo": -0.08708488011211711,
+    "hi": -0.01643938548621531
+   },
+   {
+    "cfg": "abort q0.5 N2 t5 random",
+    "cost": 3309.48905,
+    "solved": 0.7523000000000007,
+    "gain": -0.08119312549648539,
+    "lo": -0.11149450581068729,
+    "hi": -0.05618224465711204
+   },
+   {
+    "cfg": "abort q0.5 N2 t5 trouble",
+    "cost": 2845.212999999999,
+    "solved": 0.7710000000000006,
+    "gain": -0.033151974748591995,
+    "lo": -0.06176904185203081,
+    "hi": -0.0059665019961602055
+   },
+   {
+    "cfg": "abort q0.5 N2 t5 verbal",
+    "cost": 3256.4959999999987,
+    "solved": 0.7655000000000003,
+    "gain": -0.06382140329630737,
+    "lo": -0.10407574968278203,
+    "hi": -0.02361387765538039
+   },
+   {
+    "cfg": "abort q0.5 N2 t8 oracle",
+    "cost": 2933.6032499999988,
+    "solved": 0.8515000000000006,
+    "gain": 0.04295436733602198,
+    "lo": 0.024713237810023745,
+    "hi": 0.06799772530818392
+   },
+   {
+    "cfg": "abort q0.5 N2 t8 ptrue",
+    "cost": 3069.0312500000023,
+    "solved": 0.8072500000000005,
+    "gain": -0.00802741930520745,
+    "lo": -0.03593497166965983,
+    "hi": 0.015440424834862632
+   },
+   {
+    "cfg": "abort q0.5 N2 t8 random",
+    "cost": 3163.8684500000013,
+    "solved": 0.7707000000000004,
+    "gain": -0.05132957150547601,
+    "lo": -0.07861526774159663,
+    "hi": -0.031309752965507615
+   },
+   {
+    "cfg": "abort q0.5 N2 t8 trouble",
+    "cost": 2735.5405000000014,
+    "solved": 0.8072500000000005,
+    "gain": 0.008549570503572745,
+    "lo": -0.007340274855065531,
+    "hi": 0.028707107345572604
+   },
+   {
+    "cfg": "abort q0.5 N2 t8 verbal",
+    "cost": 2906.1594999999993,
+    "solved": 0.8160000000000004,
+    "gain": 0.008818527403623877,
+    "lo": -0.013494992398924027,
+    "hi": 0.031290598014068645
+   }
+  ],
+  "musique|vote|prune": [
+   {
+    "cfg": "prune k4 m1 t1 oracle",
+    "cost": 4476.693714285712,
+    "solved": 0.40214285714285736,
+    "gain": 0.08527094795587215,
+    "lo": 0.06287538431822366,
+    "hi": 0.10934238724591597
+   },
+   {
+    "cfg": "prune k4 m1 t1 ptrue",
+    "cost": 4671.568857142856,
+    "solved": 0.30028571428571443,
+    "gain": -0.03690147693262852,
+    "lo": -0.058482837862516186,
+    "hi": -0.01833930881152295
+   },
+   {
+    "cfg": "prune k4 m1 t1 random",
+    "cost": 4501.410314285715,
+    "solved": 0.32137142857142864,
+    "gain": 0.004462564309426431,
+    "lo": -0.0019713215435484487,
+    "hi": 0.011249188139435557
+   },
+   {
+    "cfg": "prune k4 m1 t1 trouble",
+    "cost": 4522.943619047622,
+    "solved": 0.3137619047619049,
+    "gain": -0.014347864457959714,
+    "lo": -0.027656783456811874,
+    "hi": -0.00039503136444319953
+   },
+   {
+    "cfg": "prune k4 m1 t1 verbal",
+    "cost": 4755.864428571428,
+    "solved": 0.3194285714285716,
+    "gain": -0.013953883731285144,
+    "lo": -0.03535906815131354,
+    "hi": 0.006429153717944272
+   },
+   {
+    "cfg": "prune k4 m1 t2 oracle",
+    "cost": 5566.954428571427,
+    "solved": 0.393857142857143,
+    "gain": 0.07194126651360738,
+    "lo": 0.052045967361920666,
+    "hi": 0.09443305806048448
+   },
+   {
+    "cfg": "prune k4 m1 t2 ptrue",
+    "cost": 5599.296285714285,
+    "solved": 0.3241428571428573,
+    "gain": -0.017098333061631332,
+    "lo": -0.035716048306299465,
+    "hi": -4.631345718082414e-05
+   },
+   {
+    "cfg": "prune k4 m1 t2 random",
+    "cost": 5588.183857142858,
+    "solved": 0.3095857142857143,
+    "gain": -0.012453688319380318,
+    "lo": -0.0213181718516735,
+    "hi": -0.004346885541009301
+   },
+   {
+    "cfg": "prune k4 m1 t2 trouble",
+    "cost": 5548.862857142858,
+    "solved": 0.31504761904761913,
+    "gain": -0.015581285074709572,
+    "lo": -0.026638109035488307,
+    "hi": -0.00546292093842064
+   },
+   {
+    "cfg": "prune k4 m1 t2 verbal",
+    "cost": 5704.122571428569,
+    "solved": 0.319857142857143,
+    "gain": -0.016798020800351088,
+    "lo": -0.03554283656911525,
+    "hi": 0.0011344622054960405
+   },
+   {
+    "cfg": "prune k4 m1 t3 oracle",
+    "cost": 6339.681571428569,
+    "solved": 0.37617857142857164,
+    "gain": 0.04976647914398541,
+    "lo": 0.03242279600975688,
+    "hi": 0.06758799735324222
+   },
+   {
+    "cfg": "prune k4 m1 t3 ptrue",
+    "cost": 6367.206571428574,
+    "solved": 0.330857142857143,
+    "gain": -0.012586940272480474,
+    "lo": -0.02847028273972598,
+    "hi": 0.0009200964119086
+   },
+   {
+    "cfg": "prune k4 m1 t3 random",
+    "cost": 6408.513914285711,
+    "solved": 0.3221166666666668,
+    "gain": -0.004695935785156313,
+    "lo": -0.013108065049697127,
+    "hi": 0.0039820603266750385
+   },
+   {
+    "cfg": "prune k4 m1 t3 trouble",
+    "cost": 6380.440666666668,
+    "solved": 0.31775793650793666,
+    "gain": -0.0137413022976981,
+    "lo": -0.02722737187262746,
+    "hi": -0.002755383133417972
+   },
+   {
+    "cfg": "prune k4 m1 t3 verbal",
+    "cost": 6440.096285714285,
+    "solved": 0.3323690476190478,
+    "gain": -0.006250725230886434,
+    "lo": -0.02307531338097808,
+    "hi": 0.007271477143370725
+   },
+   {
+    "cfg": "prune k4 m1 t5 oracle",
+    "cost": 7532.010999999999,
+    "solved": 0.35536904761904775,
+    "gain": 0.02313646005384834,
+    "lo": 0.011175949377647846,
+    "hi": 0.03673996296693855
+   },
+   {
+    "cfg": "prune k4 m1 t5 ptrue",
+    "cost": 7539.477571428572,
+    "solved": 0.33586904761904773,
+    "gain": -0.010194837043580152,
+    "lo": -0.024505684592348836,
+    "hi": 0.0017900932562555632
+   },
+   {
+    "cfg": "prune k4 m1 t5 random",
+    "cost": 7587.513885714292,
+    "solved": 0.331254761904762,
+    "gain": -0.0011313483785572176,
+    "lo": -0.009699402309732227,
+    "hi": 0.0066038921903570505
+   },
+   {
+    "cfg": "prune k4 m1 t5 trouble",
+    "cost": 7529.722095238095,
+    "solved": 0.3310198412698414,
+    "gain": -0.0024598678167166987,
+    "lo": -0.013949746975607564,
+    "hi": 0.003463353465319681
+   },
+   {
+    "cfg": "prune k4 m1 t5 verbal",
+    "cost": 7611.064857142859,
+    "solved": 0.3384047619047621,
+    "gain": -0.002914120182151092,
+    "lo": -0.018063765860121817,
+    "hi": 0.009442660103990941
+   },
+   {
+    "cfg": "prune k4 m1 t8 oracle",
+    "cost": 8701.26085714286,
+    "solved": 0.3534166666666667,
+    "gain": 0.01794989742028802,
+    "lo": 0.008847958403583584,
+    "hi": 0.028791498748046387
+   },
+   {
+    "cfg": "prune k4 m1 t8 ptrue",
+    "cost": 8729.229142857144,
+    "solved": 0.3459880952380955,
+    "gain": -4.0784062402821064e-05,
+    "lo": -0.014420752195038418,
+    "hi": 0.011449457225415738
+   },
+   {
+    "cfg": "prune k4 m1 t8 random",
+    "cost": 8700.966571428573,
+    "solved": 0.33764285714285724,
+    "gain": 0.002176901899970052,
+    "lo": -0.0033193892537667705,
+    "hi": 0.008099658433782077
+   },
+   {
+    "cfg": "prune k4 m1 t8 trouble",
+    "cost": 8693.627952380954,
+    "solved": 0.3426746031746032,
+    "gain": 0.005488233535980602,
+    "lo": -0.007097471088963072,
+    "hi": 0.01108597755525332
+   },
+   {
+    "cfg": "prune k4 m1 t8 verbal",
+    "cost": 8757.766857142858,
+    "solved": 0.3418571428571431,
+    "gain": -0.000811937196958934,
+    "lo": -0.015438341377630727,
+    "hi": 0.008244657191019397
+   },
+   {
+    "cfg": "prune k4 m2 t1 oracle",
+    "cost": 6143.443571428568,
+    "solved": 0.37764285714285734,
+    "gain": 0.052372601833969246,
+    "lo": 0.03891012287468408,
+    "hi": 0.06743896238098272
+   },
+   {
+    "cfg": "prune k4 m2 t1 ptrue",
+    "cost": 6332.823857142858,
+    "solved": 0.3149285714285715,
+    "gain": -0.028416878515045818,
+    "lo": -0.045199707766375184,
+    "hi": -0.013676663102004365
+   },
+   {
+    "cfg": "prune k4 m2 t1 random",
+    "cost": 6188.676314285718,
+    "solved": 0.3213428571428572,
+    "gain": -0.004190590913136616,
+    "lo": -0.01063410640329436,
+    "hi": 0.0024998244607505314
+   },
+   {
+    "cfg": "prune k4 m2 t1 trouble",
+    "cost": 6206.473428571426,
+    "solved": 0.3177142857142859,
+    "gain": -0.01360287786117892,
+    "lo": -0.026165440208306752,
+    "hi": -0.0034803960190346616
+   },
+   {
+    "cfg": "prune k4 m2 t1 verbal",
+    "cost": 6414.745857142862,
+    "solved": 0.3215714285714288,
+    "gain": -0.01698067381142626,
+    "lo": -0.03324254038582229,
+    "hi": -0.0022755402861828044
+   },
+   {
+    "cfg": "prune k4 m2 t2 oracle",
+    "cost": 6860.642,
+    "solved": 0.3706904761904764,
+    "gain": 0.04124710617059718,
+    "lo": 0.029474923732084674,
+    "hi": 0.054757871280142124
+   },
+   {
+    "cfg": "prune k4 m2 t2 ptrue",
+    "cost": 6897.483857142863,
+    "solved": 0.3247380952380956,
+    "gain": -0.02022718652995109,
+    "lo": -0.03594145890415327,
+    "hi": -0.005796589726608238
+   },
+   {
+    "cfg": "prune k4 m2 t2 random",
+    "cost": 6915.867114285712,
+    "solved": 0.31458095238095235,
+    "gain": -0.015183752331894507,
+    "lo": -0.023227444635698136,
+    "hi": -0.007363280185649029
+   },
+   {
+    "cfg": "prune k4 m2 t2 trouble",
+    "cost": 6919.546857142863,
+    "solved": 0.3174444444444446,
+    "gain": -0.014619026367122534,
+    "lo": -0.027256052197329288,
+    "hi": -0.007227037407673753
+   },
+   {
+    "cfg": "prune k4 m2 t2 verbal",
+    "cost": 7013.523999999997,
+    "solved": 0.32409523809523827,
+    "gain": -0.016055243442816725,
+    "lo": -0.032573858490982696,
+    "hi": -0.0020939180493407513
+   },
+   {
+    "cfg": "prune k4 m2 t3 oracle",
+    "cost": 7440.803571428571,
+    "solved": 0.35980952380952397,
+    "gain": 0.027829218844892034,
+    "lo": 0.018605861444477834,
+    "hi": 0.037947297803145257
+   },
+   {
+    "cfg": "prune k4 m2 t3 ptrue",
+    "cost": 7477.36714285715,
+    "solved": 0.334309523809524,
+    "gain": -0.011756188291786374,
+    "lo": -0.025066272213219793,
+    "hi": 0.0005242853914259697
+   },
+   {
+    "cfg": "prune k4 m2 t3 random",
+    "cost": 7510.868114285717,
+    "solved": 0.32684285714285716,
+    "gain": -0.005331248539067579,
+    "lo": -0.011904570818651905,
+    "hi": 0.0007055364952335629
+   },
+   {
+    "cfg": "prune k4 m2 t3 trouble",
+    "cost": 7454.996047619047,
+    "solved": 0.3273769841269844,
+    "gain": -0.005864746869489013,
+    "lo": -0.01951117376056726,
+    "hi": 0.001002673593452466
+   },
+   {
+    "cfg": "prune k4 m2 t3 verbal",
+    "cost": 7560.821571428568,
+    "solved": 0.3322619047619049,
+    "gain": -0.008997817768090832,
+    "lo": -0.024669201469702702,
+    "hi": 0.0026847080220038584
+   },
+   {
+    "cfg": "prune k4 m2 t5 oracle",
+    "cost": 8348.65642857143,
+    "solved": 0.3481666666666668,
+    "gain": 0.013675212299842587,
+    "lo": 0.007520725171829806,
+    "hi": 0.020609852902245086
+   },
+   {
+    "cfg": "prune k4 m2 t5 ptrue",
+    "cost": 8371.121714285713,
+    "solved": 0.3379285714285717,
+    "gain": -0.00811084425659675,
+    "lo": -0.02026391557225433,
+    "hi": 0.0031278067044820035
+   },
+   {
+    "cfg": "prune k4 m2 t5 random",
+    "cost": 8399.090400000006,
+    "solved": 0.3324880952380954,
+    "gain": -0.0021428610713691842,
+    "lo": -0.006497592896098787,
+    "hi": 0.0016111818382560984
+   },
+   {
+    "cfg": "prune k4 m2 t5 trouble",
+    "cost": 8327.245190476195,
+    "solved": 0.3345992063492064,
+    "gain": -0.0014203536869260014,
+    "lo": -0.014676270725653607,
+    "hi": 0.003499804157120067
+   },
+   {
+    "cfg": "prune k4 m2 t5 verbal",
+    "cost": 8411.64271428572,
+    "solved": 0.3411904761904763,
+    "gain": -0.0010710558571857542,
+    "lo": -0.015573066679747569,
+    "hi": 0.008523922544840096
+   },
+   {
+    "cfg": "prune k4 m2 t8 oracle",
+    "cost": 9080.548428571426,
+    "solved": 0.3454047619047621,
+    "gain": 0.008888871370987428,
+    "lo": 0.003649753244814025,
+    "hi": 0.014733581904429088
+   },
+   {
+    "cfg": "prune k4 m2 t8 ptrue",
+    "cost": 9127.749714285712,
+    "solved": 0.3400952380952384,
+    "gain": -0.005921915768409114,
+    "lo": -0.02043542454582887,
+    "hi": 0.004771346523326344
+   },
+   {
+    "cfg": "prune k4 m2 t8 random",
+    "cost": 9085.96294285715,
+    "solved": 0.3361285714285715,
+    "gain": -0.000402295821093579,
+    "lo": -0.0036827579682461,
+    "hi": 0.002373586428375277
+   },
+   {
+    "cfg": "prune k4 m2 t8 trouble",
+    "cost": 9088.882333333331,
+    "solved": 0.33763095238095253,
+    "gain": -0.0008141735504713088,
+    "lo": -0.01718336323543723,
+    "hi": 0.003688231516858742
+   },
+   {
+    "cfg": "prune k4 m2 t8 verbal",
+    "cost": 9155.775142857148,
+    "solved": 0.34107142857142864,
+    "gain": -0.00206629109287354,
+    "lo": -0.018570853524781952,
+    "hi": 0.0063417179899893225
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 7276.710000000002,
+    "solved": 0.4400000000000003,
+    "gain": 0.10847358298709353,
+    "lo": 0.07238434069764565,
+    "hi": 0.14619658077233091
+   },
+   {
+    "cfg": "prune k8 m1 t1 ptrue",
+    "cost": 7699.800000000004,
+    "solved": 0.28000000000000014,
+    "gain": -0.06605916758991742,
+    "lo": -0.1079676045322918,
+    "hi": -0.02987081260718314
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 7323.336000000004,
+    "solved": 0.32500000000000023,
+    "gain": -0.006655385987454965,
+    "lo": -0.02077175638230622,
+    "hi": 0.006683500886682504
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 7350.619999999996,
+    "solved": 0.3133333333333335,
+    "gain": -0.01957599399327642,
+    "lo": -0.04130213690386337,
+    "hi": -0.0019248787708069557
+   },
+   {
+    "cfg": "prune k8 m1 t1 verbal",
+    "cost": 7881.950000000001,
+    "solved": 0.3250000000000002,
+    "gain": -0.01663783903407745,
+    "lo": -0.0535246822686674,
+    "hi": 0.021129763885574793
+   },
+   {
+    "cfg": "prune k8 m1 t2 oracle",
+    "cost": 9769.705000000004,
+    "solved": 0.42500000000000027,
+    "gain": 0.0868090786155431,
+    "lo": 0.05204633075832706,
+    "hi": 0.1233117834718654
+   },
+   {
+    "cfg": "prune k8 m1 t2 ptrue",
+    "cost": 9896.780000000002,
+    "solved": 0.3275000000000002,
+    "gain": -0.018984348379612215,
+    "lo": -0.04967348148725728,
+    "hi": 0.007834366853190618
+   },
+   {
+    "cfg": "prune k8 m1 t2 random",
+    "cost": 9821.047999999995,
+    "solved": 0.30500000000000016,
+    "gain": -0.03327773047407434,
+    "lo": -0.05270941078938225,
+    "hi": -0.01575455670957838
+   },
+   {
+    "cfg": "prune k8 m1 t2 trouble",
+    "cost": 9738.564999999997,
+    "solved": 0.31583333333333363,
+    "gain": -0.023454671973858254,
+    "lo": -0.0447043424302221,
+    "hi": -0.010783687931335974
+   },
+   {
+    "cfg": "prune k8 m1 t2 verbal",
+    "cost": 10082.545000000004,
+    "solved": 0.31750000000000017,
+    "gain": -0.026574226250263566,
+    "lo": -0.06023796540895117,
+    "hi": 0.000977840448476437
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 11554.155,
+    "solved": 0.40100000000000025,
+    "gain": 0.05979198806828806,
+    "lo": 0.026525195941070154,
+    "hi": 0.09100010264865947
+   },
+   {
+    "cfg": "prune k8 m1 t3 ptrue",
+    "cost": 11643.319999999996,
+    "solved": 0.3335000000000002,
+    "gain": -0.01753213515950397,
+    "lo": -0.04622899562107697,
+    "hi": 0.007348898509902273
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 11676.705999999998,
+    "solved": 0.3227000000000002,
+    "gain": -0.018715217212698587,
+    "lo": -0.03748867785326435,
+    "hi": -0.0005035681362241528
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 11654.580000000002,
+    "solved": 0.31555555555555576,
+    "gain": -0.025822251729463064,
+    "lo": -0.0476061826563783,
+    "hi": -0.007687817606234475
+   },
+   {
+    "cfg": "prune k8 m1 t3 verbal",
+    "cost": 11779.689999999993,
+    "solved": 0.3360000000000002,
+    "gain": -0.00924094937659603,
+    "lo": -0.039291890424471496,
+    "hi": 0.012797528580725236
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 14234.695000000005,
+    "solved": 0.3775000000000002,
+    "gain": 0.03135442039085379,
+    "lo": 0.007120450946862753,
+    "hi": 0.05909902408910031
+   },
+   {
+    "cfg": "prune k8 m1 t5 ptrue",
+    "cost": 14230.39,
+    "solved": 0.3441666666666669,
+    "gain": -0.0035385452857766286,
+    "lo": -0.030490985613651753,
+    "hi": 0.01019749961512478
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 14281.04,
+    "solved": 0.3451666666666669,
+    "gain": -0.001065471225325354,
+    "lo": -0.016807119952254222,
+    "hi": 0.014139194931576353
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 14203.756666666675,
+    "solved": 0.3405555555555558,
+    "gain": -0.0055322407111061955,
+    "lo": -0.023785318185093066,
+    "hi": 0.007844775897898094
+   },
+   {
+    "cfg": "prune k8 m1 t5 verbal",
+    "cost": 14376.065000000004,
+    "solved": 0.3450000000000002,
+    "gain": -0.001374779664427006,
+    "lo": -0.0316289300067073,
+    "hi": 0.013409528974420116
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 16913.525000000005,
+    "solved": 0.38250000000000023,
+    "gain": 0.0331086925323984,
+    "lo": 0.011936232472645636,
+    "hi": 0.05606798156711994
+   },
+   {
+    "cfg": "prune k8 m1 t8 ptrue",
+    "cost": 17001.825000000004,
+    "solved": 0.37083333333333357,
+    "gain": 0.013898773818485477,
+    "lo": -0.011308004994109685,
+    "hi": 0.03334925750751708
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 16950.090000000007,
+    "solved": 0.3570000000000002,
+    "gain": 0.007515297548464028,
+    "lo": -0.004462802762465517,
+    "hi": 0.02097544494366929
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 16937.575000000004,
+    "solved": 0.36083333333333356,
+    "gain": 0.008446001823886218,
+    "lo": -0.021699622924730027,
+    "hi": 0.020641613043380823
+   },
+   {
+    "cfg": "prune k8 m1 t8 verbal",
+    "cost": 17056.779999999995,
+    "solved": 0.35833333333333356,
+    "gain": 0.008576121355311606,
+    "lo": -0.01700386726827914,
+    "hi": 0.02144808073057275
+   },
+   {
+    "cfg": "prune k8 m2 t1 oracle",
+    "cost": 8934.880000000003,
+    "solved": 0.41000000000000025,
+    "gain": 0.073887032896435,
+    "lo": 0.04885299318731568,
+    "hi": 0.09876799348082052
+   },
+   {
+    "cfg": "prune k8 m2 t1 ptrue",
+    "cost": 9317.285000000002,
+    "solved": 0.31000000000000016,
+    "gain": -0.0360115772781886,
+    "lo": -0.06939313187316112,
+    "hi": -0.007789503319443207
+   },
+   {
+    "cfg": "prune k8 m2 t1 random",
+    "cost": 8987.80800000001,
+    "solved": 0.32800000000000024,
+    "gain": -0.008259367607251822,
+    "lo": -0.02119133838109933,
+    "hi": 0.0042720823639240514
+   },
+   {
+    "cfg": "prune k8 m2 t1 trouble",
+    "cost": 9041.943333333329,
+    "solved": 0.3191666666666668,
+    "gain": -0.019128973858711817,
+    "lo": -0.03793344577952646,
+    "hi": -0.005900162876690791
+   },
+   {
+    "cfg": "prune k8 m2 t1 verbal",
+    "cost": 9508.655000000002,
+    "solved": 0.3250000000000002,
+    "gain": -0.01855322226722428,
+    "lo": -0.04712759095725482,
+    "hi": 0.006105468767764347
+   },
+   {
+    "cfg": "prune k8 m2 t2 oracle",
+    "cost": 11159.679999999998,
+    "solved": 0.39750000000000024,
+    "gain": 0.0569589536843762,
+    "lo": 0.032830458652481985,
+    "hi": 0.08104406125239987
+   },
+   {
+    "cfg": "prune k8 m2 t2 ptrue",
+    "cost": 11182.940000000004,
+    "solved": 0.32250000000000023,
+    "gain": -0.027333359249575417,
+    "lo": -0.054948338427488294,
+    "hi": -0.0029014465866277284
+   },
+   {
+    "cfg": "prune k8 m2 t2 random",
+    "cost": 11182.917999999996,
+    "solved": 0.3085000000000002,
+    "gain": -0.03208033637706409,
+    "lo": -0.05105550860617286,
+    "hi": -0.015582713355871731
+   },
+   {
+    "cfg": "prune k8 m2 t2 trouble",
+    "cost": 11074.811666666657,
+    "solved": 0.31833333333333347,
+    "gain": -0.02206422033959321,
+    "lo": -0.04176315300384516,
+    "hi": -0.008936070488335168
+   },
+   {
+    "cfg": "prune k8 m2 t2 verbal",
+    "cost": 11418.684999999994,
+    "solved": 0.31750000000000017,
+    "gain": -0.027492772065746518,
+    "lo": -0.05697785827833982,
+    "hi": -0.004745028324708717
+   },
+   {
+    "cfg": "prune k8 m2 t3 oracle",
+    "cost": 12690.764999999994,
+    "solved": 0.38250000000000023,
+    "gain": 0.039238009335380575,
+    "lo": 0.019256017669364838,
+    "hi": 0.05848306729032434
+   },
+   {
+    "cfg": "prune k8 m2 t3 ptrue",
+    "cost": 12684.955,
+    "solved": 0.33416666666666683,
+    "gain": -0.016948827301076608,
+    "lo": -0.04307197583341135,
+    "hi": 0.004133533525275566
+   },
+   {
+    "cfg": "prune k8 m2 t3 random",
+    "cost": 12858.066999999995,
+    "solved": 0.33150000000000024,
+    "gain": -0.012074459622148037,
+    "lo": -0.02588296389679151,
+    "hi": 0.001513162002831585
+   },
+   {
+    "cfg": "prune k8 m2 t3 trouble",
+    "cost": 12802.131666666664,
+    "solved": 0.32861111111111135,
+    "gain": -0.014858878419252708,
+    "lo": -0.033041049967035316,
+    "hi": -0.0009769254108250949
+   },
+   {
+    "cfg": "prune k8 m2 t3 verbal",
+    "cost": 12848.029999999993,
+    "solved": 0.3375000000000002,
+    "gain": -0.008269585836171212,
+    "lo": -0.034440698451448905,
+    "hi": 0.005054414397454194
+   },
+   {
+    "cfg": "prune k8 m2 t5 oracle",
+    "cost": 15100.77,
+    "solved": 0.37083333333333357,
+    "gain": 0.023678401872099908,
+    "lo": 0.0074990441657885555,
+    "hi": 0.04096377482029096
+   },
+   {
+    "cfg": "prune k8 m2 t5 ptrue",
+    "cost": 15103.770000000011,
+    "solved": 0.3491666666666669,
+    "gain": 7.643084749819895e-06,
+    "lo": -0.023472678622882992,
+    "hi": 0.010821071061993507
+   },
+   {
+    "cfg": "prune k8 m2 t5 random",
+    "cost": 15248.917999999996,
+    "solved": 0.3469166666666669,
+    "gain": -0.00039774751980431455,
+    "lo": -0.013087851178882578,
+    "hi": 0.01102478049855438
+   },
+   {
+    "cfg": "prune k8 m2 t5 trouble",
+    "cost": 15088.883333333339,
+    "solved": 0.3436111111111113,
+    "gain": -0.00353102424086682,
+    "lo": -0.02359264466820265,
+    "hi": 0.008452717914891467
+   },
+   {
+    "cfg": "prune k8 m2 t5 verbal",
+    "cost": 15242.559999999996,
+    "solved": 0.3541666666666669,
+    "gain": 0.006859096927417818,
+    "lo": -0.01945036575083205,
+    "hi": 0.017633558443727264
+   },
+   {
+    "cfg": "prune k8 m2 t8 oracle",
+    "cost": 17424.645000000004,
+    "solved": 0.36833333333333357,
+    "gain": 0.017636513922930697,
+    "lo": 0.00671324224775279,
+    "hi": 0.029751953430423337
+   },
+   {
+    "cfg": "prune k8 m2 t8 ptrue",
+    "cost": 17493.875000000004,
+    "solved": 0.3612500000000002,
+    "gain": 0.0006418260343927784,
+    "lo": -0.022555379338692127,
+    "hi": 0.015723069566496925
+   },
+   {
+    "cfg": "prune k8 m2 t8 random",
+    "cost": 17439.561,
+    "solved": 0.35233333333333355,
+    "gain": 0.0015984152061150336,
+    "lo": -0.008709964355647774,
+    "hi": 0.011148425592462754
+   },
+   {
+    "cfg": "prune k8 m2 t8 trouble",
+    "cost": 17430.738333333335,
+    "solved": 0.35847222222222247,
+    "gain": 0.007759839109678923,
+    "lo": -0.02275156672301073,
+    "hi": 0.013652855156606991
+   },
+   {
+    "cfg": "prune k8 m2 t8 verbal",
+    "cost": 17554.449999999997,
+    "solved": 0.36083333333333356,
+    "gain": 0.00980496364562733,
+    "lo": -0.0150505867605621,
+    "hi": 0.016247582460686017
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 12241.784999999994,
+    "solved": 0.37791666666666685,
+    "gain": 0.03549323329694637,
+    "lo": 0.019468728816182237,
+    "hi": 0.053836368092827734
+   },
+   {
+    "cfg": "prune k8 m4 t1 ptrue",
+    "cost": 12677.075,
+    "solved": 0.3216666666666668,
+    "gain": -0.029466215947173358,
+    "lo": -0.05725056722870361,
+    "hi": -0.006694259032741024
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 12363.246000000001,
+    "solved": 0.34558333333333346,
+    "gain": 0.0029330479711061064,
+    "lo": -0.0057239317418251315,
+    "hi": 0.011916488966521947
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 12405.590000000002,
+    "solved": 0.34375000000000017,
+    "gain": 0.0010206289990022377,
+    "lo": -0.013088412279870506,
+    "hi": 0.008587889995380868
+   },
+   {
+    "cfg": "prune k8 m4 t1 verbal",
+    "cost": 12781.870000000003,
+    "solved": 0.34375000000000017,
+    "gain": -0.0019953930155882094,
+    "lo": -0.027519981575445402,
+    "hi": 0.014107287918579533
+   },
+   {
+    "cfg": "prune k8 m4 t2 oracle",
+    "cost": 13742.204999999998,
+    "solved": 0.37250000000000016,
+    "gain": 0.027274241055838533,
+    "lo": 0.014609833203875563,
+    "hi": 0.04388862520977835
+   },
+   {
+    "cfg": "prune k8 m4 t2 ptrue",
+    "cost": 13783.619999999999,
+    "solved": 0.3366666666666669,
+    "gain": -0.012024424145758161,
+    "lo": -0.03732508187431363,
+    "hi": 0.004466321565418518
+   },
+   {
+    "cfg": "prune k8 m4 t2 random",
+    "cost": 13840.543000000009,
+    "solved": 0.33733333333333354,
+    "gain": -0.00807609091276984,
+    "lo": -0.015740906411831575,
+    "hi": -0.00023235919430438968
+   },
+   {
+    "cfg": "prune k8 m4 t2 trouble",
+    "cost": 13860.53999999999,
+    "solved": 0.337777777777778,
+    "gain": -0.007668994747148661,
+    "lo": -0.021588218868490834,
+    "hi": 0.0003760497608700073
+   },
+   {
+    "cfg": "prune k8 m4 t2 verbal",
+    "cost": 14012.730000000007,
+    "solved": 0.33875000000000016,
+    "gain": -0.007445483329113434,
+    "lo": -0.03849124350105468,
+    "hi": 0.009450604262964743
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 14937.58,
+    "solved": 0.3662500000000002,
+    "gain": 0.019270744119479877,
+    "lo": 0.0099787969495359,
+    "hi": 0.03129367278688485
+   },
+   {
+    "cfg": "prune k8 m4 t3 ptrue",
+    "cost": 14997.89,
+    "solved": 0.34625000000000017,
+    "gain": -0.002476783325553511,
+    "lo": -0.027610308966205446,
+    "hi": 0.00764873470371786
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 15038.549000000006,
+    "solved": 0.34583333333333344,
+    "gain": -0.001254616632051453,
+    "lo": -0.01098028671207279,
+    "hi": 0.007982567185745427
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 14921.476666666673,
+    "solved": 0.34486111111111134,
+    "gain": -0.0021008093785471194,
+    "lo": -0.018611888151202766,
+    "hi": 0.0075358446009853525
+   },
+   {
+    "cfg": "prune k8 m4 t3 verbal",
+    "cost": 15106.235000000002,
+    "solved": 0.34916666666666685,
+    "gain": 0.00200585208116949,
+    "lo": -0.027086543561854373,
+    "hi": 0.014380791868462485
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 16773.274999999998,
+    "solved": 0.3583333333333335,
+    "gain": 0.009300254950834752,
+    "lo": 0.002189214868044949,
+    "hi": 0.018479142094102164
+   },
+   {
+    "cfg": "prune k8 m4 t5 ptrue",
+    "cost": 16801.960000000003,
+    "solved": 0.34541666666666687,
+    "gain": -0.010674979515870764,
+    "lo": -0.04063859065229209,
+    "hi": 0.005675964702785954
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 16835.150999999998,
+    "solved": 0.3525166666666668,
+    "gain": 0.0033255434865221423,
+    "lo": -0.006174756301821868,
+    "hi": 0.012097571649066679
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 16700.98833333334,
+    "solved": 0.3511388888888891,
+    "gain": -0.0018246908519803373,
+    "lo": -0.03528058396007289,
+    "hi": 0.009052414483430046
+   },
+   {
+    "cfg": "prune k8 m4 t5 verbal",
+    "cost": 16865.309999999998,
+    "solved": 0.35750000000000015,
+    "gain": 0.00823184415691347,
+    "lo": -0.017804632911035005,
+    "hi": 0.014158645561711985
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 18230.700000000004,
+    "solved": 0.3579166666666668,
+    "gain": 0.005161007005335505,
+    "lo": 0.0010258026206794017,
+    "hi": 0.010280790255150048
+   },
+   {
+    "cfg": "prune k8 m4 t8 ptrue",
+    "cost": 18283.10000000001,
+    "solved": 0.3537500000000002,
+    "gain": -0.0127504783348798,
+    "lo": -0.03683232291779903,
+    "hi": 0.003749022588465965
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 18229.324000000008,
+    "solved": 0.35103333333333353,
+    "gain": -0.0017188117239257394,
+    "lo": -0.010229896646392816,
+    "hi": 0.004027093114209923
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 18217.416666666668,
+    "solved": 0.3521111111111113,
+    "gain": -0.0006106200201157486,
+    "lo": -0.03135870025416385,
+    "hi": 0.005298567394686326
+   },
+   {
+    "cfg": "prune k8 m4 t8 verbal",
+    "cost": 18350.824999999997,
+    "solved": 0.3575000000000002,
+    "gain": 0.004437514892337402,
+    "lo": -0.0197417266080863,
+    "hi": 0.008071509136629362
+   }
+  ],
+  "musique|vote|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 2667.6,
+    "solved": 0.3324999999999999,
+    "gain": 0.015235678280332343,
+    "lo": 0.004124950917076449,
+    "hi": 0.026402197870997336
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 ptrue",
+    "cost": 2938.8070000000016,
+    "solved": 0.2927500000000001,
+    "gain": -0.030322614176872598,
+    "lo": -0.052877391607143165,
+    "hi": -0.011787297376231265
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 2662.778499999999,
+    "solved": 0.31790000000000024,
+    "gain": 0.0006359329564105121,
+    "lo": -0.006618076379096611,
+    "hi": 0.008545740736081433
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 2705.5939166666685,
+    "solved": 0.31416666666666687,
+    "gain": -0.00309966192672817,
+    "lo": -0.012941935568721271,
+    "hi": 0.0025288094098113007
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 verbal",
+    "cost": 2749.166999999998,
+    "solved": 0.2885000000000001,
+    "gain": -0.02876863016385256,
+    "lo": -0.054609699929538034,
+    "hi": -0.010973327540486945
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 oracle",
+    "cost": 2762.8657499999986,
+    "solved": 0.33499999999999996,
+    "gain": 0.01773064625553533,
+    "lo": 0.007508250237085082,
+    "hi": 0.029086078824503234
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 ptrue",
+    "cost": 3432.2447499999994,
+    "solved": 0.3017500000000001,
+    "gain": -0.027266978986047186,
+    "lo": -0.05147821392634241,
+    "hi": -0.00791647111918643
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 random",
+    "cost": 2769.4290999999994,
+    "solved": 0.3133500000000001,
+    "gain": -0.003919700426666228,
+    "lo": -0.010877636300291628,
+    "hi": 0.0029529272685981153
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 trouble",
+    "cost": 2810.519083333333,
+    "solved": 0.30608333333333343,
+    "gain": -0.012589496115770427,
+    "lo": -0.02595150605902355,
+    "hi": -0.003691074587095059
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 verbal",
+    "cost": 3244.9479999999985,
+    "solved": 0.3015,
+    "gain": -0.02535539625170863,
+    "lo": -0.04648803937360623,
+    "hi": -0.006757806392963801
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 2726.049999999999,
+    "solved": 0.32675000000000004,
+    "gain": 0.009482590897412713,
+    "lo": -0.0019468764591474784,
+    "hi": 0.0227399385390059
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 ptrue",
+    "cost": 2902.6424999999995,
+    "solved": 0.31625000000000003,
+    "gain": -0.006402205190981003,
+    "lo": -0.01585206142871924,
+    "hi": 0.002830460271251078
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 2681.9724,
+    "solved": 0.31425000000000003,
+    "gain": -0.00301508088309399,
+    "lo": -0.010579691666454638,
+    "hi": 0.004555866140265971
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 2838.66825,
+    "solved": 0.31691666666666685,
+    "gain": -0.002184673224241429,
+    "lo": -0.016325642465463253,
+    "hi": 0.008423991303744261
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 verbal",
+    "cost": 2761.8590000000004,
+    "solved": 0.31725,
+    "gain": -1.9300567000946067e-05,
+    "lo": -0.012507157416172072,
+    "hi": 0.0102222957016021
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 2729.9444999999996,
+    "solved": 0.32249999999999995,
+    "gain": 0.0052323851863299575,
+    "lo": -0.003984936562694939,
+    "hi": 0.015019046929800715
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 ptrue",
+    "cost": 2695.70125,
+    "solved": 0.31650000000000006,
+    "gain": -0.003746532195317842,
+    "lo": -0.014876002319649393,
+    "hi": 0.0062953783657131845
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 2667.215950000001,
+    "solved": 0.31770000000000037,
+    "gain": 0.0004356985662081203,
+    "lo": -0.00708793404041202,
+    "hi": 0.007682269775848598
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 2955.5869999999995,
+    "solved": 0.32191666666666685,
+    "gain": 0.0010354905976224238,
+    "lo": -0.007373030807058821,
+    "hi": 0.008404163316294167
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 verbal",
+    "cost": 2716.0499999999997,
+    "solved": 0.31900000000000006,
+    "gain": 0.0017331191066376483,
+    "lo": -0.00989821582813483,
+    "hi": 0.012739817280893382
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 2766.7865,
+    "solved": 0.3205,
+    "gain": 0.0032304391579034974,
+    "lo": -0.004880183498114736,
+    "hi": 0.011696065264724484
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 ptrue",
+    "cost": 2701.0397499999985,
+    "solved": 0.3162500000000001,
+    "gain": -0.004058591766753383,
+    "lo": -0.011710847418861014,
+    "hi": 0.003340462775143835
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 2682.019249999999,
+    "solved": 0.3172,
+    "gain": -6.508335775423646e-05,
+    "lo": -0.006589664964782275,
+    "hi": 0.006835781642522856
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 3011.2337499999994,
+    "solved": 0.3180833333333334,
+    "gain": -0.0036449446662883966,
+    "lo": -0.012443518413938573,
+    "hi": 0.004251546384028816
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 verbal",
+    "cost": 2664.1840000000016,
+    "solved": 0.325,
+    "gain": 0.007735858716603705,
+    "lo": -0.0028545818328347657,
+    "hi": 0.01913635757414101
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 oracle",
+    "cost": 7941.361500000001,
+    "solved": 0.35362500000000013,
+    "gain": 0.018312199885974434,
+    "lo": 0.0095666700701421,
+    "hi": 0.029132502049071703
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 ptrue",
+    "cost": 6738.108750000002,
+    "solved": 0.30375000000000013,
+    "gain": -0.04075808474581755,
+    "lo": -0.06804246643336583,
+    "hi": -0.020710371913847343
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 random",
+    "cost": 7970.919349999997,
+    "solved": 0.33635833333333337,
+    "gain": 0.000958031085005917,
+    "lo": -0.0043751914360784004,
+    "hi": 0.006940974941181938
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 trouble",
+    "cost": 8005.523666666669,
+    "solved": 0.3328333333333336,
+    "gain": -0.0026694104513162453,
+    "lo": -0.03510692506504136,
+    "hi": 0.002898298547517622
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 verbal",
+    "cost": 7011.500249999998,
+    "solved": 0.3032083333333336,
+    "gain": -0.036936746003832954,
+    "lo": -0.067454090624549,
+    "hi": -0.01263909047158041
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 oracle",
+    "cost": 8254.679750000005,
+    "solved": 0.3559583333333335,
+    "gain": 0.019717995675450906,
+    "lo": 0.01017847134504824,
+    "hi": 0.031301429031103736
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 ptrue",
+    "cost": 7021.5920000000015,
+    "solved": 0.3079166666666668,
+    "gain": -0.037404642302652946,
+    "lo": -0.06418662375229363,
+    "hi": -0.015228313306148307
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 random",
+    "cost": 8311.0557,
+    "solved": 0.3316666666666668,
+    "gain": -0.004740564589643559,
+    "lo": -0.009445273338737983,
+    "hi": 9.015548602681593e-05
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 trouble",
+    "cost": 8093.518166666668,
+    "solved": 0.32541666666666685,
+    "gain": -0.010346573282515092,
+    "lo": -0.04099180419687272,
+    "hi": -0.00227811078341654
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 verbal",
+    "cost": 7385.5077500000025,
+    "solved": 0.3164583333333335,
+    "gain": -0.02459496384350779,
+    "lo": -0.048508424988139835,
+    "hi": -0.006479007047032395
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 oracle",
+    "cost": 8108.0312500000055,
+    "solved": 0.35458333333333336,
+    "gain": 0.018777129306352558,
+    "lo": 0.009144973750730138,
+    "hi": 0.030867252639886628
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 ptrue",
+    "cost": 7845.813500000001,
+    "solved": 0.32808333333333345,
+    "gain": -0.017971538187080194,
+    "lo": -0.03219493062234012,
+    "hi": -0.006028034912570688
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 random",
+    "cost": 8037.433550000004,
+    "solved": 0.32959166666666684,
+    "gain": -0.006005542138171782,
+    "lo": -0.01159689631190703,
+    "hi": -0.0005858856818260267
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 trouble",
+    "cost": 7829.437166666667,
+    "solved": 0.3296111111111113,
+    "gain": -0.005370351708525012,
+    "lo": -0.03990613036262515,
+    "hi": 0.0023369005614449897
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 verbal",
+    "cost": 7674.505250000003,
+    "solved": 0.3315833333333335,
+    "gain": -0.009810247401941141,
+    "lo": -0.02638074286622568,
+    "hi": 0.0017405893949013532
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 oracle",
+    "cost": 8072.900999999995,
+    "solved": 0.3407083333333335,
+    "gain": 0.005006127799259186,
+    "lo": -0.0019035978602290587,
+    "hi": 0.012752316074882905
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 ptrue",
+    "cost": 8054.621250000005,
+    "solved": 0.33370833333333355,
+    "gain": -0.012340394559217094,
+    "lo": -0.028234164241729077,
+    "hi": 0.0017259819095592546
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 random",
+    "cost": 7978.740150000003,
+    "solved": 0.3348500000000002,
+    "gain": -0.0005734546999415224,
+    "lo": -0.005522057173662708,
+    "hi": 0.004676600676807446
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 trouble",
+    "cost": 7985.647416666672,
+    "solved": 0.33726388888888903,
+    "gain": 0.0018199861328294098,
+    "lo": -0.027565036261314336,
+    "hi": 0.007082633798106815
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 verbal",
+    "cost": 7702.169749999999,
+    "solved": 0.3336666666666668,
+    "gain": -0.0077594879645837,
+    "lo": -0.02274858370756643,
+    "hi": 0.004510280191203336
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 oracle",
+    "cost": 8190.423750000003,
+    "solved": 0.3368750000000002,
+    "gain": 0.000824883794005804,
+    "lo": -0.004963778739924964,
+    "hi": 0.007318201021210846
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 ptrue",
+    "cost": 8014.665999999999,
+    "solved": 0.3297916666666667,
+    "gain": -0.01625823680575189,
+    "lo": -0.029578740308839696,
+    "hi": -0.004792678773949663
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 random",
+    "cost": 8003.392900000002,
+    "solved": 0.33295833333333336,
+    "gain": -0.0025381025963462367,
+    "lo": -0.008070807670774375,
+    "hi": 0.002770182035533273
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 trouble",
+    "cost": 8300.71741666667,
+    "solved": 0.33511111111111125,
+    "gain": -0.0012655150146945737,
+    "lo": -0.01813120036502978,
+    "hi": 0.004831542440856119
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 verbal",
+    "cost": 7719.254749999999,
+    "solved": 0.33891666666666675,
+    "gain": -0.002529604901913063,
+    "lo": -0.017837888662831466,
+    "hi": 0.009069584724995448
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 3347.3605,
+    "solved": 0.3832500000000001,
+    "gain": 0.06594977270364749,
+    "lo": 0.04645659378784022,
+    "hi": 0.08727730194696298
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 ptrue",
+    "cost": 3863.8575,
+    "solved": 0.20325000000000013,
+    "gain": -0.13030315269360324,
+    "lo": -0.1765165519653913,
+    "hi": -0.08998492758006793
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 3215.20185,
+    "solved": 0.3173000000000001,
+    "gain": 6.753445456031404e-06,
+    "lo": -0.008714725336234231,
+    "hi": 0.009026250628706023
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 3295.976583333332,
+    "solved": 0.3151666666666668,
+    "gain": -0.005213196494462891,
+    "lo": -0.020065623345383345,
+    "hi": 0.006412421634875728
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 verbal",
+    "cost": 4206.089000000002,
+    "solved": 0.17350000000000007,
+    "gain": -0.16180389347091725,
+    "lo": -0.21310446501563424,
+    "hi": -0.11520959671963506
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 oracle",
+    "cost": 3672.7297499999995,
+    "solved": 0.3787500000000001,
+    "gain": 0.061432586399711275,
+    "lo": 0.043548934089864474,
+    "hi": 0.08040039597260602
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 ptrue",
+    "cost": 4490.215,
+    "solved": 0.27300000000000013,
+    "gain": -0.06597555826834567,
+    "lo": -0.09964750188162172,
+    "hi": -0.039391328389142624
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 random",
+    "cost": 3596.3752499999996,
+    "solved": 0.30660000000000015,
+    "gain": -0.010713380485162127,
+    "lo": -0.02060876874734935,
+    "hi": -0.0011558109589596838
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 trouble",
+    "cost": 3587.154916666668,
+    "solved": 0.3080000000000001,
+    "gain": -0.014491929935868564,
+    "lo": -0.031395005961128576,
+    "hi": -0.0023491757048893407
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 verbal",
+    "cost": 4846.002250000001,
+    "solved": 0.2595000000000001,
+    "gain": -0.07698042021671975,
+    "lo": -0.11470357689792375,
+    "hi": -0.044221439693818664
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 3462.5730000000012,
+    "solved": 0.35925000000000007,
+    "gain": 0.04194368707311458,
+    "lo": 0.026367092065845938,
+    "hi": 0.05941049279605127
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 ptrue",
+    "cost": 3668.582749999998,
+    "solved": 0.30800000000000005,
+    "gain": -0.022507071609094265,
+    "lo": -0.047362000480973616,
+    "hi": -0.0021432711673997212
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 3361.888450000001,
+    "solved": 0.3194500000000001,
+    "gain": 0.002149005323926534,
+    "lo": -0.006847542443042664,
+    "hi": 0.01149320404483974
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 3473.3507499999973,
+    "solved": 0.3155000000000001,
+    "gain": -0.006166449562751752,
+    "lo": -0.019144253980751386,
+    "hi": 0.004065679671396863
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 verbal",
+    "cost": 3759.599750000001,
+    "solved": 0.31850000000000006,
+    "gain": -0.011804386668002487,
+    "lo": -0.03255658367874829,
+    "hi": 0.006041253433747508
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 3204.571750000002,
+    "solved": 0.33374999999999994,
+    "gain": 0.016457314937144085,
+    "lo": 0.00571367324724638,
+    "hi": 0.028622190867499984
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 ptrue",
+    "cost": 3631.4239999999995,
+    "solved": 0.3185,
+    "gain": -0.011427434121405844,
+    "lo": -0.02454968645416228,
+    "hi": -7.155047025511545e-05
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 3186.7701,
+    "solved": 0.31915000000000027,
+    "gain": 0.0018582552367193417,
+    "lo": -0.006432979464789194,
+    "hi": 0.01065817006232914
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 3459.2440833333344,
+    "solved": 0.32650000000000007,
+    "gain": 0.004935873373257571,
+    "lo": -0.006664937231012334,
+    "hi": 0.014710117117851177
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 verbal",
+    "cost": 3928.7599999999998,
+    "solved": 0.3270000000000001,
+    "gain": -0.0061290911064353915,
+    "lo": -0.02729900660838881,
+    "hi": 0.015136439591324184
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 3260.5937500000014,
+    "solved": 0.32924999999999993,
+    "gain": 0.011954355803424133,
+    "lo": 0.0017004286518083555,
+    "hi": 0.02187883393915086
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 ptrue",
+    "cost": 3126.6080000000024,
+    "solved": 0.3272499999999999,
+    "gain": 0.005197165481243549,
+    "lo": -0.006129807760117865,
+    "hi": 0.016789066983326578
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 3134.6013,
+    "solved": 0.32140000000000013,
+    "gain": 0.004111010840860629,
+    "lo": -0.0028445283208415606,
+    "hi": 0.011940846022266378
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 3736.4316666666664,
+    "solved": 0.3385000000000002,
+    "gain": 0.014925288731101938,
+    "lo": 0.00016135370821379337,
+    "hi": 0.02952414085127526
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 verbal",
+    "cost": 3333.2655000000004,
+    "solved": 0.322,
+    "gain": -0.0011852895501452965,
+    "lo": -0.014926573162310124,
+    "hi": 0.01282422376802744
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 oracle",
+    "cost": 7809.459999999997,
+    "solved": 0.39583333333333365,
+    "gain": 0.06091101029282997,
+    "lo": 0.03996635466074047,
+    "hi": 0.08269440818917523
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 ptrue",
+    "cost": 6061.600500000001,
+    "solved": 0.21087500000000006,
+    "gain": -0.1329252457013115,
+    "lo": -0.18129462083940168,
+    "hi": -0.0911267507962991
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 random",
+    "cost": 8860.473750000001,
+    "solved": 0.3363250000000002,
+    "gain": -0.0017087112607389598,
+    "lo": -0.011027449589183086,
+    "hi": 0.006977037339562813
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 trouble",
+    "cost": 8843.672916666666,
+    "solved": 0.3283055555555557,
+    "gain": -0.018967621333186413,
+    "lo": -0.041260903416409235,
+    "hi": 0.0005715240873327475
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 verbal",
+    "cost": 6389.655250000002,
+    "solved": 0.17516666666666672,
+    "gain": -0.16931963364546546,
+    "lo": -0.22339975865398656,
+    "hi": -0.12162805444933605
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 oracle",
+    "cost": 8934.82275,
+    "solved": 0.3875000000000002,
+    "gain": 0.0492461882859736,
+    "lo": 0.03140696960780906,
+    "hi": 0.06797282469281114
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 ptrue",
+    "cost": 6936.401500000002,
+    "solved": 0.2807500000000001,
+    "gain": -0.0658864626374574,
+    "lo": -0.10490531020287278,
+    "hi": -0.036916111686830747
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 random",
+    "cost": 9776.461200000009,
+    "solved": 0.31752500000000006,
+    "gain": -0.022585844857779813,
+    "lo": -0.03461910511282221,
+    "hi": -0.011785715089330207
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 trouble",
+    "cost": 9536.348833333333,
+    "solved": 0.3236944444444444,
+    "gain": -0.016310693619920935,
+    "lo": -0.044758739734764165,
+    "hi": -0.005404478411850886
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 verbal",
+    "cost": 7275.042250000003,
+    "solved": 0.25841666666666685,
+    "gain": -0.0849984375099837,
+    "lo": -0.12503841465393883,
+    "hi": -0.0531262325275954
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 oracle",
+    "cost": 8981.937,
+    "solved": 0.36466666666666675,
+    "gain": 0.026273379401102193,
+    "lo": 0.01155437793745214,
+    "hi": 0.043069445170460574
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 ptrue",
+    "cost": 7608.686000000002,
+    "solved": 0.3195000000000002,
+    "gain": -0.026561848383657605,
+    "lo": -0.05784040139492116,
+    "hi": -0.006018480177365632
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 random",
+    "cost": 9389.626199999999,
+    "solved": 0.3288500000000002,
+    "gain": -0.010750197617020008,
+    "lo": -0.02222234859347734,
+    "hi": 4.988150666879375e-05
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 trouble",
+    "cost": 9049.281500000005,
+    "solved": 0.32648611111111137,
+    "gain": -0.02148288542753346,
+    "lo": -0.04341850030684151,
+    "hi": -0.0027905039976966455
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 verbal",
+    "cost": 8019.224500000001,
+    "solved": 0.33195833333333347,
+    "gain": -0.00984114120050511,
+    "lo": -0.03537304878953177,
+    "hi": 0.006967456054130296
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 oracle",
+    "cost": 8931.997250000006,
+    "solved": 0.3555000000000001,
+    "gain": 0.017254552807766166,
+    "lo": 0.005853341248041223,
+    "hi": 0.030820470594234102
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 ptrue",
+    "cost": 8529.685000000001,
+    "solved": 0.3308333333333336,
+    "gain": -0.015201417037352227,
+    "lo": -0.03177312773817702,
+    "hi": -0.003431814359300934
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 random",
+    "cost": 9137.280250000003,
+    "solved": 0.3311500000000001,
+    "gain": -0.007703160562315403,
+    "lo": -0.01612864136974193,
+    "hi": -9.80142785941909e-05
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 trouble",
+    "cost": 8817.456999999999,
+    "solved": 0.33816666666666684,
+    "gain": -0.009017790433916872,
+    "lo": -0.02816535154692137,
+    "hi": 0.005921282055655043
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 verbal",
+    "cost": 8619.237250000004,
+    "solved": 0.33879166666666677,
+    "gain": -0.0037143000467768084,
+    "lo": -0.02812769074847245,
+    "hi": 0.013918013635254462
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 oracle",
+    "cost": 9418.065999999999,
+    "solved": 0.3434166666666667,
+    "gain": 0.0037322767555819647,
+    "lo": -0.0057493922318186536,
+    "hi": 0.014474357868116728
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 ptrue",
+    "cost": 9039.002249999998,
+    "solved": 0.3412083333333335,
+    "gain": -0.004811431694862978,
+    "lo": -0.02148809840235216,
+    "hi": 0.008557985044578881
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 random",
+    "cost": 9196.31895,
+    "solved": 0.33760833333333357,
+    "gain": -0.0014196035491947367,
+    "lo": -0.009600194682055687,
+    "hi": 0.006476174685816832
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 trouble",
+    "cost": 9273.832833333332,
+    "solved": 0.3504861111111113,
+    "gain": 0.011228704553701896,
+    "lo": -0.010034815226003805,
+    "hi": 0.023452816089890815
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 verbal",
+    "cost": 8712.209,
+    "solved": 0.34254166666666674,
+    "gain": -7.377074435643838e-05,
+    "lo": -0.015670720166541256,
+    "hi": 0.00968564476150857
+   }
+  ],
+  "musique|any|prune": [
+   {
+    "cfg": "prune k4 m1 t1 oracle",
+    "cost": 4435.412000000002,
+    "solved": 0.40014285714285724,
+    "gain": 0.0418671399670138,
+    "lo": 0.02852337277875039,
+    "hi": 0.05563784272705992
+   },
+   {
+    "cfg": "prune k4 m1 t1 ptrue",
+    "cost": 4660.745714285715,
+    "solved": 0.3181428571428572,
+    "gain": -0.04503487381269189,
+    "lo": -0.06707877258815233,
+    "hi": -0.025672087716886765
+   },
+   {
+    "cfg": "prune k4 m1 t1 random",
+    "cost": 4506.605200000001,
+    "solved": 0.30980000000000013,
+    "gain": -0.050024486957265524,
+    "lo": -0.0661531991267034,
+    "hi": -0.03596043904986458
+   },
+   {
+    "cfg": "prune k4 m1 t1 trouble",
+    "cost": 4510.473380952384,
+    "solved": 0.3200952380952383,
+    "gain": -0.0398133990585085,
+    "lo": -0.05562496304151443,
+    "hi": -0.026478027198544155
+   },
+   {
+    "cfg": "prune k4 m1 t1 verbal",
+    "cost": 4729.204000000002,
+    "solved": 0.31571428571428584,
+    "gain": -0.048952718433116715,
+    "lo": -0.07120641621956034,
+    "hi": -0.027285767872867656
+   },
+   {
+    "cfg": "prune k4 m1 t2 oracle",
+    "cost": 5516.784285714287,
+    "solved": 0.4040000000000002,
+    "gain": 0.03115476095605224,
+    "lo": 0.020370643265428548,
+    "hi": 0.042797842812452726
+   },
+   {
+    "cfg": "prune k4 m1 t2 ptrue",
+    "cost": 5609.941142857147,
+    "solved": 0.34100000000000025,
+    "gain": -0.03274361868573533,
+    "lo": -0.050636211061864354,
+    "hi": -0.01659465991909207
+   },
+   {
+    "cfg": "prune k4 m1 t2 random",
+    "cost": 5576.749800000001,
+    "solved": 0.322057142857143,
+    "gain": -0.05136638745699024,
+    "lo": -0.0674190445968454,
+    "hi": -0.03745896249267497
+   },
+   {
+    "cfg": "prune k4 m1 t2 trouble",
+    "cost": 5566.3074285714265,
+    "solved": 0.3240952380952382,
+    "gain": -0.04922758880112049,
+    "lo": -0.06575177819263305,
+    "hi": -0.03462464126884966
+   },
+   {
+    "cfg": "prune k4 m1 t2 verbal",
+    "cost": 5699.430142857143,
+    "solved": 0.33214285714285735,
+    "gain": -0.042463769358187464,
+    "lo": -0.06354389169118639,
+    "hi": -0.02305978173801035
+   },
+   {
+    "cfg": "prune k4 m1 t3 oracle",
+    "cost": 6359.183428571433,
+    "solved": 0.4008571428571431,
+    "gain": 0.01988803334983613,
+    "lo": 0.012417772400577518,
+    "hi": 0.02798278231852724
+   },
+   {
+    "cfg": "prune k4 m1 t3 ptrue",
+    "cost": 6372.4962857142855,
+    "solved": 0.3610000000000002,
+    "gain": -0.020097495116246145,
+    "lo": -0.036317678457117177,
+    "hi": -0.0050538847364104975
+   },
+   {
+    "cfg": "prune k4 m1 t3 random",
+    "cost": 6401.984857142857,
+    "solved": 0.3511142857142858,
+    "gain": -0.03026758924311601,
+    "lo": -0.04392104342999064,
+    "hi": -0.01759896093736423
+   },
+   {
+    "cfg": "prune k4 m1 t3 trouble",
+    "cost": 6405.177904761905,
+    "solved": 0.3536190476190478,
+    "gain": -0.027793620229657923,
+    "lo": -0.042650947376186785,
+    "hi": -0.014378652788689265
+   },
+   {
+    "cfg": "prune k4 m1 t3 verbal",
+    "cost": 6437.020142857146,
+    "solved": 0.36228571428571443,
+    "gain": -0.01943403153160339,
+    "lo": -0.03394190612460703,
+    "hi": -0.0048610920763113965
+   },
+   {
+    "cfg": "prune k4 m1 t5 oracle",
+    "cost": 7557.095714285712,
+    "solved": 0.40271428571428586,
+    "gain": 0.011642941789821948,
+    "lo": 0.0065513144490673665,
+    "hi": 0.01728186009566154
+   },
+   {
+    "cfg": "prune k4 m1 t5 ptrue",
+    "cost": 7562.446428571431,
+    "solved": 0.3855714285714288,
+    "gain": -0.005531675874703101,
+    "lo": -0.017701454131387816,
+    "hi": 0.00452037231001066
+   },
+   {
+    "cfg": "prune k4 m1 t5 random",
+    "cost": 7582.8924857142865,
+    "solved": 0.3799714285714287,
+    "gain": -0.01125303863231547,
+    "lo": -0.023703016988077925,
+    "hi": -0.001371202283746834
+   },
+   {
+    "cfg": "prune k4 m1 t5 trouble",
+    "cost": 7534.235571428572,
+    "solved": 0.37861904761904763,
+    "gain": -0.012316604129796849,
+    "lo": -0.027509565935378767,
+    "hi": -0.0005538565230252031
+   },
+   {
+    "cfg": "prune k4 m1 t5 verbal",
+    "cost": 7610.378142857144,
+    "solved": 0.38828571428571457,
+    "gain": -0.0031019010067948605,
+    "lo": -0.012065026871887497,
+    "hi": 0.004933272425109831
+   },
+   {
+    "cfg": "prune k4 m1 t8 oracle",
+    "cost": 8697.94442857143,
+    "solved": 0.40142857142857163,
+    "gain": 0.0035854306233323863,
+    "lo": 0.001304092618417642,
+    "hi": 0.0062960743603393985
+   },
+   {
+    "cfg": "prune k4 m1 t8 ptrue",
+    "cost": 8731.271857142854,
+    "solved": 0.3945714285714287,
+    "gain": -0.0034695356384550347,
+    "lo": -0.01188591178572171,
+    "hi": 0.0032608532285175107
+   },
+   {
+    "cfg": "prune k4 m1 t8 random",
+    "cost": 8701.705257142861,
+    "solved": 0.39111428571428586,
+    "gain": -0.0067511784427442545,
+    "lo": -0.015029882358202882,
+    "hi": 0.0002568482231800188
+   },
+   {
+    "cfg": "prune k4 m1 t8 trouble",
+    "cost": 8688.209142857144,
+    "solved": 0.39114285714285735,
+    "gain": -0.006642497405003556,
+    "lo": -0.01768898893290803,
+    "hi": 0.001636850180243146
+   },
+   {
+    "cfg": "prune k4 m1 t8 verbal",
+    "cost": 8776.824142857145,
+    "solved": 0.3922857142857144,
+    "gain": -0.006025637068800771,
+    "lo": -0.014063296011637635,
+    "hi": 0.0014954952505476374
+   },
+   {
+    "cfg": "prune k4 m2 t1 oracle",
+    "cost": 6108.960285714284,
+    "solved": 0.4035714285714287,
+    "gain": 0.025015403665100244,
+    "lo": 0.016390232895454108,
+    "hi": 0.03398697926980211
+   },
+   {
+    "cfg": "prune k4 m2 t1 ptrue",
+    "cost": 6351.902571428574,
+    "solved": 0.363857142857143,
+    "gain": -0.01704175202471908,
+    "lo": -0.030315594274929053,
+    "hi": -0.005662452369618863
+   },
+   {
+    "cfg": "prune k4 m2 t1 random",
+    "cost": 6184.0566857142885,
+    "solved": 0.3635714285714287,
+    "gain": -0.015708805791945835,
+    "lo": -0.02284796370559406,
+    "hi": -0.008630575585434678
+   },
+   {
+    "cfg": "prune k4 m2 t1 trouble",
+    "cost": 6189.062714285712,
+    "solved": 0.36809523809523825,
+    "gain": -0.011233273059482685,
+    "lo": -0.018712119516506136,
+    "hi": -0.004689872014101161
+   },
+   {
+    "cfg": "prune k4 m2 t1 verbal",
+    "cost": 6390.666999999999,
+    "solved": 0.37042857142857155,
+    "gain": -0.010844157162608281,
+    "lo": -0.023847523481120934,
+    "hi": 0.0009026814494426716
+   },
+   {
+    "cfg": "prune k4 m2 t2 oracle",
+    "cost": 6849.406000000002,
+    "solved": 0.40357142857142864,
+    "gain": 0.01787474460934113,
+    "lo": 0.01126551809504642,
+    "hi": 0.025129101656229252
+   },
+   {
+    "cfg": "prune k4 m2 t2 ptrue",
+    "cost": 6932.31285714286,
+    "solved": 0.37757142857142884,
+    "gain": -0.008924786792920525,
+    "lo": -0.021154147561792253,
+    "hi": 0.0012558079704771707
+   },
+   {
+    "cfg": "prune k4 m2 t2 random",
+    "cost": 6916.6420000000035,
+    "solved": 0.3708285714285717,
+    "gain": -0.015516518409881996,
+    "lo": -0.022486636329883177,
+    "hi": -0.00906514653230095
+   },
+   {
+    "cfg": "prune k4 m2 t2 trouble",
+    "cost": 6911.5641904761915,
+    "solved": 0.36852380952380953,
+    "gain": -0.017772311287124587,
+    "lo": -0.027660967564417684,
+    "hi": -0.00940719145201972
+   },
+   {
+    "cfg": "prune k4 m2 t2 verbal",
+    "cost": 7025.424142857142,
+    "solved": 0.3715714285714288,
+    "gain": -0.015822726956124133,
+    "lo": -0.027729136357914734,
+    "hi": -0.0051400680028272205
+   },
+   {
+    "cfg": "prune k4 m2 t3 oracle",
+    "cost": 7431.247857142859,
+    "solved": 0.401857142857143,
+    "gain": 0.011532800805741483,
+    "lo": 0.00694716316281529,
+    "hi": 0.016631564281535647
+   },
+   {
+    "cfg": "prune k4 m2 t3 ptrue",
+    "cost": 7489.640714285712,
+    "solved": 0.3857142857142859,
+    "gain": -0.004956661950031693,
+    "lo": -0.015749740812097866,
+    "hi": 0.004070311924186342
+   },
+   {
+    "cfg": "prune k4 m2 t3 random",
+    "cost": 7520.669199999999,
+    "solved": 0.38140000000000013,
+    "gain": -0.009455125110585438,
+    "lo": -0.015463864639732329,
+    "hi": -0.003769993355859472
+   },
+   {
+    "cfg": "prune k4 m2 t3 trouble",
+    "cost": 7489.963000000002,
+    "solved": 0.383904761904762,
+    "gain": -0.006768098768149489,
+    "lo": -0.01482965557810056,
+    "hi": 0.0005976635130437427
+   },
+   {
+    "cfg": "prune k4 m2 t3 verbal",
+    "cost": 7563.0991428571415,
+    "solved": 0.3837142857142858,
+    "gain": -0.0073926930830274795,
+    "lo": -0.01697736667383735,
+    "hi": 0.0005577993071299709
+   },
+   {
+    "cfg": "prune k4 m2 t5 oracle",
+    "cost": 8356.644714285712,
+    "solved": 0.4018571428571431,
+    "gain": 0.006039873065008805,
+    "lo": 0.002636960158564637,
+    "hi": 0.009984951773475005
+   },
+   {
+    "cfg": "prune k4 m2 t5 ptrue",
+    "cost": 8374.619571428573,
+    "solved": 0.3932857142857144,
+    "gain": -0.0026382498296970702,
+    "lo": -0.01149390440006952,
+    "hi": 0.003675148844211172
+   },
+   {
+    "cfg": "prune k4 m2 t5 random",
+    "cost": 8385.983085714288,
+    "solved": 0.3922857142857144,
+    "gain": -0.003705700850705429,
+    "lo": -0.010129020235299319,
+    "hi": 0.0016559650790487846
+   },
+   {
+    "cfg": "prune k4 m2 t5 trouble",
+    "cost": 8329.419714285716,
+    "solved": 0.38971428571428585,
+    "gain": -0.005941383185661286,
+    "lo": -0.016013101559810616,
+    "hi": 0.0025071941658672335
+   },
+   {
+    "cfg": "prune k4 m2 t5 verbal",
+    "cost": 8406.913428571428,
+    "solved": 0.39914285714285724,
+    "gain": 0.003027204648145543,
+    "lo": -0.004306116626072739,
+    "hi": 0.009411048174810433
+   },
+   {
+    "cfg": "prune k4 m2 t8 oracle",
+    "cost": 9088.901142857141,
+    "solved": 0.40428571428571436,
+    "gain": 0.004121950750075876,
+    "lo": 0.0014243688995271744,
+    "hi": 0.007320341197741639
+   },
+   {
+    "cfg": "prune k4 m2 t8 ptrue",
+    "cost": 9125.811857142855,
+    "solved": 0.3985714285714287,
+    "gain": -0.0018114278699888908,
+    "lo": -0.007587136075199658,
+    "hi": 0.0029467973742447885
+   },
+   {
+    "cfg": "prune k4 m2 t8 random",
+    "cost": 9096.6982,
+    "solved": 0.3982857142857144,
+    "gain": -0.001924330660051543,
+    "lo": -0.005999755913223527,
+    "hi": 0.0015616022702220358
+   },
+   {
+    "cfg": "prune k4 m2 t8 trouble",
+    "cost": 9079.542380952387,
+    "solved": 0.39419047619047637,
+    "gain": -0.005917736040347621,
+    "lo": -0.015264060092537992,
+    "hi": 0.0014498259921493283
+   },
+   {
+    "cfg": "prune k4 m2 t8 verbal",
+    "cost": 9152.461714285719,
+    "solved": 0.3994285714285716,
+    "gain": -0.0011124719987393172,
+    "lo": -0.0053577029394776985,
+    "hi": 0.0024645259705722592
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 7149.755000000004,
+    "solved": 0.4400000000000003,
+    "gain": 0.05140683117027184,
+    "lo": 0.029676433278731297,
+    "hi": 0.07686749080730833
+   },
+   {
+    "cfg": "prune k8 m1 t1 ptrue",
+    "cost": 7645.86,
+    "solved": 0.3250000000000002,
+    "gain": -0.06659822685433636,
+    "lo": -0.10519739807823864,
+    "hi": -0.030630648122884418
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 7329.566000000004,
+    "solved": 0.30500000000000016,
+    "gain": -0.08472078360021573,
+    "lo": -0.11239557909306677,
+    "hi": -0.05969863101035935
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 7349.000000000003,
+    "solved": 0.31500000000000017,
+    "gain": -0.07483613903598296,
+    "lo": -0.10362355468645923,
+    "hi": -0.04925194774617878
+   },
+   {
+    "cfg": "prune k8 m1 t1 verbal",
+    "cost": 7828.995000000002,
+    "solved": 0.30500000000000016,
+    "gain": -0.08768527109274554,
+    "lo": -0.12914694801403387,
+    "hi": -0.04780516910588596
+   },
+   {
+    "cfg": "prune k8 m1 t2 oracle",
+    "cost": 9723.695000000003,
+    "solved": 0.4400000000000003,
+    "gain": 0.036299466208292885,
+    "lo": 0.01939614228648331,
+    "hi": 0.056579889126186084
+   },
+   {
+    "cfg": "prune k8 m1 t2 ptrue",
+    "cost": 9916.85,
+    "solved": 0.3450000000000002,
+    "gain": -0.05958280585615183,
+    "lo": -0.0902108676816739,
+    "hi": -0.030536424612810528
+   },
+   {
+    "cfg": "prune k8 m1 t2 random",
+    "cost": 9797.620000000003,
+    "solved": 0.33100000000000024,
+    "gain": -0.07303820023763957,
+    "lo": -0.09834613724502941,
+    "hi": -0.04942109566127265
+   },
+   {
+    "cfg": "prune k8 m1 t2 trouble",
+    "cost": 9787.559999999996,
+    "solved": 0.3300000000000003,
+    "gain": -0.07399224928131781,
+    "lo": -0.10072616175990216,
+    "hi": -0.048544087853942264
+   },
+   {
+    "cfg": "prune k8 m1 t2 verbal",
+    "cost": 10076.705000000004,
+    "solved": 0.3350000000000002,
+    "gain": -0.07031297386040647,
+    "lo": -0.1045534428159428,
+    "hi": -0.03746635852494078
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 11587.464999999998,
+    "solved": 0.4400000000000003,
+    "gain": 0.02778634355783105,
+    "lo": 0.01426653042646561,
+    "hi": 0.044330895933154986
+   },
+   {
+    "cfg": "prune k8 m1 t3 ptrue",
+    "cost": 11657.579999999994,
+    "solved": 0.3750000000000002,
+    "gain": -0.03753391999112471,
+    "lo": -0.06638820713219148,
+    "hi": -0.011129745645259627
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 11645.113000000005,
+    "solved": 0.3620000000000002,
+    "gain": -0.05047697460618816,
+    "lo": -0.07251305959408938,
+    "hi": -0.029096396148353333
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 11705.386666666669,
+    "solved": 0.3700000000000003,
+    "gain": -0.04275228600025838,
+    "lo": -0.0649486256721913,
+    "hi": -0.021846969586832243
+   },
+   {
+    "cfg": "prune k8 m1 t3 verbal",
+    "cost": 11781.064999999993,
+    "solved": 0.3750000000000002,
+    "gain": -0.038097961128438995,
+    "lo": -0.0662387017367503,
+    "hi": -0.011316697250234833
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 14279.72,
+    "solved": 0.4400000000000003,
+    "gain": 0.016991038843601758,
+    "lo": 0.008612095797725004,
+    "hi": 0.02791487090515349
+   },
+   {
+    "cfg": "prune k8 m1 t5 ptrue",
+    "cost": 14271.689999999999,
+    "solved": 0.40500000000000025,
+    "gain": -0.01797744522024547,
+    "lo": -0.042831025206994625,
+    "hi": 0.002158974660002546
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 14281.054999999997,
+    "solved": 0.40600000000000025,
+    "gain": -0.017014200729843332,
+    "lo": -0.040356112959814436,
+    "hi": 0.0014607357243993312
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 14224.098333333335,
+    "solved": 0.40500000000000025,
+    "gain": -0.01779065867876689,
+    "lo": -0.04327549779352699,
+    "hi": 0.0022898336879508766
+   },
+   {
+    "cfg": "prune k8 m1 t5 verbal",
+    "cost": 14376.065000000004,
+    "solved": 0.41500000000000026,
+    "gain": -0.00837392720971869,
+    "lo": -0.028011149636234887,
+    "hi": 0.008916122744449091
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 16965.059999999998,
+    "solved": 0.4400000000000003,
+    "gain": 0.007293842081742052,
+    "lo": 0.003526964136778428,
+    "hi": 0.012186211725980335
+   },
+   {
+    "cfg": "prune k8 m1 t8 ptrue",
+    "cost": 16995.385000000006,
+    "solved": 0.43000000000000027,
+    "gain": -0.0028093075233210363,
+    "lo": -0.01757121252793974,
+    "hi": 0.008251206149260828
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 16943.521000000004,
+    "solved": 0.41900000000000026,
+    "gain": -0.013632893636528254,
+    "lo": -0.03159803524691449,
+    "hi": 0.0004716811555219751
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 16917.010000000002,
+    "solved": 0.4216666666666669,
+    "gain": -0.010876050574813723,
+    "lo": -0.030542254858655884,
+    "hi": 0.0036262492164228417
+   },
+   {
+    "cfg": "prune k8 m1 t8 verbal",
+    "cost": 17056.779999999995,
+    "solved": 0.42000000000000026,
+    "gain": -0.013018140829268166,
+    "lo": -0.03209103820298182,
+    "hi": 0.002997083099870525
+   },
+   {
+    "cfg": "prune k8 m2 t1 oracle",
+    "cost": 8886.434999999996,
+    "solved": 0.4400000000000003,
+    "gain": 0.041038025603880646,
+    "lo": 0.022527956197909302,
+    "hi": 0.06184311366373496
+   },
+   {
+    "cfg": "prune k8 m2 t1 ptrue",
+    "cost": 9300.735,
+    "solved": 0.3800000000000002,
+    "gain": -0.02142115711909931,
+    "lo": -0.05043862681686927,
+    "hi": 0.0025303939667517695
+   },
+   {
+    "cfg": "prune k8 m2 t1 random",
+    "cost": 9037.814000000004,
+    "solved": 0.3580000000000002,
+    "gain": -0.0418605228427088,
+    "lo": -0.06151045840546159,
+    "hi": -0.024331931972256086
+   },
+   {
+    "cfg": "prune k8 m2 t1 trouble",
+    "cost": 9019.913333333334,
+    "solved": 0.3716666666666669,
+    "gain": -0.028087602229152187,
+    "lo": -0.04657160188577122,
+    "hi": -0.01205619206511672
+   },
+   {
+    "cfg": "prune k8 m2 t1 verbal",
+    "cost": 9461.245000000006,
+    "solved": 0.3750000000000002,
+    "gain": -0.02737390493195352,
+    "lo": -0.05796966368713866,
+    "hi": -0.0008399020098118752
+   },
+   {
+    "cfg": "prune k8 m2 t2 oracle",
+    "cost": 11022.359999999993,
+    "solved": 0.4400000000000003,
+    "gain": 0.030367567730013922,
+    "lo": 0.016160351529697532,
+    "hi": 0.04767384139700806
+   },
+   {
+    "cfg": "prune k8 m2 t2 ptrue",
+    "cost": 11207.575000000008,
+    "solved": 0.3600000000000002,
+    "gain": -0.050478436879838995,
+    "lo": -0.07736112560882018,
+    "hi": -0.02249480212023698
+   },
+   {
+    "cfg": "prune k8 m2 t2 random",
+    "cost": 11139.37400000001,
+    "solved": 0.3790000000000002,
+    "gain": -0.031166915888577118,
+    "lo": -0.04882981567026611,
+    "hi": -0.014020220973882364
+   },
+   {
+    "cfg": "prune k8 m2 t2 trouble",
+    "cost": 11137.074999999997,
+    "solved": 0.38166666666666693,
+    "gain": -0.02848974810376087,
+    "lo": -0.047313484221685784,
+    "hi": -0.010602483219810492
+   },
+   {
+    "cfg": "prune k8 m2 t2 verbal",
+    "cost": 11404.949999999995,
+    "solved": 0.3750000000000002,
+    "gain": -0.03637998459395331,
+    "lo": -0.06323877232993746,
+    "hi": -0.012207255964403474
+   },
+   {
+    "cfg": "prune k8 m2 t3 oracle",
+    "cost": 12732.520000000002,
+    "solved": 0.4400000000000003,
+    "gain": 0.023063449356135357,
+    "lo": 0.011975150448566039,
+    "hi": 0.037227015617935115
+   },
+   {
+    "cfg": "prune k8 m2 t3 ptrue",
+    "cost": 12754.864999999994,
+    "solved": 0.39000000000000024,
+    "gain": -0.027024249721490423,
+    "lo": -0.0523399877698937,
+    "hi": -0.004637113021513179
+   },
+   {
+    "cfg": "prune k8 m2 t3 random",
+    "cost": 12829.837999999996,
+    "solved": 0.39000000000000024,
+    "gain": -0.0273185018113018,
+    "lo": -0.044231289514162074,
+    "hi": -0.011406020264592559
+   },
+   {
+    "cfg": "prune k8 m2 t3 trouble",
+    "cost": 12806.16833333334,
+    "solved": 0.39833333333333365,
+    "gain": -0.018892270382896814,
+    "lo": -0.03653888048780304,
+    "hi": -0.0022438793224569863
+   },
+   {
+    "cfg": "prune k8 m2 t3 verbal",
+    "cost": 12837.109999999991,
+    "solved": 0.40000000000000024,
+    "gain": -0.017347042768674548,
+    "lo": -0.037390592339365196,
+    "hi": 0.0012729305267038381
+   },
+   {
+    "cfg": "prune k8 m2 t5 oracle",
+    "cost": 15148.4,
+    "solved": 0.4400000000000003,
+    "gain": 0.013825784024091181,
+    "lo": 0.0069345023761502225,
+    "hi": 0.022964997864730996
+   },
+   {
+    "cfg": "prune k8 m2 t5 ptrue",
+    "cost": 15135.705000000009,
+    "solved": 0.41500000000000026,
+    "gain": -0.011128187159544445,
+    "lo": -0.033065263770023876,
+    "hi": 0.006015052900904817
+   },
+   {
+    "cfg": "prune k8 m2 t5 random",
+    "cost": 15224.352000000003,
+    "solved": 0.41500000000000026,
+    "gain": -0.011449598461966914,
+    "lo": -0.03000100564243588,
+    "hi": 0.003985000585348675
+   },
+   {
+    "cfg": "prune k8 m2 t5 trouble",
+    "cost": 15120.401666666672,
+    "solved": 0.4116666666666669,
+    "gain": -0.014406034528343492,
+    "lo": -0.03532449883343423,
+    "hi": 0.003429555430264466
+   },
+   {
+    "cfg": "prune k8 m2 t5 verbal",
+    "cost": 15242.559999999996,
+    "solved": 0.43000000000000027,
+    "gain": 0.0034843839966103296,
+    "lo": -0.010291322717443822,
+    "hi": 0.014384869798644383
+   },
+   {
+    "cfg": "prune k8 m2 t8 oracle",
+    "cost": 17436.155,
+    "solved": 0.4400000000000003,
+    "gain": 0.005691426147787115,
+    "lo": 0.002698977110815641,
+    "hi": 0.009579657554591866
+   },
+   {
+    "cfg": "prune k8 m2 t8 ptrue",
+    "cost": 17486.77,
+    "solved": 0.4350000000000003,
+    "gain": 0.000519260698149282,
+    "lo": -0.009848406229577479,
+    "hi": 0.007653490431178267
+   },
+   {
+    "cfg": "prune k8 m2 t8 random",
+    "cost": 17443.43800000001,
+    "solved": 0.42600000000000027,
+    "gain": -0.00833334676478259,
+    "lo": -0.020435670244557762,
+    "hi": 0.0014115209499377557
+   },
+   {
+    "cfg": "prune k8 m2 t8 trouble",
+    "cost": 17424.783333333336,
+    "solved": 0.4233333333333336,
+    "gain": -0.01093656012562072,
+    "lo": -0.028551114639155186,
+    "hi": 0.002461273755091813
+   },
+   {
+    "cfg": "prune k8 m2 t8 verbal",
+    "cost": 17554.449999999997,
+    "solved": 0.42500000000000027,
+    "gain": -0.00971095085240864,
+    "lo": -0.026282237480552,
+    "hi": 0.0036130702635852243
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 12170.799999999997,
+    "solved": 0.4400000000000003,
+    "gain": 0.025268073472668684,
+    "lo": 0.013343146340190407,
+    "hi": 0.0394361770586482
+   },
+   {
+    "cfg": "prune k8 m4 t1 ptrue",
+    "cost": 12717.699999999997,
+    "solved": 0.40000000000000024,
+    "gain": -0.016878385491463088,
+    "lo": -0.03724619482581816,
+    "hi": 0.0028976929062114695
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 12363.63500000001,
+    "solved": 0.40200000000000025,
+    "gain": -0.013488760344022466,
+    "lo": -0.024660259946063263,
+    "hi": -0.0032951914242311006
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 12365.01833333334,
+    "solved": 0.4033333333333336,
+    "gain": -0.012160856281549781,
+    "lo": -0.026686820906263314,
+    "hi": 0.00036036914173784296
+   },
+   {
+    "cfg": "prune k8 m4 t1 verbal",
+    "cost": 12749.33,
+    "solved": 0.40500000000000025,
+    "gain": -0.012002526096757449,
+    "lo": -0.03401453627468551,
+    "hi": 0.008358233809659115
+   },
+   {
+    "cfg": "prune k8 m4 t2 oracle",
+    "cost": 13682.479999999998,
+    "solved": 0.4400000000000003,
+    "gain": 0.01933507093674136,
+    "lo": 0.0101181196073448,
+    "hi": 0.030923909809407735
+   },
+   {
+    "cfg": "prune k8 m4 t2 ptrue",
+    "cost": 13835.579999999998,
+    "solved": 0.41000000000000025,
+    "gain": -0.011265811980443852,
+    "lo": -0.03544519477749355,
+    "hi": 0.00826220491660716
+   },
+   {
+    "cfg": "prune k8 m4 t2 random",
+    "cost": 13862.025999999985,
+    "solved": 0.40600000000000025,
+    "gain": -0.015369606556719984,
+    "lo": -0.029657751643157176,
+    "hi": -0.003666032361826278
+   },
+   {
+    "cfg": "prune k8 m4 t2 trouble",
+    "cost": 13842.915,
+    "solved": 0.40500000000000025,
+    "gain": -0.016294600198585973,
+    "lo": -0.03420043937973346,
+    "hi": -0.001302158111455507
+   },
+   {
+    "cfg": "prune k8 m4 t2 verbal",
+    "cost": 14020.160000000005,
+    "solved": 0.40500000000000025,
+    "gain": -0.016990246786805996,
+    "lo": -0.03753654713024752,
+    "hi": 0.0005288182355174521
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 14873.84000000001,
+    "solved": 0.4400000000000003,
+    "gain": 0.014821268216371919,
+    "lo": 0.007602170781036292,
+    "hi": 0.024172915885317437
+   },
+   {
+    "cfg": "prune k8 m4 t3 ptrue",
+    "cost": 14990.735000000002,
+    "solved": 0.42000000000000026,
+    "gain": -0.005602563094294799,
+    "lo": -0.022991974088247276,
+    "hi": 0.009410129740371823
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 15063.339000000005,
+    "solved": 0.41600000000000026,
+    "gain": -0.0098658065904208,
+    "lo": -0.020557322564689333,
+    "hi": 0.0015325955713254452
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 14985.428333333333,
+    "solved": 0.4183333333333336,
+    "gain": -0.00724998914768793,
+    "lo": -0.020107171812325658,
+    "hi": 0.004751407915917433
+   },
+   {
+    "cfg": "prune k8 m4 t3 verbal",
+    "cost": 15102.565,
+    "solved": 0.41500000000000026,
+    "gain": -0.01100803001308398,
+    "lo": -0.030866072037562708,
+    "hi": 0.005278906320885589
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 16712.305000000008,
+    "solved": 0.4400000000000003,
+    "gain": 0.008155465311500687,
+    "lo": 0.003975758982706741,
+    "hi": 0.01372813425916528
+   },
+   {
+    "cfg": "prune k8 m4 t5 ptrue",
+    "cost": 16810.830000000005,
+    "solved": 0.42500000000000027,
+    "gain": -0.007181549061246406,
+    "lo": -0.025583055033016826,
+    "hi": 0.005974438303511881
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 16823.159000000003,
+    "solved": 0.42600000000000027,
+    "gain": -0.006223485795980865,
+    "lo": -0.017371963078939994,
+    "hi": 0.0030470117432477625
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 16703.565000000002,
+    "solved": 0.4133333333333336,
+    "gain": -0.01847951235516404,
+    "lo": -0.04026061684859927,
+    "hi": -0.000950741322899129
+   },
+   {
+    "cfg": "prune k8 m4 t5 verbal",
+    "cost": 16865.309999999998,
+    "solved": 0.43000000000000027,
+    "gain": -0.0023668611959153374,
+    "lo": -0.01668875503525762,
+    "hi": 0.007815813741213052
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 18220.705000000016,
+    "solved": 0.4400000000000003,
+    "gain": 0.0030228021526600424,
+    "lo": 0.0013958327506933196,
+    "hi": 0.005196096154898798
+   },
+   {
+    "cfg": "prune k8 m4 t8 ptrue",
+    "cost": 18315.82500000001,
+    "solved": 0.4350000000000003,
+    "gain": -0.0023007457594124703,
+    "lo": -0.012452373828152018,
+    "hi": 0.0036964790512003195
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 18223.432000000004,
+    "solved": 0.4330000000000003,
+    "gain": -0.003986473658486089,
+    "lo": -0.01181845321683844,
+    "hi": 0.001575165459437522
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 18212.79500000001,
+    "solved": 0.42666666666666697,
+    "gain": -0.010283625545848885,
+    "lo": -0.026495984281103054,
+    "hi": 0.001235005556845831
+   },
+   {
+    "cfg": "prune k8 m4 t8 verbal",
+    "cost": 18350.824999999997,
+    "solved": 0.4350000000000003,
+    "gain": -0.0024197972409361057,
+    "lo": -0.012567810320434986,
+    "hi": 0.0035667676533739424
+   }
+  ],
+  "musique|any|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 2696.7152499999993,
+    "solved": 0.33649999999999997,
+    "gain": 0.018671887989604508,
+    "lo": 0.007864837263251838,
+    "hi": 0.03155124219510374
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 ptrue",
+    "cost": 2931.3092500000007,
+    "solved": 0.2995,
+    "gain": -0.025689392407088896,
+    "lo": -0.04705014993425091,
+    "hi": -0.00528926006650637
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 2655.6904499999996,
+    "solved": 0.3130500000000002,
+    "gain": -0.0034908026332660103,
+    "lo": -0.009855731380567364,
+    "hi": 0.003626377539367985
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 2697.732083333335,
+    "solved": 0.31775000000000003,
+    "gain": -0.00011001902968571509,
+    "lo": -0.008383594781986694,
+    "hi": 0.008109072466544414
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 verbal",
+    "cost": 2743.537,
+    "solved": 0.28975000000000006,
+    "gain": -0.0295473227762883,
+    "lo": -0.05827093278284127,
+    "hi": -0.00884741185552609
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 oracle",
+    "cost": 2727.919250000001,
+    "solved": 0.34,
+    "gain": 0.021192743623173915,
+    "lo": 0.01213395004899257,
+    "hi": 0.03208482241469631
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 ptrue",
+    "cost": 3448.9725,
+    "solved": 0.3037500000000001,
+    "gain": -0.03768304882760071,
+    "lo": -0.06454156868416788,
+    "hi": -0.013475978886004656
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 random",
+    "cost": 2783.4396500000016,
+    "solved": 0.3149500000000002,
+    "gain": -0.0055994204225243704,
+    "lo": -0.011818518095456646,
+    "hi": 0.00016563314616477702
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 trouble",
+    "cost": 2768.2521666666667,
+    "solved": 0.30950000000000016,
+    "gain": -0.010572855278757787,
+    "lo": -0.02341520043766893,
+    "hi": 0.0008799831409542941
+   },
+   {
+    "cfg": "abort q0.25 N1 t2 verbal",
+    "cost": 3251.35525,
+    "solved": 0.305,
+    "gain": -0.030232054818915777,
+    "lo": -0.054040856141324506,
+    "hi": -0.00860381433356234
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 2789.8467500000006,
+    "solved": 0.3325,
+    "gain": 0.01174953240819726,
+    "lo": 0.0025637686047385823,
+    "hi": 0.02269155188489107
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 ptrue",
+    "cost": 2864.604500000001,
+    "solved": 0.32225000000000004,
+    "gain": -0.0008462767752255851,
+    "lo": -0.01660786976503152,
+    "hi": 0.014420959139690603
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 2706.4907500000004,
+    "solved": 0.31755,
+    "gain": -0.0005848555610313833,
+    "lo": -0.007737124372756863,
+    "hi": 0.007075148699782307
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 2814.8941666666656,
+    "solved": 0.3141666666666668,
+    "gain": -0.007369759037006374,
+    "lo": -0.021774267331392563,
+    "hi": 0.005638497567637846
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 verbal",
+    "cost": 2811.44725,
+    "solved": 0.3192500000000001,
+    "gain": -0.0021782655628026504,
+    "lo": -0.014410662817936985,
+    "hi": 0.010520989608310466
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 2710.884499999998,
+    "solved": 0.32949999999999996,
+    "gain": 0.011227273795461234,
+    "lo": 0.002685599295355741,
+    "hi": 0.020655445740444926
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 ptrue",
+    "cost": 2727.6034999999983,
+    "solved": 0.31625,
+    "gain": -0.0025473485177791577,
+    "lo": -0.014172042414296558,
+    "hi": 0.009086599720582197
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 2643.672300000001,
+    "solved": 0.3194500000000002,
+    "gain": 0.0032863126041207114,
+    "lo": -0.004753680808010188,
+    "hi": 0.010995770331710642
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 2926.6618333333327,
+    "solved": 0.32008333333333355,
+    "gain": -0.004960228672280409,
+    "lo": -0.018517757805533087,
+    "hi": 0.007428036002108244
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 verbal",
+    "cost": 2731.6019999999994,
+    "solved": 0.3292499999999999,
+    "gain": 0.010327183313102284,
+    "lo": -0.0029478038174457566,
+    "hi": 0.024857458337178007
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 2691.538500000001,
+    "solved": 0.32375,
+    "gain": 0.00608432824081967,
+    "lo": -0.0021605169701346696,
+    "hi": 0.015273801521324163
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 ptrue",
+    "cost": 2646.3424999999993,
+    "solved": 0.31949999999999995,
+    "gain": 0.0032525249074392693,
+    "lo": -0.005840954666718174,
+    "hi": 0.012421159890232791
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 2705.55305,
+    "solved": 0.3163500000000001,
+    "gain": -0.0017554316515196455,
+    "lo": -0.008382898460692553,
+    "hi": 0.005037728251551585
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 2991.228666666668,
+    "solved": 0.3211666666666668,
+    "gain": -0.0059029256913570305,
+    "lo": -0.020885058353756206,
+    "hi": 0.006132273170832887
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 verbal",
+    "cost": 2673.2319999999986,
+    "solved": 0.32749999999999996,
+    "gain": 0.010408764413876448,
+    "lo": -0.0015541049157498028,
+    "hi": 0.022124414398158085
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 oracle",
+    "cost": 6695.474500000003,
+    "solved": 0.40625000000000017,
+    "gain": 0.01574864446535007,
+    "lo": 0.004563062121120157,
+    "hi": 0.027836827023741413
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 ptrue",
+    "cost": 5620.339749999998,
+    "solved": 0.36175000000000007,
+    "gain": -0.018895229380011147,
+    "lo": -0.04570175513479005,
+    "hi": 0.003093800080836859
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 random",
+    "cost": 6586.490450000003,
+    "solved": 0.3839500000000001,
+    "gain": -0.005624236290722118,
+    "lo": -0.012629212530564354,
+    "hi": 0.0013456185361840707
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 trouble",
+    "cost": 6587.86916666667,
+    "solved": 0.38858333333333356,
+    "gain": -0.0010026315979887457,
+    "lo": -0.010486819258531746,
+    "hi": 0.007830113410843945
+   },
+   {
+    "cfg": "abort q0.25 N3 t1 verbal",
+    "cost": 5883.947000000001,
+    "solved": 0.3562500000000002,
+    "gain": -0.027144036876786348,
+    "lo": -0.05798089347930918,
+    "hi": -0.0018964253536199343
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 oracle",
+    "cost": 6852.443750000004,
+    "solved": 0.4105000000000002,
+    "gain": 0.0186633186779534,
+    "lo": 0.007304122304435612,
+    "hi": 0.031934471464722045
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 ptrue",
+    "cost": 5922.547249999999,
+    "solved": 0.35575000000000007,
+    "gain": -0.028046547265166866,
+    "lo": -0.05403094228729853,
+    "hi": -0.005473372759309447
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 random",
+    "cost": 6805.9380500000025,
+    "solved": 0.3897000000000003,
+    "gain": -0.0017410607755322105,
+    "lo": -0.009106820764508902,
+    "hi": 0.005394101336319328
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 trouble",
+    "cost": 6713.442999999999,
+    "solved": 0.3829166666666669,
+    "gain": -0.0077375455670553595,
+    "lo": -0.0220685903861637,
+    "hi": 0.00495810181692153
+   },
+   {
+    "cfg": "abort q0.25 N3 t2 verbal",
+    "cost": 6218.505999999998,
+    "solved": 0.36000000000000004,
+    "gain": -0.0264438198209615,
+    "lo": -0.0491722020485843,
+    "hi": -0.007997184563748644
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 oracle",
+    "cost": 6914.629750000002,
+    "solved": 0.4037500000000002,
+    "gain": 0.011384306980343595,
+    "lo": 0.0015455450044953218,
+    "hi": 0.023931310085270677
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 ptrue",
+    "cost": 6538.721000000001,
+    "solved": 0.3895000000000001,
+    "gain": 0.00033213488347128006,
+    "lo": -0.01726243060791889,
+    "hi": 0.016023839780064032
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 random",
+    "cost": 6717.9251500000055,
+    "solved": 0.38635000000000014,
+    "gain": -0.004342341551903828,
+    "lo": -0.009481002847415435,
+    "hi": 0.0005953973427392886
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 trouble",
+    "cost": 6500.982166666673,
+    "solved": 0.3873333333333336,
+    "gain": -0.0015134903222960294,
+    "lo": -0.015327122098911197,
+    "hi": 0.01055369942829575
+   },
+   {
+    "cfg": "abort q0.25 N3 t3 verbal",
+    "cost": 6377.414500000001,
+    "solved": 0.38875000000000015,
+    "gain": 0.0009543573354783286,
+    "lo": -0.009638931304679927,
+    "hi": 0.012727603401217147
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 oracle",
+    "cost": 6755.8255000000045,
+    "solved": 0.40075000000000005,
+    "gain": 0.00973524297687256,
+    "lo": 0.0013267424512045578,
+    "hi": 0.019562709191206985
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 ptrue",
+    "cost": 6760.006250000004,
+    "solved": 0.3892500000000001,
+    "gain": -0.0018003223538253232,
+    "lo": -0.011253764100996851,
+    "hi": 0.007047215377599497
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 random",
+    "cost": 6669.431800000004,
+    "solved": 0.3910500000000001,
+    "gain": 0.0007701877859904172,
+    "lo": -0.004827681126354707,
+    "hi": 0.006380261215837844
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 trouble",
+    "cost": 6766.935749999999,
+    "solved": 0.3873333333333335,
+    "gain": -0.0037759377639162706,
+    "lo": -0.01788057213075412,
+    "hi": 0.008092780511215302
+   },
+   {
+    "cfg": "abort q0.25 N3 t5 verbal",
+    "cost": 6453.985750000003,
+    "solved": 0.39475,
+    "gain": 0.006302971381234257,
+    "lo": -0.0025570207538911775,
+    "hi": 0.01585594680066137
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 oracle",
+    "cost": 6754.24375,
+    "solved": 0.3975,
+    "gain": 0.0064986988070062646,
+    "lo": -0.0021340924713763214,
+    "hi": 0.01599030608429666
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 ptrue",
+    "cost": 6661.591250000003,
+    "solved": 0.3975000000000001,
+    "gain": 0.007286886764308553,
+    "lo": -0.0009728987087016583,
+    "hi": 0.015999610461935307
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 random",
+    "cost": 6846.1701,
+    "solved": 0.3918000000000001,
+    "gain": 1.668815398830903e-05,
+    "lo": -0.005726407220610147,
+    "hi": 0.005896219945203004
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 trouble",
+    "cost": 6924.003500000003,
+    "solved": 0.38791666666666685,
+    "gain": -0.004528768150186435,
+    "lo": -0.016760486881678645,
+    "hi": 0.007007181479578509
+   },
+   {
+    "cfg": "abort q0.25 N3 t8 verbal",
+    "cost": 6423.601500000004,
+    "solved": 0.3960000000000001,
+    "gain": 0.007811447946266703,
+    "lo": -0.0012878381615925997,
+    "hi": 0.017527523751945964
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 3377.9605000000006,
+    "solved": 0.3777500000000001,
+    "gain": 0.038545223180762644,
+    "lo": 0.0198867543795684,
+    "hi": 0.059243006101158444
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 ptrue",
+    "cost": 3864.180999999998,
+    "solved": 0.2112500000000001,
+    "gain": -0.1432117971825903,
+    "lo": -0.1942918304990111,
+    "hi": -0.09618755943726733
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 3231.9442499999996,
+    "solved": 0.30950000000000016,
+    "gain": -0.02512296075095044,
+    "lo": -0.036160654247258166,
+    "hi": -0.014853595365332909
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 3215.5210833333326,
+    "solved": 0.32316666666666677,
+    "gain": -0.010940954668804459,
+    "lo": -0.024619105115668765,
+    "hi": 0.0006867728775090231
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 verbal",
+    "cost": 4186.349000000004,
+    "solved": 0.17700000000000007,
+    "gain": -0.1875710454278223,
+    "lo": -0.24719324108525953,
+    "hi": -0.13077076415020952
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 oracle",
+    "cost": 3702.672499999999,
+    "solved": 0.37725,
+    "gain": 0.027856147244587348,
+    "lo": 0.012772374650226367,
+    "hi": 0.04521170928868352
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 ptrue",
+    "cost": 4502.43275,
+    "solved": 0.2790000000000001,
+    "gain": -0.08998807221799238,
+    "lo": -0.12917313645908235,
+    "hi": -0.05706406019631345
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 random",
+    "cost": 3568.3109500000014,
+    "solved": 0.30850000000000016,
+    "gain": -0.03667774729626044,
+    "lo": -0.05052700125004667,
+    "hi": -0.025792445217836375
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 trouble",
+    "cost": 3502.967083333334,
+    "solved": 0.31325000000000014,
+    "gain": -0.029877334563038427,
+    "lo": -0.046911109144477395,
+    "hi": -0.01600770526869364
+   },
+   {
+    "cfg": "abort q0.5 N1 t2 verbal",
+    "cost": 4868.633250000002,
+    "solved": 0.25775000000000015,
+    "gain": -0.11505668752437281,
+    "lo": -0.1592799286440158,
+    "hi": -0.0775203819472326
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 3613.569749999999,
+    "solved": 0.35650000000000004,
+    "gain": 0.009902085447893838,
+    "lo": -0.004694697571113726,
+    "hi": 0.0262895205315771
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 ptrue",
+    "cost": 3695.2232500000005,
+    "solved": 0.30475,
+    "gain": -0.04441010415998792,
+    "lo": -0.07413193525963206,
+    "hi": -0.019503184008917034
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 3367.0334000000007,
+    "solved": 0.30990000000000006,
+    "gain": -0.028961897431773465,
+    "lo": -0.04351906097550726,
+    "hi": -0.015861382990499395
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 3412.3180833333327,
+    "solved": 0.31616666666666676,
+    "gain": -0.024116210209134015,
+    "lo": -0.04171687004644145,
+    "hi": -0.008853680178350316
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 verbal",
+    "cost": 3741.1262500000007,
+    "solved": 0.32125000000000004,
+    "gain": -0.029350485644806024,
+    "lo": -0.053934161570562134,
+    "hi": -0.0074916547012025434
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 3385.14525,
+    "solved": 0.3467499999999999,
+    "gain": 0.007319774280406366,
+    "lo": -0.0047983492617390665,
+    "hi": 0.019483068990985966
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 ptrue",
+    "cost": 3687.9467499999996,
+    "solved": 0.32825,
+    "gain": -0.020681776253875517,
+    "lo": -0.04064733139089676,
+    "hi": -0.0035062765062880735
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 3220.159100000001,
+    "solved": 0.3172500000000001,
+    "gain": -0.017003156776138395,
+    "lo": -0.028123271511502825,
+    "hi": -0.0072814117056216815
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 3412.199583333332,
+    "solved": 0.32283333333333347,
+    "gain": -0.0174458251535613,
+    "lo": -0.035672151186712846,
+    "hi": -0.0012342747853343146
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 verbal",
+    "cost": 3936.0370000000003,
+    "solved": 0.33375000000000005,
+    "gain": -0.02296655290603089,
+    "lo": -0.04794137256634597,
+    "hi": 0.00017174672250079093
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 3240.884249999999,
+    "solved": 0.3335,
+    "gain": -0.0014034873063886177,
+    "lo": -0.012573425573297058,
+    "hi": 0.010262986079153014
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 ptrue",
+    "cost": 3025.7352500000015,
+    "solved": 0.32525,
+    "gain": -0.0029023678571778455,
+    "lo": -0.014182436644291986,
+    "hi": 0.00939658274997599
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 3113.3915500000003,
+    "solved": 0.32565000000000005,
+    "gain": -0.005252918181724298,
+    "lo": -0.013979452175881155,
+    "hi": 0.0035520178050061388
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 3666.8920833333373,
+    "solved": 0.33625000000000016,
+    "gain": -0.012021105882969785,
+    "lo": -0.0359858544111695,
+    "hi": 0.007524134798011633
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 verbal",
+    "cost": 3248.9640000000013,
+    "solved": 0.31825000000000003,
+    "gain": -0.01690702024109797,
+    "lo": -0.037945702003032655,
+    "hi": 0.0019752516886866155
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 oracle",
+    "cost": 6133.070250000001,
+    "solved": 0.43325000000000025,
+    "gain": 0.04753297577843524,
+    "lo": 0.02602280076696437,
+    "hi": 0.07222282216791458
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 ptrue",
+    "cost": 5300.5289999999995,
+    "solved": 0.25325000000000014,
+    "gain": -0.12406035074086391,
+    "lo": -0.17507890603767445,
+    "hi": -0.07527021728892283
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 random",
+    "cost": 7254.779649999996,
+    "solved": 0.37720000000000026,
+    "gain": -0.018059323033499164,
+    "lo": -0.029291035199186376,
+    "hi": -0.006103456017939976
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 trouble",
+    "cost": 7226.473583333332,
+    "solved": 0.3780833333333336,
+    "gain": -0.016935192086876827,
+    "lo": -0.03298920382758238,
+    "hi": -0.0027261139431465206
+   },
+   {
+    "cfg": "abort q0.5 N3 t1 verbal",
+    "cost": 5702.314000000001,
+    "solved": 0.2197500000000001,
+    "gain": -0.1617500292117401,
+    "lo": -0.21981109099308505,
+    "hi": -0.10689445305333099
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 oracle",
+    "cost": 7301.846749999999,
+    "solved": 0.42750000000000027,
+    "gain": 0.03184028063175387,
+    "lo": 0.012778179033815009,
+    "hi": 0.05098725593785082
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 ptrue",
+    "cost": 6017.370000000001,
+    "solved": 0.31175000000000014,
+    "gain": -0.07298277076151943,
+    "lo": -0.11348793678560253,
+    "hi": -0.03748686669946139
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 random",
+    "cost": 8055.6653,
+    "solved": 0.37865000000000026,
+    "gain": -0.02360064670710854,
+    "lo": -0.03541312264850323,
+    "hi": -0.012972357317897618
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 trouble",
+    "cost": 7846.296333333336,
+    "solved": 0.37650000000000033,
+    "gain": -0.02386622861244697,
+    "lo": -0.03915184690593976,
+    "hi": -0.009163081951051972
+   },
+   {
+    "cfg": "abort q0.5 N3 t2 verbal",
+    "cost": 6369.5055,
+    "solved": 0.29150000000000015,
+    "gain": -0.09622836138712165,
+    "lo": -0.1407570170646251,
+    "hi": -0.0561881376560138
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 oracle",
+    "cost": 7499.17875,
+    "solved": 0.4240000000000002,
+    "gain": 0.026661591918655192,
+    "lo": 0.008889778659612262,
+    "hi": 0.0479545429148838
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 ptrue",
+    "cost": 6425.961750000004,
+    "solved": 0.36775000000000013,
+    "gain": -0.020458630525725052,
+    "lo": -0.04823019583837399,
+    "hi": 0.0011808105974216946
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 random",
+    "cost": 7829.518500000004,
+    "solved": 0.37995000000000023,
+    "gain": -0.02026522030770206,
+    "lo": -0.033256354114133045,
+    "hi": -0.007828081843709629
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 trouble",
+    "cost": 7538.024833333333,
+    "solved": 0.3833333333333336,
+    "gain": -0.014335535502677466,
+    "lo": -0.032153053728916296,
+    "hi": 0.0022191087521857005
+   },
+   {
+    "cfg": "abort q0.5 N3 t3 verbal",
+    "cost": 6715.457249999998,
+    "solved": 0.37725000000000014,
+    "gain": -0.013421347309332532,
+    "lo": -0.03657294217732515,
+    "hi": 0.0058567343555858825
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 oracle",
+    "cost": 7762.234000000002,
+    "solved": 0.4187500000000002,
+    "gain": 0.019140371491831953,
+    "lo": 0.0032272999509977253,
+    "hi": 0.0363114528908809
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 ptrue",
+    "cost": 7219.299250000001,
+    "solved": 0.38425000000000015,
+    "gain": -0.010707493897747278,
+    "lo": -0.02448591145067689,
+    "hi": 0.0010719910944248638
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 random",
+    "cost": 7695.114900000005,
+    "solved": 0.39420000000000016,
+    "gain": -0.00480552538557516,
+    "lo": -0.015256246162324148,
+    "hi": 0.005985643611911622
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 trouble",
+    "cost": 7428.38075,
+    "solved": 0.38641666666666685,
+    "gain": -0.010319468070719984,
+    "lo": -0.027415023786464834,
+    "hi": 0.005882808983635407
+   },
+   {
+    "cfg": "abort q0.5 N3 t5 verbal",
+    "cost": 7221.517,
+    "solved": 0.3857500000000001,
+    "gain": -0.009226360132790157,
+    "lo": -0.030020583122226493,
+    "hi": 0.00865040026622884
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 oracle",
+    "cost": 7854.457250000004,
+    "solved": 0.402,
+    "gain": 0.0015603193412416783,
+    "lo": -0.008322745473101096,
+    "hi": 0.012884250173820552
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 ptrue",
+    "cost": 7653.295500000006,
+    "solved": 0.4045000000000001,
+    "gain": 0.005850532137552877,
+    "lo": -0.005195370429866522,
+    "hi": 0.017535534048527982
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 random",
+    "cost": 7742.6367999999975,
+    "solved": 0.40050000000000024,
+    "gain": 0.0010667554080955322,
+    "lo": -0.007660123775005051,
+    "hi": 0.010666906879046647
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 trouble",
+    "cost": 7720.376833333337,
+    "solved": 0.40008333333333357,
+    "gain": 0.0008504387963632065,
+    "lo": -0.015867009824845114,
+    "hi": 0.017470837862519375
+   },
+   {
+    "cfg": "abort q0.5 N3 t8 verbal",
+    "cost": 7243.000749999999,
+    "solved": 0.39775000000000016,
+    "gain": 0.002590879196664675,
+    "lo": -0.012442698565686767,
+    "hi": 0.018711256206675762
+   }
+  ]
+ },
+ "config": {
+  "CACHED": true,
+  "CHECKPOINTS": [
+   1,
+   2,
+   3,
+   5,
+   8
+  ],
+  "PRUNE_KM": [
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "ABORT_Q": [
+   0.25,
+   0.5
+  ],
+  "BOOT": 1000
+ }
+}

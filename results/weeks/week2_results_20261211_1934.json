@@ -1,0 +1,7010 @@
+{
+ "pred_hash": "31c74dd6a7e73d17183f6b5d51cbcb577fc2a649ac83fc79920667991c0565b0",
+ "check": [
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.006,
+   "theory_says": "loses",
+   "replay_gain": -0.0062,
+   "lo": -0.03,
+   "hi": 0.0154,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0019,
+   "theory_says": "~0",
+   "replay_gain": -0.0076,
+   "lo": -0.0266,
+   "hi": 0.0119,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0092,
+   "theory_says": "loses",
+   "replay_gain": -0.0055,
+   "lo": -0.042,
+   "hi": 0.0223,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0019,
+   "lo": -0.018,
+   "hi": 0.0204,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0005,
+   "theory_says": "~0",
+   "replay_gain": 0.0,
+   "lo": -0.0262,
+   "hi": 0.023,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0077,
+   "theory_says": "pays",
+   "replay_gain": -0.0092,
+   "lo": -0.0347,
+   "hi": 0.0179,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0168,
+   "theory_says": "loses",
+   "replay_gain": -0.0201,
+   "lo": -0.0498,
+   "hi": 0.0083,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0143,
+   "theory_says": "loses",
+   "replay_gain": -0.0339,
+   "lo": -0.0689,
+   "hi": -0.0021,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0119,
+   "theory_says": "pays",
+   "replay_gain": 0.0092,
+   "lo": -0.0144,
+   "hi": 0.0316,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0047,
+   "theory_says": "pays",
+   "replay_gain": 0.0019,
+   "lo": -0.0207,
+   "hi": 0.0237,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0063,
+   "theory_says": "pays",
+   "replay_gain": -0.0221,
+   "lo": -0.0628,
+   "hi": 0.0132,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0045,
+   "theory_says": "loses",
+   "replay_gain": 0.0119,
+   "lo": -0.0089,
+   "hi": 0.0357,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0067,
+   "theory_says": "loses",
+   "replay_gain": -0.0082,
+   "lo": -0.0357,
+   "hi": 0.0148,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0061,
+   "theory_says": "pays",
+   "replay_gain": 0.0109,
+   "lo": -0.0166,
+   "hi": 0.0407,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0216,
+   "theory_says": "pays",
+   "replay_gain": -0.0282,
+   "lo": -0.0629,
+   "hi": 0.0039,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0023,
+   "theory_says": "pays",
+   "replay_gain": 0.0025,
+   "lo": -0.016,
+   "hi": 0.0234,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0086,
+   "theory_says": "pays",
+   "replay_gain": 0.0088,
+   "lo": -0.0031,
+   "hi": 0.0214,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0193,
+   "theory_says": "pays",
+   "replay_gain": 0.0078,
+   "lo": -0.016,
+   "hi": 0.032,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0195,
+   "theory_says": "pays",
+   "replay_gain": -0.0241,
+   "lo": -0.0643,
+   "hi": 0.0081,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0023,
+   "theory_says": "pays",
+   "replay_gain": 0.0079,
+   "lo": -0.013,
+   "hi": 0.0283,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0112,
+   "theory_says": "pays",
+   "replay_gain": 0.0068,
+   "lo": 0.0016,
+   "hi": 0.0134,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0118,
+   "theory_says": "pays",
+   "replay_gain": 0.0136,
+   "lo": -0.0093,
+   "hi": 0.0354,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0016,
+   "theory_says": "~0",
+   "replay_gain": -0.0063,
+   "lo": -0.0326,
+   "hi": 0.0091,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0018,
+   "theory_says": "~0",
+   "replay_gain": 0.0058,
+   "lo": -0.0116,
+   "hi": 0.0247,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0026,
+   "theory_says": "pays",
+   "replay_gain": 0.0026,
+   "lo": -0.0192,
+   "hi": 0.0256,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0021,
+   "theory_says": "pays",
+   "replay_gain": -0.0082,
+   "lo": -0.0272,
+   "hi": 0.0115,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0006,
+   "theory_says": "~0",
+   "replay_gain": 0.0025,
+   "lo": -0.0344,
+   "hi": 0.0339,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0013,
+   "lo": -0.0224,
+   "hi": 0.0203,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0099,
+   "theory_says": "pays",
+   "replay_gain": 0.0099,
+   "lo": -0.0143,
+   "hi": 0.0353,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0087,
+   "theory_says": "pays",
+   "replay_gain": 0.0178,
+   "lo": -0.0133,
+   "hi": 0.0571,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0074,
+   "theory_says": "loses",
+   "replay_gain": -0.0092,
+   "lo": -0.0372,
+   "hi": 0.0197,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0097,
+   "theory_says": "loses",
+   "replay_gain": -0.0282,
+   "lo": -0.0601,
+   "hi": 0.0082,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0224,
+   "theory_says": "pays",
+   "replay_gain": 0.0245,
+   "lo": 0.0003,
+   "hi": 0.0517,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0062,
+   "theory_says": "pays",
+   "replay_gain": 0.0167,
+   "lo": -0.0137,
+   "hi": 0.0512,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0168,
+   "theory_says": "pays",
+   "replay_gain": -0.0044,
+   "lo": -0.0444,
+   "hi": 0.0339,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0027,
+   "theory_says": "loses",
+   "replay_gain": 0.0098,
+   "lo": -0.0141,
+   "hi": 0.0418,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0074,
+   "theory_says": "pays",
+   "replay_gain": 0.0125,
+   "lo": -0.0119,
+   "hi": 0.037,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0119,
+   "theory_says": "pays",
+   "replay_gain": 0.0465,
+   "lo": 0.0084,
+   "hi": 0.088,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0358,
+   "theory_says": "pays",
+   "replay_gain": -0.0144,
+   "lo": -0.0469,
+   "hi": 0.0183,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0029,
+   "theory_says": "pays",
+   "replay_gain": 0.0018,
+   "lo": -0.0184,
+   "hi": 0.0269,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0246,
+   "theory_says": "pays",
+   "replay_gain": 0.0245,
+   "lo": 0.0072,
+   "hi": 0.0463,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0254,
+   "theory_says": "pays",
+   "replay_gain": 0.0546,
+   "lo": 0.0195,
+   "hi": 0.0923,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0355,
+   "theory_says": "pays",
+   "replay_gain": -0.0136,
+   "lo": -0.0529,
+   "hi": 0.019,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.003,
+   "theory_says": "pays",
+   "replay_gain": 0.0066,
+   "lo": -0.0155,
+   "hi": 0.0312,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0268,
+   "theory_says": "pays",
+   "replay_gain": 0.0151,
+   "lo": 0.0042,
+   "hi": 0.0294,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0181,
+   "theory_says": "pays",
+   "replay_gain": 0.0402,
+   "lo": 0.0102,
+   "hi": 0.073,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0141,
+   "theory_says": "pays",
+   "replay_gain": 0.001,
+   "lo": -0.0243,
+   "hi": 0.0189,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-405b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0028,
+   "theory_says": "pays",
+   "replay_gain": 0.0031,
+   "lo": -0.0144,
+   "hi": 0.0274,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0084,
+   "theory_says": "loses",
+   "replay_gain": -0.003,
+   "lo": -0.01,
+   "hi": 0.0037,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0043,
+   "theory_says": "loses",
+   "replay_gain": -0.0011,
+   "lo": -0.0068,
+   "hi": 0.0047,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0046,
+   "theory_says": "loses",
+   "replay_gain": -0.0115,
+   "lo": -0.021,
+   "hi": -0.0028,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0018,
+   "lo": -0.0035,
+   "hi": 0.0076,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0087,
+   "theory_says": "loses",
+   "replay_gain": -0.0074,
+   "lo": -0.0185,
+   "hi": 0.003,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0005,
+   "theory_says": "~0",
+   "replay_gain": 0.0011,
+   "lo": -0.0052,
+   "hi": 0.007,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0074,
+   "theory_says": "loses",
+   "replay_gain": -0.0147,
+   "lo": -0.0252,
+   "hi": -0.005,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0017,
+   "lo": -0.0031,
+   "hi": 0.0066,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0066,
+   "theory_says": "loses",
+   "replay_gain": -0.0013,
+   "lo": -0.0103,
+   "hi": 0.0069,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0062,
+   "theory_says": "loses",
+   "replay_gain": -0.0043,
+   "lo": -0.0115,
+   "hi": 0.0033,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0091,
+   "theory_says": "loses",
+   "replay_gain": -0.0109,
+   "lo": -0.0221,
+   "hi": -0.001,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0009,
+   "lo": -0.0039,
+   "hi": 0.0057,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0042,
+   "theory_says": "loses",
+   "replay_gain": -0.0089,
+   "lo": -0.0194,
+   "hi": 0.0006,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0013,
+   "theory_says": "~0",
+   "replay_gain": -0.0011,
+   "lo": -0.0073,
+   "hi": 0.0046,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0065,
+   "theory_says": "loses",
+   "replay_gain": -0.0111,
+   "lo": -0.0222,
+   "hi": -0.001,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0031,
+   "theory_says": "pays",
+   "replay_gain": 0.0022,
+   "lo": -0.0034,
+   "hi": 0.0081,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0089,
+   "theory_says": "loses",
+   "replay_gain": 0.003,
+   "lo": -0.0026,
+   "hi": 0.0069,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0031,
+   "theory_says": "pays",
+   "replay_gain": -0.005,
+   "lo": -0.0118,
+   "hi": 0.0013,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0089,
+   "theory_says": "loses",
+   "replay_gain": 0.0054,
+   "lo": 0.0026,
+   "hi": 0.0081,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0002,
+   "theory_says": "~0",
+   "replay_gain": 0.0017,
+   "lo": -0.004,
+   "hi": 0.0073,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0073,
+   "theory_says": "loses",
+   "replay_gain": 0.0018,
+   "lo": 0.0008,
+   "hi": 0.003,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0036,
+   "theory_says": "pays",
+   "replay_gain": 0.0013,
+   "lo": -0.0037,
+   "hi": 0.0065,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0017,
+   "theory_says": "~0",
+   "replay_gain": 0.0019,
+   "lo": 0.0008,
+   "hi": 0.003,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0023,
+   "theory_says": "pays",
+   "replay_gain": -0.0024,
+   "lo": -0.0079,
+   "hi": 0.003,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0042,
+   "theory_says": "loses",
+   "replay_gain": 0.0031,
+   "lo": -0.004,
+   "hi": 0.01,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0021,
+   "theory_says": "loses",
+   "replay_gain": -0.0004,
+   "lo": -0.0063,
+   "hi": 0.0062,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0004,
+   "theory_says": "~0",
+   "replay_gain": -0.0056,
+   "lo": -0.0148,
+   "hi": 0.0028,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0013,
+   "lo": -0.0043,
+   "hi": 0.0077,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.004,
+   "theory_says": "loses",
+   "replay_gain": -0.0007,
+   "lo": -0.0115,
+   "hi": 0.0097,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0006,
+   "theory_says": "~0",
+   "replay_gain": 0.0022,
+   "lo": -0.0044,
+   "hi": 0.011,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0027,
+   "theory_says": "loses",
+   "replay_gain": -0.0082,
+   "lo": -0.018,
+   "hi": 0.001,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0018,
+   "lo": -0.0034,
+   "hi": 0.0084,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0019,
+   "theory_says": "~0",
+   "replay_gain": 0.0071,
+   "lo": -0.0025,
+   "hi": 0.0161,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0018,
+   "theory_says": "~0",
+   "replay_gain": 0.0003,
+   "lo": -0.0074,
+   "hi": 0.0116,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0043,
+   "theory_says": "loses",
+   "replay_gain": -0.0031,
+   "lo": -0.0139,
+   "hi": 0.0066,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": 0.0006,
+   "lo": -0.0045,
+   "hi": 0.0064,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0004,
+   "theory_says": "~0",
+   "replay_gain": 0.0004,
+   "lo": -0.0088,
+   "hi": 0.0094,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.003,
+   "theory_says": "pays",
+   "replay_gain": 0.0061,
+   "lo": -0.002,
+   "hi": 0.0144,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.002,
+   "theory_says": "~0",
+   "replay_gain": -0.0034,
+   "lo": -0.0137,
+   "hi": 0.0061,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0056,
+   "theory_says": "pays",
+   "replay_gain": 0.007,
+   "lo": 0.0005,
+   "hi": 0.0164,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0046,
+   "theory_says": "loses",
+   "replay_gain": 0.009,
+   "lo": 0.0026,
+   "hi": 0.0147,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0055,
+   "theory_says": "pays",
+   "replay_gain": 0.0073,
+   "lo": -0.0014,
+   "hi": 0.0166,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0046,
+   "theory_says": "loses",
+   "replay_gain": 0.0112,
+   "lo": 0.0063,
+   "hi": 0.0164,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0023,
+   "theory_says": "pays",
+   "replay_gain": 0.0057,
+   "lo": -0.0006,
+   "hi": 0.0136,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k8 m4",
+   "pred_gain": -0.0036,
+   "theory_says": "loses",
+   "replay_gain": 0.0045,
+   "lo": 0.002,
+   "hi": 0.0075,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0055,
+   "theory_says": "pays",
+   "replay_gain": 0.008,
+   "lo": 0.0007,
+   "hi": 0.017,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k8 m4",
+   "pred_gain": 0.0019,
+   "theory_says": "~0",
+   "replay_gain": 0.0045,
+   "lo": 0.002,
+   "hi": 0.0074,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-70b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0035,
+   "theory_says": "pays",
+   "replay_gain": -0.0008,
+   "lo": -0.0063,
+   "hi": 0.0059,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0049,
+   "theory_says": "loses",
+   "replay_gain": 0.0017,
+   "lo": -0.007,
+   "hi": 0.0092,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0032,
+   "theory_says": "pays",
+   "replay_gain": -0.0035,
+   "lo": -0.0106,
+   "hi": 0.0022,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0049,
+   "theory_says": "loses",
+   "replay_gain": 0.0017,
+   "lo": -0.0078,
+   "hi": 0.0106,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0003,
+   "lo": -0.0048,
+   "hi": 0.0039,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0073,
+   "theory_says": "loses",
+   "replay_gain": -0.0036,
+   "lo": -0.0115,
+   "hi": 0.0038,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0032,
+   "theory_says": "pays",
+   "replay_gain": -0.0007,
+   "lo": -0.0049,
+   "hi": 0.0036,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0083,
+   "theory_says": "loses",
+   "replay_gain": -0.005,
+   "lo": -0.0139,
+   "hi": 0.0026,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0011,
+   "lo": -0.0056,
+   "hi": 0.0036,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0052,
+   "theory_says": "loses",
+   "replay_gain": -0.0112,
+   "lo": -0.023,
+   "hi": -0.0006,
+   "replay_says": "loses",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0038,
+   "theory_says": "pays",
+   "replay_gain": 0.0022,
+   "lo": -0.0034,
+   "hi": 0.0085,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0113,
+   "theory_says": "loses",
+   "replay_gain": -0.0064,
+   "lo": -0.0157,
+   "hi": 0.0021,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0014,
+   "lo": -0.0058,
+   "hi": 0.0028,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0081,
+   "theory_says": "loses",
+   "replay_gain": -0.0012,
+   "lo": -0.0115,
+   "hi": 0.0084,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0008,
+   "theory_says": "~0",
+   "replay_gain": -0.0007,
+   "lo": -0.0053,
+   "hi": 0.0037,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0216,
+   "theory_says": "loses",
+   "replay_gain": -0.0068,
+   "lo": -0.0172,
+   "hi": 0.0029,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0029,
+   "theory_says": "loses",
+   "replay_gain": -0.0026,
+   "lo": -0.0082,
+   "hi": 0.0026,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.001,
+   "theory_says": "~0",
+   "replay_gain": 0.004,
+   "lo": -0.0044,
+   "hi": 0.0114,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0001,
+   "theory_says": "~0",
+   "replay_gain": 0.0005,
+   "lo": -0.0032,
+   "hi": 0.0044,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0139,
+   "theory_says": "loses",
+   "replay_gain": -0.0003,
+   "lo": -0.0095,
+   "hi": 0.0078,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0065,
+   "theory_says": "loses",
+   "replay_gain": -0.0033,
+   "lo": -0.0083,
+   "hi": 0.0017,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0165,
+   "theory_says": "loses",
+   "replay_gain": 0.0035,
+   "lo": -0.0021,
+   "hi": 0.0078,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0041,
+   "theory_says": "pays",
+   "replay_gain": -0.0014,
+   "lo": -0.006,
+   "hi": 0.0032,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0051,
+   "theory_says": "loses",
+   "replay_gain": 0.0008,
+   "lo": -0.0066,
+   "hi": 0.0063,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "cached",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0017,
+   "theory_says": "~0",
+   "replay_gain": -0.0002,
+   "lo": -0.0046,
+   "hi": 0.0039,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0003,
+   "theory_says": "~0",
+   "replay_gain": 0.0062,
+   "lo": -0.0027,
+   "hi": 0.0152,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0038,
+   "theory_says": "pays",
+   "replay_gain": -0.0033,
+   "lo": -0.0103,
+   "hi": 0.0026,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0003,
+   "theory_says": "~0",
+   "replay_gain": 0.0051,
+   "lo": -0.0041,
+   "hi": 0.0144,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 1,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0008,
+   "lo": -0.0052,
+   "hi": 0.0035,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.001,
+   "theory_says": "~0",
+   "replay_gain": 0.0009,
+   "lo": -0.0066,
+   "hi": 0.0087,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0037,
+   "theory_says": "pays",
+   "replay_gain": -0.0007,
+   "lo": -0.0051,
+   "hi": 0.0039,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0019,
+   "theory_says": "~0",
+   "replay_gain": -0.001,
+   "lo": -0.0097,
+   "hi": 0.0072,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 3,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0014,
+   "lo": -0.0059,
+   "hi": 0.0033,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": 0.0021,
+   "theory_says": "pays",
+   "replay_gain": -0.0056,
+   "lo": -0.0169,
+   "hi": 0.0049,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0059,
+   "theory_says": "pays",
+   "replay_gain": 0.0039,
+   "lo": -0.0019,
+   "hi": 0.0111,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.004,
+   "theory_says": "loses",
+   "replay_gain": -0.0012,
+   "lo": -0.0101,
+   "hi": 0.0067,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 5,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0,
+   "theory_says": "~0",
+   "replay_gain": -0.0018,
+   "lo": -0.0064,
+   "hi": 0.0025,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": 0.0016,
+   "theory_says": "~0",
+   "replay_gain": 0.0077,
+   "lo": -0.0029,
+   "hi": 0.0186,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0025,
+   "theory_says": "pays",
+   "replay_gain": 0.0009,
+   "lo": -0.0038,
+   "hi": 0.0066,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0118,
+   "theory_says": "loses",
+   "replay_gain": -0.0012,
+   "lo": -0.011,
+   "hi": 0.0087,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 8,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0011,
+   "theory_says": "~0",
+   "replay_gain": 0.0005,
+   "lo": -0.0055,
+   "hi": 0.0072,
+   "replay_says": "~0",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": 0.0102,
+   "theory_says": "pays",
+   "replay_gain": 0.013,
+   "lo": 0.0039,
+   "hi": 0.0223,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0026,
+   "theory_says": "pays",
+   "replay_gain": 0.0047,
+   "lo": 0.0005,
+   "hi": 0.0095,
+   "replay_says": "pays",
+   "agree": true
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0027,
+   "theory_says": "loses",
+   "replay_gain": 0.0065,
+   "lo": -0.003,
+   "hi": 0.0151,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 12,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": -0.0033,
+   "theory_says": "loses",
+   "replay_gain": -0.0012,
+   "lo": -0.0064,
+   "hi": 0.0048,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "prune k4 m2",
+   "pred_gain": -0.0038,
+   "theory_says": "loses",
+   "replay_gain": 0.0097,
+   "lo": 0.0035,
+   "hi": 0.0159,
+   "replay_says": "pays",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "trouble",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0063,
+   "theory_says": "pays",
+   "replay_gain": 0.0018,
+   "lo": -0.0026,
+   "hi": 0.0068,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "prune k4 m2",
+   "pred_gain": 0.0076,
+   "theory_says": "pays",
+   "replay_gain": 0.0066,
+   "lo": -0.0008,
+   "hi": 0.0134,
+   "replay_says": "~0",
+   "agree": false
+  },
+  {
+   "model": "swe-agent-llama-8b",
+   "cost": "no-cache",
+   "step": 20,
+   "signal": "progress",
+   "policy": "abort q0.25 N1",
+   "pred_gain": 0.0026,
+   "theory_says": "pays",
+   "replay_gain": 0.0007,
+   "lo": -0.0035,
+   "hi": 0.0049,
+   "replay_says": "~0",
+   "agree": false
+  }
+ ],
+ "K": {
+  "swe-agent-llama-405b": 8,
+  "swe-agent-llama-70b": 8,
+  "swe-agent-llama-8b": 4
+ },
+ "dev_auc": {
+  "swe-agent-llama-405b": {
+   "trouble": {
+    "1": 0.515,
+    "2": 0.559,
+    "3": 0.559,
+    "5": 0.643,
+    "8": 0.568,
+    "12": 0.704,
+    "20": 0.833
+   },
+   "progress": {
+    "1": 0.5,
+    "2": 0.441,
+    "3": 0.475,
+    "5": 0.607,
+    "8": 0.772,
+    "12": 0.806,
+    "20": 0.708
+   }
+  },
+  "swe-agent-llama-70b": {
+   "trouble": {
+    "1": 0.441,
+    "2": 0.447,
+    "3": 0.458,
+    "5": 0.509,
+    "8": 0.579,
+    "12": 0.5,
+    "20": 0.553
+   },
+   "progress": {
+    "1": 0.5,
+    "2": 0.511,
+    "3": 0.478,
+    "5": 0.469,
+    "8": 0.533,
+    "12": 0.5,
+    "20": 0.684
+   }
+  },
+  "swe-agent-llama-8b": {
+   "trouble": {
+    "1": 0.5,
+    "2": 0.516,
+    "3": 0.5,
+    "5": 0.536,
+    "8": 0.547,
+    "12": 0.656,
+    "20": 0.577
+   },
+   "progress": {
+    "1": 0.5,
+    "2": 0.451,
+    "3": 0.492,
+    "5": 0.482,
+    "8": 0.43,
+    "12": 0.531,
+    "20": 0.692
+   }
+  }
+ },
+ "gains": {
+  "swe-agent-llama-405b|cached|prune": [
+   {
+    "cfg": "prune k8 m0 t1 cap",
+    "cost": 21320.1590909091,
+    "solved": 0.0,
+    "gain": -0.27675996601102,
+    "lo": -0.3628199427784189,
+    "hi": -0.20679598832085933
+   },
+   {
+    "cfg": "prune k8 m0 t12 cap",
+    "cost": 60517.98376623378,
+    "solved": 0.3636363636363637,
+    "gain": -0.05412220489067199,
+    "lo": -0.11795942765231683,
+    "hi": -0.0025047628821370663
+   },
+   {
+    "cfg": "prune k8 m0 t20 cap",
+    "cost": 87278.4577922078,
+    "solved": 0.45454545454545464,
+    "gain": 0.004874158134627993,
+    "lo": -0.02778612583313146,
+    "hi": 0.031985729078791804
+   },
+   {
+    "cfg": "prune k8 m0 t3 cap",
+    "cost": 26465.05844155844,
+    "solved": 0.0,
+    "gain": -0.3045957747047691,
+    "lo": -0.3975356198675777,
+    "hi": -0.2275324840423229
+   },
+   {
+    "cfg": "prune k8 m0 t5 cap",
+    "cost": 32887.70779220781,
+    "solved": 0.03896103896103896,
+    "gain": -0.3003836446041424,
+    "lo": -0.4015864898410576,
+    "hi": -0.21524638978151928
+   },
+   {
+    "cfg": "prune k8 m0 t8 cap",
+    "cost": 44680.81818181819,
+    "solved": 0.15584415584415587,
+    "gain": -0.2259525914486941,
+    "lo": -0.3211683877223087,
+    "hi": -0.13998128413897545
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 34841.36363636363,
+    "solved": 0.4805194805194806,
+    "gain": 0.1306047961389319,
+    "lo": 0.08173229974489914,
+    "hi": 0.1840317703270609
+   },
+   {
+    "cfg": "prune k8 m1 t1 progress",
+    "cost": 37134.22727272728,
+    "solved": 0.27272727272727276,
+    "gain": -0.08908084805670119,
+    "lo": -0.14249256421678436,
+    "hi": -0.035299513059612715
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 36818.22402597403,
+    "solved": 0.27272727272727276,
+    "gain": -0.08788295764340309,
+    "lo": -0.14058013728241692,
+    "hi": -0.03406077109356813
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 37627.77435064937,
+    "solved": 0.29870129870129875,
+    "gain": -0.06441407834235235,
+    "lo": -0.12160389587778209,
+    "hi": -0.00985896809778324
+   },
+   {
+    "cfg": "prune k8 m1 t12 oracle",
+    "cost": 72013.35714285714,
+    "solved": 0.4805194805194806,
+    "gain": 0.0458198407541312,
+    "lo": 0.020391877034760014,
+    "hi": 0.07480982830894327
+   },
+   {
+    "cfg": "prune k8 m1 t12 progress",
+    "cost": 75131.64448051948,
+    "solved": 0.3961038961038962,
+    "gain": -0.04249737363573908,
+    "lo": -0.09357664256664502,
+    "hi": -0.001723513167060601
+   },
+   {
+    "cfg": "prune k8 m1 t12 random",
+    "cost": 74756.91991341992,
+    "solved": 0.4069264069264071,
+    "gain": -0.031333356704119575,
+    "lo": -0.07486689478637112,
+    "hi": 0.0016297932817161776
+   },
+   {
+    "cfg": "prune k8 m1 t12 trouble",
+    "cost": 73269.92207792209,
+    "solved": 0.43506493506493515,
+    "gain": -0.001486541555386911,
+    "lo": -0.036279931519634726,
+    "hi": 0.0301316129867008
+   },
+   {
+    "cfg": "prune k8 m1 t20 oracle",
+    "cost": 100084.75649350655,
+    "solved": 0.4805194805194806,
+    "gain": 0.021461978950760685,
+    "lo": 0.006775430936707076,
+    "hi": 0.0383096206150535
+   },
+   {
+    "cfg": "prune k8 m1 t20 progress",
+    "cost": 99919.94155844157,
+    "solved": 0.45454545454545464,
+    "gain": -0.004410669346713525,
+    "lo": -0.03836640077629907,
+    "hi": 0.021677881620595703
+   },
+   {
+    "cfg": "prune k8 m1 t20 random",
+    "cost": 100085.90476190476,
+    "solved": 0.45454545454545464,
+    "gain": -0.004512753323226704,
+    "lo": -0.038577563466715994,
+    "hi": 0.021540078155678443
+   },
+   {
+    "cfg": "prune k8 m1 t20 trouble",
+    "cost": 98914.2987012987,
+    "solved": 0.4805194805194806,
+    "gain": 0.022181927609716656,
+    "lo": 0.007089716503524453,
+    "hi": 0.03971624395570746
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 40009.620129870134,
+    "solved": 0.4805194805194806,
+    "gain": 0.11109531766033848,
+    "lo": 0.06804408163206754,
+    "hi": 0.15873364952728491
+   },
+   {
+    "cfg": "prune k8 m1 t3 progress",
+    "cost": 40963.097402597414,
+    "solved": 0.2402597402597403,
+    "gain": -0.13168989420887897,
+    "lo": -0.18389425242342958,
+    "hi": -0.08316421447962494
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 41043.02056277058,
+    "solved": 0.2727272727272728,
+    "gain": -0.09943405391034771,
+    "lo": -0.14991924831472572,
+    "hi": -0.05583135929241863
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 41037.74837662339,
+    "solved": 0.25974025974025977,
+    "gain": -0.1124071024780553,
+    "lo": -0.16780970859177752,
+    "hi": -0.0588342268025058
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 45399.155844155845,
+    "solved": 0.4805194805194806,
+    "gain": 0.09682007500483286,
+    "lo": 0.056082072858015405,
+    "hi": 0.14141860402200748
+   },
+   {
+    "cfg": "prune k8 m1 t5 progress",
+    "cost": 46460.34090909091,
+    "solved": 0.2532467532467533,
+    "gain": -0.1332634090950907,
+    "lo": -0.2031765336558022,
+    "hi": -0.07592391120245941
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 46818.923160173166,
+    "solved": 0.2683982683982685,
+    "gain": -0.1190616693820401,
+    "lo": -0.17360094758847458,
+    "hi": -0.06804827941044655
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 47184.076298701315,
+    "solved": 0.3311688311688312,
+    "gain": -0.05725828633441571,
+    "lo": -0.11058267771967477,
+    "hi": -0.005912362619636972
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 55510.13636363638,
+    "solved": 0.4805194805194806,
+    "gain": 0.07014112460655031,
+    "lo": 0.03628999425924046,
+    "hi": 0.10834579947031017
+   },
+   {
+    "cfg": "prune k8 m1 t8 progress",
+    "cost": 56475.698051948064,
+    "solved": 0.31818181818181823,
+    "gain": -0.0936195145071374,
+    "lo": -0.16027236937709222,
+    "hi": -0.03317591379586671
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 58276.46428571429,
+    "solved": 0.32900432900432913,
+    "gain": -0.08545084606540743,
+    "lo": -0.14093427338145934,
+    "hi": -0.0405297899650631
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 57952.24512987012,
+    "solved": 0.3441558441558442,
+    "gain": -0.06982151956875138,
+    "lo": -0.12910483273735265,
+    "hi": -0.015287105879968553
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 80043.62662337664,
+    "solved": 0.4805194805194806,
+    "gain": 0.037441664385778284,
+    "lo": 0.01524880950702394,
+    "hi": 0.06295342318019669
+   },
+   {
+    "cfg": "prune k8 m4 t1 progress",
+    "cost": 84371.14772727274,
+    "solved": 0.44155844155844165,
+    "gain": -0.005463271036909301,
+    "lo": -0.04200179600479086,
+    "hi": 0.022325406705622317
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 84181.52380952382,
+    "solved": 0.44155844155844165,
+    "gain": -0.0052904568367472815,
+    "lo": -0.03647572259452568,
+    "hi": 0.024117493092862975
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 85203.03733766232,
+    "solved": 0.44155844155844165,
+    "gain": -0.006221415575579203,
+    "lo": -0.03003470023412504,
+    "hi": 0.01543782676008281
+   },
+   {
+    "cfg": "prune k8 m4 t12 oracle",
+    "cost": 110477.80194805193,
+    "solved": 0.4805194805194806,
+    "gain": 0.015069216061503188,
+    "lo": 0.004139557650675213,
+    "hi": 0.02776720041636927
+   },
+   {
+    "cfg": "prune k8 m4 t12 progress",
+    "cost": 110864.76136363637,
+    "solved": 0.44155844155844165,
+    "gain": -0.024126895897974843,
+    "lo": -0.06431105802008565,
+    "hi": 0.008072317716501631
+   },
+   {
+    "cfg": "prune k8 m4 t12 random",
+    "cost": 111762.5,
+    "solved": 0.4632034632034633,
+    "gain": -0.00288757154331587,
+    "lo": -0.020102254810850935,
+    "hi": 0.011806041362112583
+   },
+   {
+    "cfg": "prune k8 m4 t12 trouble",
+    "cost": 110084.6461038961,
+    "solved": 0.47402597402597413,
+    "gain": 0.008817539751575343,
+    "lo": -0.003112972428576108,
+    "hi": 0.021445247930598068
+   },
+   {
+    "cfg": "prune k8 m4 t20 oracle",
+    "cost": 129239.03896103891,
+    "solved": 0.4805194805194806,
+    "gain": 0.006530618705649471,
+    "lo": 0.0015207996625510548,
+    "hi": 0.012977221476385456
+   },
+   {
+    "cfg": "prune k8 m4 t20 progress",
+    "cost": 128890.4318181818,
+    "solved": 0.46753246753246763,
+    "gain": -0.006298855140761228,
+    "lo": -0.03258239504838287,
+    "hi": 0.009116183665195687
+   },
+   {
+    "cfg": "prune k8 m4 t20 random",
+    "cost": 129073.9166666666,
+    "solved": 0.46753246753246763,
+    "gain": -0.0063817738242595845,
+    "lo": -0.02457317685528878,
+    "hi": 0.007091185303161011
+   },
+   {
+    "cfg": "prune k8 m4 t20 trouble",
+    "cost": 128646.39123376622,
+    "solved": 0.4805194805194806,
+    "gain": 0.006798442287430484,
+    "lo": 0.0015512204140242,
+    "hi": 0.013367775541946902
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 80522.21103896103,
+    "solved": 0.4805194805194806,
+    "gain": 0.0370055053612679,
+    "lo": 0.014702322289257835,
+    "hi": 0.06177155084098863
+   },
+   {
+    "cfg": "prune k8 m4 t3 progress",
+    "cost": 86164.4090909091,
+    "solved": 0.42857142857142866,
+    "gain": -0.020084576954461475,
+    "lo": -0.049838136655773635,
+    "hi": 0.008321039970528991
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 86565.75541125544,
+    "solved": 0.43290043290043295,
+    "gain": -0.016121340531541906,
+    "lo": -0.043555679080159906,
+    "hi": 0.00680877149303916
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 85496.30357142855,
+    "solved": 0.44805194805194815,
+    "gain": 4.822051085651147e-06,
+    "lo": -0.026154341030225535,
+    "hi": 0.023037733653708297
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 87023.14610389607,
+    "solved": 0.4805194805194806,
+    "gain": 0.0310808630118819,
+    "lo": 0.011356067655290637,
+    "hi": 0.05325915434365668
+   },
+   {
+    "cfg": "prune k8 m4 t5 progress",
+    "cost": 88342.012987013,
+    "solved": 0.42857142857142866,
+    "gain": -0.022069141349302712,
+    "lo": -0.06277602750395597,
+    "hi": 0.013194902520687219
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 91553.87987012987,
+    "solved": 0.44155844155844165,
+    "gain": -0.01200927074507474,
+    "lo": -0.032601743303960366,
+    "hi": 0.007640839747546784
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 89604.34090909093,
+    "solved": 0.46103896103896114,
+    "gain": 0.009247965619243459,
+    "lo": -0.014388840375288344,
+    "hi": 0.03164440964040197
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 95937.62012987009,
+    "solved": 0.4805194805194806,
+    "gain": 0.02401288277948882,
+    "lo": 0.007639380412352778,
+    "hi": 0.04201818243501888
+   },
+   {
+    "cfg": "prune k8 m4 t8 progress",
+    "cost": 96311.8961038961,
+    "solved": 0.42857142857142866,
+    "gain": -0.02816538634288024,
+    "lo": -0.06291603654731037,
+    "hi": 0.0039006845398528974
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 99188.99350649348,
+    "solved": 0.432900432900433,
+    "gain": -0.025606084800661955,
+    "lo": -0.05116207366010656,
+    "hi": -0.0054309544423032895
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 95470.18181818182,
+    "solved": 0.44805194805194815,
+    "gain": -0.008167128354181818,
+    "lo": -0.035683448953336507,
+    "hi": 0.014806800738937994
+   }
+  ],
+  "swe-agent-llama-405b|cached|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 17402.925974025977,
+    "solved": 0.4805194805194806,
+    "gain": 0.23073610880699277,
+    "lo": 0.16185938973252162,
+    "hi": 0.30246790595764117
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 18324.137824675323,
+    "solved": 0.2649350649350649,
+    "gain": 0.0019295831900384974,
+    "lo": -0.017963123586660176,
+    "hi": 0.020418326244767103
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 19370.763257575763,
+    "solved": 0.2612554112554113,
+    "gain": -0.01109930635352313,
+    "lo": -0.028089396656147795,
+    "hi": 0.005160978767142974
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 18979.29261363636,
+    "solved": 0.26233766233766226,
+    "gain": -0.007635689599221063,
+    "lo": -0.026552948656584533,
+    "hi": 0.011917792799962525
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 30445.30064935065,
+    "solved": 0.41688311688311697,
+    "gain": 0.07716058105611745,
+    "lo": 0.02501765963820046,
+    "hi": 0.12926135295306102
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 18225.409740259736,
+    "solved": 0.26948051948051943,
+    "gain": 0.007892077251999974,
+    "lo": -0.012994071220611211,
+    "hi": 0.02829493378032569
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 19884.00984848485,
+    "solved": 0.2621212121212122,
+    "gain": -0.01335564971950609,
+    "lo": -0.03079667354968203,
+    "hi": 0.0016820982579148368
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 20291.789610389627,
+    "solved": 0.28571428571428564,
+    "gain": 0.007756847764500252,
+    "lo": -0.016016330850150962,
+    "hi": 0.032021241652005226
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 36239.04123376624,
+    "solved": 0.3759740259740259,
+    "gain": 0.005213235675814998,
+    "lo": -0.0324206601277641,
+    "hi": 0.052629179255619586
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 18505.54042207792,
+    "solved": 0.27142857142857135,
+    "gain": 0.005819426800403871,
+    "lo": -0.011595684649488671,
+    "hi": 0.024684953490540833
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 19878.018506493503,
+    "solved": 0.2696969696969697,
+    "gain": -0.005743446049083278,
+    "lo": -0.02156152309957026,
+    "hi": 0.010409702162921365
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 19700.778409090908,
+    "solved": 0.28798701298701285,
+    "gain": 0.01362477127571804,
+    "lo": -0.009270405841946085,
+    "hi": 0.03536757941849165
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 20297.77126623377,
+    "solved": 0.4766233766233767,
+    "gain": 0.19862955150099032,
+    "lo": 0.13679111821268974,
+    "hi": 0.26550022698926257
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 19394.636688311693,
+    "solved": 0.23863636363636356,
+    "gain": -0.033863579085382706,
+    "lo": -0.06890366040174623,
+    "hi": -0.0020543619228666475
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 19503.767207792207,
+    "solved": 0.2666666666666668,
+    "gain": -0.006497130872515633,
+    "lo": -0.02486708936452393,
+    "hi": 0.009028750833261349
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 18923.59399350649,
+    "solved": 0.26038961038961034,
+    "gain": -0.009244919763286508,
+    "lo": -0.03470005773363549,
+    "hi": 0.01790993501583818
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 23105.088311688316,
+    "solved": 0.46818181818181825,
+    "gain": 0.17311072674046846,
+    "lo": 0.11037086411184004,
+    "hi": 0.2345833583238167
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 18556.02930194805,
+    "solved": 0.27824675324675324,
+    "gain": 0.011912944118675217,
+    "lo": -0.008866981045550757,
+    "hi": 0.035659285638854635
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 19761.903300865808,
+    "solved": 0.25995670995670994,
+    "gain": -0.01477736223851539,
+    "lo": -0.033724750918419054,
+    "hi": 0.003678973348463566
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 19339.563555194803,
+    "solved": 0.27402597402597395,
+    "gain": 0.0018610481712322824,
+    "lo": -0.020733213183739798,
+    "hi": 0.02370013664138212
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 27555.641233766226,
+    "solved": 0.4564935064935066,
+    "gain": 0.13434913608638227,
+    "lo": 0.07672797753599193,
+    "hi": 0.1886724036836535
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 18556.760227272724,
+    "solved": 0.2688311688311688,
+    "gain": 0.0024868687665471345,
+    "lo": -0.015993959231915243,
+    "hi": 0.02344458314784436
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 20139.143722943718,
+    "solved": 0.26774891774891785,
+    "gain": -0.009279955870511947,
+    "lo": -0.027690079944137577,
+    "hi": 0.010257299850817714
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 20514.173214285714,
+    "solved": 0.2902597402597402,
+    "gain": 0.010949514588719955,
+    "lo": -0.01658326688302576,
+    "hi": 0.04070940779797697
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 17539.07191558442,
+    "solved": 0.4805194805194806,
+    "gain": 0.22878201256029296,
+    "lo": 0.16165203760359087,
+    "hi": 0.3006447658865997
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 18514.669480519475,
+    "solved": 0.26298701298701294,
+    "gain": -0.002753160584304415,
+    "lo": -0.020891212281606016,
+    "hi": 0.015860557751028136
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 21016.568452380947,
+    "solved": 0.26255411255411254,
+    "gain": -0.01981224719062158,
+    "lo": -0.04682955398376851,
+    "hi": 0.005473917410863271
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 18895.997889610393,
+    "solved": 0.25779220779220774,
+    "gain": -0.01167445175399634,
+    "lo": -0.029364508577979575,
+    "hi": 0.008255712301480912
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 31277.73262987014,
+    "solved": 0.4181818181818182,
+    "gain": 0.07339549283850072,
+    "lo": 0.021676613938999105,
+    "hi": 0.12354733291323453
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 20132.505519480517,
+    "solved": 0.2863636363636363,
+    "gain": 0.009375143779403128,
+    "lo": -0.015652393589111253,
+    "hi": 0.03468087756341936
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 22122.01093073593,
+    "solved": 0.2601731601731602,
+    "gain": -0.028917746638222108,
+    "lo": -0.052159220698424574,
+    "hi": -0.008137173102877607
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 21894.46883116883,
+    "solved": 0.30389610389610383,
+    "gain": 0.016189364590623645,
+    "lo": -0.009254433519210781,
+    "hi": 0.04232706075222628
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 35684.92889610392,
+    "solved": 0.39025974025974025,
+    "gain": 0.021802028230381576,
+    "lo": -0.013934609131593317,
+    "hi": 0.06438788632980305
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 20766.194886363643,
+    "solved": 0.28538961038961025,
+    "gain": 0.004546304862435568,
+    "lo": -0.01786783523243092,
+    "hi": 0.02741753105132035
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 22736.51325757576,
+    "solved": 0.28268398268398276,
+    "gain": -0.010145019867621619,
+    "lo": -0.029262450639353437,
+    "hi": 0.0090317076698671
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 23132.398863636372,
+    "solved": 0.3022727272727272,
+    "gain": 0.007035502273470218,
+    "lo": -0.022196420984115738,
+    "hi": 0.036429874133038574
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 20274.551461038962,
+    "solved": 0.47857142857142865,
+    "gain": 0.2007188524746299,
+    "lo": 0.13900291527866537,
+    "hi": 0.2684736151515372
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 19577.556250000005,
+    "solved": 0.23961038961038958,
+    "gain": -0.03400227604906589,
+    "lo": -0.07006874576522557,
+    "hi": -0.0009777839105550442
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 21521.064069264077,
+    "solved": 0.26212121212121214,
+    "gain": -0.023314058568301987,
+    "lo": -0.0462066266343258,
+    "hi": -0.003333598930636576
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 18943.070616883113,
+    "solved": 0.26103896103896096,
+    "gain": -0.00871404788886987,
+    "lo": -0.035030247446803234,
+    "hi": 0.017071501142627985
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 22984.96720779221,
+    "solved": 0.4662337662337663,
+    "gain": 0.1718933867314485,
+    "lo": 0.10833783938242385,
+    "hi": 0.23485627065611392
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 18806.08449675325,
+    "solved": 0.27012987012987,
+    "gain": 0.0012101651778928524,
+    "lo": -0.024709609542296358,
+    "hi": 0.02909316979356977
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 22002.97186147186,
+    "solved": 0.24956709956709963,
+    "gain": -0.03879967745941368,
+    "lo": -0.06799205326077441,
+    "hi": -0.013785005420694474
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 22062.811525974026,
+    "solved": 0.2844155844155844,
+    "gain": -0.004315204894043023,
+    "lo": -0.042490081892245055,
+    "hi": 0.035546674810218684
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 27335.40551948051,
+    "solved": 0.4577922077922079,
+    "gain": 0.13698755922088185,
+    "lo": 0.07863685012612456,
+    "hi": 0.19611273278249178
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 21828.459740259736,
+    "solved": 0.27954545454545454,
+    "gain": -0.007759743072116743,
+    "lo": -0.04412962820638784,
+    "hi": 0.026343586950862866
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 22702.296374458878,
+    "solved": 0.2640692640692642,
+    "gain": -0.028551592834331563,
+    "lo": -0.05387210175415643,
+    "hi": -0.006215700825625346
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 23367.584740259732,
+    "solved": 0.27889610389610386,
+    "gain": -0.01777178667619872,
+    "lo": -0.06459068576848373,
+    "hi": 0.025260437098023003
+   }
+  ],
+  "swe-agent-llama-405b|no-cache|prune": [
+   {
+    "cfg": "prune k8 m0 t1 cap",
+    "cost": 20878.83766233766,
+    "solved": 0.0,
+    "gain": -0.011515660666340218,
+    "lo": -0.01621261628071534,
+    "hi": -0.008098325723247216
+   },
+   {
+    "cfg": "prune k8 m0 t12 cap",
+    "cost": 412153.88961038965,
+    "solved": 0.3636363636363637,
+    "gain": 0.1363141145809491,
+    "lo": 0.06853802207591113,
+    "hi": 0.20032232150788715
+   },
+   {
+    "cfg": "prune k8 m0 t20 cap",
+    "cost": 843498.3149350648,
+    "solved": 0.45454545454545464,
+    "gain": 0.11521734304188369,
+    "lo": 0.07087908999041855,
+    "hi": 0.1633748433651786
+   },
+   {
+    "cfg": "prune k8 m0 t3 cap",
+    "cost": 67824.44480519483,
+    "solved": 0.0,
+    "gain": -0.03740837032649724,
+    "lo": -0.052999448065290895,
+    "hi": -0.0262573813564715
+   },
+   {
+    "cfg": "prune k8 m0 t5 cap",
+    "cost": 124663.66883116879,
+    "solved": 0.03896103896103896,
+    "gain": -0.029796835921543016,
+    "lo": -0.07046429856787124,
+    "hi": 0.01624534016988901
+   },
+   {
+    "cfg": "prune k8 m0 t8 cap",
+    "cost": 232931.17207792206,
+    "solved": 0.15584415584415587,
+    "gain": 0.027371662324996687,
+    "lo": -0.03673783100875545,
+    "hi": 0.09338124690458471
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 393967.2012987014,
+    "solved": 0.4805194805194806,
+    "gain": 0.2632280451821918,
+    "lo": 0.17667058669325963,
+    "hi": 0.37095797823086424
+   },
+   {
+    "cfg": "prune k8 m1 t1 progress",
+    "cost": 500983.53246753244,
+    "solved": 0.27272727272727276,
+    "gain": 0.005645395537444253,
+    "lo": -0.04844206310827292,
+    "hi": 0.07367969553646456
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 528362.0043290044,
+    "solved": 0.27272727272727276,
+    "gain": -0.00012951285922796485,
+    "lo": -0.051584871820914355,
+    "hi": 0.05333550225514514
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 476580.92045454535,
+    "solved": 0.29870129870129875,
+    "gain": 0.0367666353416492,
+    "lo": -0.019457911116078766,
+    "hi": 0.11129765040601074
+   },
+   {
+    "cfg": "prune k8 m1 t12 oracle",
+    "cost": 908687.5584415582,
+    "solved": 0.4805194805194806,
+    "gain": 0.12744107967897517,
+    "lo": 0.07853610108557091,
+    "hi": 0.18801604121223606
+   },
+   {
+    "cfg": "prune k8 m1 t12 progress",
+    "cost": 1001443.3246753246,
+    "solved": 0.3961038961038962,
+    "gain": 0.029241890059260423,
+    "lo": -0.016520269105876166,
+    "hi": 0.07243437240070941
+   },
+   {
+    "cfg": "prune k8 m1 t12 random",
+    "cost": 975517.7510822513,
+    "solved": 0.4069264069264071,
+    "gain": 0.0427415308424301,
+    "lo": 0.008739458727003982,
+    "hi": 0.0793570950788264
+   },
+   {
+    "cfg": "prune k8 m1 t12 trouble",
+    "cost": 885739.4366883117,
+    "solved": 0.43506493506493515,
+    "gain": 0.08682695415988895,
+    "lo": 0.04221212782934517,
+    "hi": 0.13759699177432022
+   },
+   {
+    "cfg": "prune k8 m1 t20 oracle",
+    "cost": 1528716.8993506492,
+    "solved": 0.4805194805194806,
+    "gain": 0.06411584631790429,
+    "lo": 0.032864764119993624,
+    "hi": 0.1004732991244742
+   },
+   {
+    "cfg": "prune k8 m1 t20 progress",
+    "cost": 1553324.3506493508,
+    "solved": 0.45454545454545464,
+    "gain": 0.03672800283233024,
+    "lo": 0.0027202397162977426,
+    "hi": 0.06978022644864194
+   },
+   {
+    "cfg": "prune k8 m1 t20 random",
+    "cost": 1535933.8971861473,
+    "solved": 0.45454545454545464,
+    "gain": 0.03772716878989274,
+    "lo": 0.0048054279624537176,
+    "hi": 0.07119689712247651
+   },
+   {
+    "cfg": "prune k8 m1 t20 trouble",
+    "cost": 1502687.6590909094,
+    "solved": 0.4805194805194806,
+    "gain": 0.06561135250604228,
+    "lo": 0.03333183831935342,
+    "hi": 0.1024917979713764
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 445166.86688311683,
+    "solved": 0.4805194805194806,
+    "gain": 0.23498902227126736,
+    "lo": 0.16059400605269886,
+    "hi": 0.33665839374781625
+   },
+   {
+    "cfg": "prune k8 m1 t3 progress",
+    "cost": 491189.7629870132,
+    "solved": 0.2402597402597403,
+    "gain": -0.024756348821303592,
+    "lo": -0.06884026086486461,
+    "hi": 0.027945645647498824
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 481855.19805194816,
+    "solved": 0.2727272727272728,
+    "gain": 0.009680112288248888,
+    "lo": -0.02957566898744273,
+    "hi": 0.05623779976457685
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 505529.60714285716,
+    "solved": 0.25974025974025977,
+    "gain": -0.008300515555615895,
+    "lo": -0.06009650794528917,
+    "hi": 0.0530344326597918
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 495387.7175324675,
+    "solved": 0.4805194805194806,
+    "gain": 0.21461792189594164,
+    "lo": 0.1488365043212064,
+    "hi": 0.2979387515500416
+   },
+   {
+    "cfg": "prune k8 m1 t5 progress",
+    "cost": 550608.9691558441,
+    "solved": 0.2532467532467533,
+    "gain": -0.024302558081470138,
+    "lo": -0.0787958084499225,
+    "hi": 0.028801690684686278
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 593748.1861471861,
+    "solved": 0.2683982683982685,
+    "gain": -0.018250346488227764,
+    "lo": -0.06208316124697741,
+    "hi": 0.02283814541758694
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 527628.9090909091,
+    "solved": 0.3311688311688312,
+    "gain": 0.05846667648603682,
+    "lo": 0.003374012984458814,
+    "hi": 0.12076707710192681
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 580233.0422077924,
+    "solved": 0.4805194805194806,
+    "gain": 0.19672159881534546,
+    "lo": 0.13289720727823945,
+    "hi": 0.2688760593238259
+   },
+   {
+    "cfg": "prune k8 m1 t8 progress",
+    "cost": 632083.7402597402,
+    "solved": 0.31818181818181823,
+    "gain": 0.023447130615450784,
+    "lo": -0.03820594872031089,
+    "hi": 0.08301552442239622
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 681494.4166666667,
+    "solved": 0.32900432900432913,
+    "gain": 0.023847506429427512,
+    "lo": -0.01748515677659454,
+    "hi": 0.0699971596472301
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 695106.8993506491,
+    "solved": 0.3441558441558442,
+    "gain": 0.036127756853348014,
+    "lo": -0.019202330051161988,
+    "hi": 0.09423139857911295
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 1662839.1655844161,
+    "solved": 0.4805194805194806,
+    "gain": 0.05640987114851248,
+    "lo": 0.026762882738118266,
+    "hi": 0.0912449469940252
+   },
+   {
+    "cfg": "prune k8 m4 t1 progress",
+    "cost": 1938658.5909090915,
+    "solved": 0.44155844155844165,
+    "gain": 0.0025480255752308167,
+    "lo": -0.034395570481659414,
+    "hi": 0.0338702392824506
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 1943108.365800866,
+    "solved": 0.44155844155844165,
+    "gain": 0.0023899250592827603,
+    "lo": -0.028276546432179167,
+    "hi": 0.032207065311633414
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 1938028.6866883114,
+    "solved": 0.44155844155844165,
+    "gain": 0.0025704060741830737,
+    "lo": -0.01922661346713605,
+    "hi": 0.02558702644088141
+   },
+   {
+    "cfg": "prune k8 m4 t12 oracle",
+    "cost": 2404412.1753246756,
+    "solved": 0.4805194805194806,
+    "gain": 0.025365581042827212,
+    "lo": 0.008566086710073008,
+    "hi": 0.04618422524076416
+   },
+   {
+    "cfg": "prune k8 m4 t12 progress",
+    "cost": 2404542.6753246747,
+    "solved": 0.44155844155844165,
+    "gain": -0.013598587348035207,
+    "lo": -0.05285347403427418,
+    "hi": 0.018991989652682575
+   },
+   {
+    "cfg": "prune k8 m4 t12 random",
+    "cost": 2430414.425324674,
+    "solved": 0.4632034632034633,
+    "gain": 0.0074260218369538444,
+    "lo": -0.008841531876460064,
+    "hi": 0.024295695263552467
+   },
+   {
+    "cfg": "prune k8 m4 t12 trouble",
+    "cost": 2233257.842532467,
+    "solved": 0.47402597402597413,
+    "gain": 0.02454844570283954,
+    "lo": 0.007233178416958199,
+    "hi": 0.04626013686994539
+   },
+   {
+    "cfg": "prune k8 m4 t20 oracle",
+    "cost": 2928838.685064935,
+    "solved": 0.4805194805194806,
+    "gain": 0.013334247882004213,
+    "lo": 0.0035488450715066774,
+    "hi": 0.025455149110489454
+   },
+   {
+    "cfg": "prune k8 m4 t20 progress",
+    "cost": 2889885.7629870134,
+    "solved": 0.46753246753246763,
+    "gain": 0.0010335146194686007,
+    "lo": -0.02428606379514991,
+    "hi": 0.018904218454656656
+   },
+   {
+    "cfg": "prune k8 m4 t20 random",
+    "cost": 2930553.112554113,
+    "solved": 0.46753246753246763,
+    "gain": 0.0003170297970898073,
+    "lo": -0.016289594567409818,
+    "hi": 0.014710124226537703
+   },
+   {
+    "cfg": "prune k8 m4 t20 trouble",
+    "cost": 2832952.0162337655,
+    "solved": 0.4805194805194806,
+    "gain": 0.015089064884453884,
+    "lo": 0.004190337184982723,
+    "hi": 0.029404248065790114
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 1709379.441558441,
+    "solved": 0.4805194805194806,
+    "gain": 0.053735906406465916,
+    "lo": 0.02569424561300701,
+    "hi": 0.0853004070477769
+   },
+   {
+    "cfg": "prune k8 m4 t3 progress",
+    "cost": 1904873.2077922076,
+    "solved": 0.42857142857142866,
+    "gain": -0.009238592643013743,
+    "lo": -0.03721379967988875,
+    "hi": 0.01969236887380535
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 1882609.9350649351,
+    "solved": 0.43290043290043295,
+    "gain": -0.0038360738540260675,
+    "lo": -0.03138478691113806,
+    "hi": 0.020816549092294384
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 1913927.9431818174,
+    "solved": 0.44805194805194815,
+    "gain": 0.009920212060536449,
+    "lo": -0.014300597526238096,
+    "hi": 0.03530765362245533
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 1731161.0,
+    "solved": 0.4805194805194806,
+    "gain": 0.05248445015528114,
+    "lo": 0.023242988808377683,
+    "hi": 0.08698468589865321
+   },
+   {
+    "cfg": "prune k8 m4 t5 progress",
+    "cost": 1817217.595779221,
+    "solved": 0.42857142857142866,
+    "gain": -0.0044079709035733106,
+    "lo": -0.04441839386881492,
+    "hi": 0.03388496146597863
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 2054198.3116883116,
+    "solved": 0.44155844155844165,
+    "gain": -0.0015571010686942777,
+    "lo": -0.02203723648104359,
+    "hi": 0.018069891448989527
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 1878661.8993506497,
+    "solved": 0.46103896103896114,
+    "gain": 0.024529288098427804,
+    "lo": 0.0002868731525409175,
+    "hi": 0.05170551872614848
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 1917145.4383116877,
+    "solved": 0.4805194805194806,
+    "gain": 0.04227342691595032,
+    "lo": 0.0176210449639636,
+    "hi": 0.0723611218786253
+   },
+   {
+    "cfg": "prune k8 m4 t8 progress",
+    "cost": 2049719.079545455,
+    "solved": 0.42857142857142866,
+    "gain": -0.014384966923535303,
+    "lo": -0.046914021865895134,
+    "hi": 0.01830869424600562
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 2072092.0660173155,
+    "solved": 0.432900432900433,
+    "gain": -0.01085087487448455,
+    "lo": -0.032325157108465355,
+    "hi": 0.006982619584017993
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 1861943.5162337671,
+    "solved": 0.44805194805194815,
+    "gain": 0.012502827365628355,
+    "lo": -0.01193123909088546,
+    "hi": 0.037025847261279714
+   }
+  ],
+  "swe-agent-llama-405b|no-cache|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 78790.42483766236,
+    "solved": 0.4805194805194806,
+    "gain": 0.4356920038748658,
+    "lo": 0.34156161712215627,
+    "hi": 0.526536348054032
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 467937.1698051949,
+    "solved": 0.2649350649350649,
+    "gain": -0.001295794890971591,
+    "lo": -0.022414306508281263,
+    "hi": 0.020291436931292272
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 465892.11596320366,
+    "solved": 0.2612554112554113,
+    "gain": -0.003811923897065861,
+    "lo": -0.02297365633994515,
+    "hi": 0.018962993252859776
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 481871.43620129867,
+    "solved": 0.26233766233766226,
+    "gain": -0.008220773181939756,
+    "lo": -0.02717261187076127,
+    "hi": 0.011493642867218566
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 240316.9508116884,
+    "solved": 0.41688311688311697,
+    "gain": 0.28015581122367916,
+    "lo": 0.20211285336090093,
+    "hi": 0.3549444908351074
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 462085.5344967534,
+    "solved": 0.26948051948051943,
+    "gain": 0.006578922641228224,
+    "lo": -0.015520089227195466,
+    "hi": 0.031181322515397507
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 474369.70357142866,
+    "solved": 0.2621212121212122,
+    "gain": -0.006740086300796921,
+    "lo": -0.026192748085042822,
+    "hi": 0.01634028068660656
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 406211.6824675326,
+    "solved": 0.28571428571428564,
+    "gain": 0.05460187902145125,
+    "lo": 0.019519450344288362,
+    "hi": 0.09226628434373686
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 383380.7517857143,
+    "solved": 0.3759740259740259,
+    "gain": 0.15785118005615528,
+    "lo": 0.08979809257491589,
+    "hi": 0.2279959992498883
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 471824.6809253248,
+    "solved": 0.27142857142857135,
+    "gain": 0.0031430403072680857,
+    "lo": -0.014403610857061105,
+    "hi": 0.02742956285494713
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 450575.61991341994,
+    "solved": 0.2696969696969697,
+    "gain": 0.013343889739380332,
+    "lo": -0.008583106388559334,
+    "hi": 0.0398973436831515
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 435476.68319805205,
+    "solved": 0.28798701298701285,
+    "gain": 0.04022440876757605,
+    "lo": 0.010207689560579694,
+    "hi": 0.07301639897115128
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 103660.80600649353,
+    "solved": 0.4766233766233767,
+    "gain": 0.41764600253518913,
+    "lo": 0.32345062722516493,
+    "hi": 0.5048128517074971
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 468936.05503246747,
+    "solved": 0.23863636363636356,
+    "gain": -0.028162807685498364,
+    "lo": -0.06006233415200934,
+    "hi": 0.00818040949662773
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 484940.98463203455,
+    "solved": 0.2666666666666668,
+    "gain": -0.004586201029032455,
+    "lo": -0.025098671401663396,
+    "hi": 0.013809730777913106
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 426451.420698052,
+    "solved": 0.26038961038961034,
+    "gain": 0.017761890831144156,
+    "lo": -0.01331605702092582,
+    "hi": 0.057139762834476006
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 135735.97711038956,
+    "solved": 0.46818181818181825,
+    "gain": 0.39095541210155255,
+    "lo": 0.30145966982182787,
+    "hi": 0.47613127322753096
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 472748.8183441561,
+    "solved": 0.27824675324675324,
+    "gain": 0.009752152038024098,
+    "lo": -0.01412286758046071,
+    "hi": 0.04182064172282332
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 481350.4871212121,
+    "solved": 0.25995670995670994,
+    "gain": -0.010483869854965189,
+    "lo": -0.031115055684466764,
+    "hi": 0.012108582103522551
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 452260.09602272726,
+    "solved": 0.27402597402597395,
+    "gain": 0.01671451856014272,
+    "lo": -0.013680987721453862,
+    "hi": 0.05124216185374433
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 187763.7758116883,
+    "solved": 0.4564935064935066,
+    "gain": 0.3496661059274446,
+    "lo": 0.2631668617660361,
+    "hi": 0.4285909136777484
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 469329.73409090907,
+    "solved": 0.2688311688311688,
+    "gain": 0.0018080154856774389,
+    "lo": -0.018383111488472416,
+    "hi": 0.026908718965410944
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 484792.7358766234,
+    "solved": 0.26774891774891785,
+    "gain": -0.0034704112331409576,
+    "lo": -0.02330457332509566,
+    "hi": 0.021034699241691254
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 428371.2540584415,
+    "solved": 0.2902597402597402,
+    "gain": 0.0465397396874106,
+    "lo": 0.008411234882767049,
+    "hi": 0.08804709813869188
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 76854.05730519484,
+    "solved": 0.4805194805194806,
+    "gain": 0.4367936919355143,
+    "lo": 0.34260441014421633,
+    "hi": 0.5279494457802689
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 478152.7784090908,
+    "solved": 0.26298701298701294,
+    "gain": -0.006730140604294332,
+    "lo": -0.024589979440243246,
+    "hi": 0.014097216717523
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 465812.4690476192,
+    "solved": 0.26255411255411254,
+    "gain": -0.0024679078249573716,
+    "lo": -0.0318165743480849,
+    "hi": 0.030624462424741417
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 478825.17938311695,
+    "solved": 0.25779220779220774,
+    "gain": -0.012077064875289145,
+    "lo": -0.030335445622904453,
+    "hi": 0.010793268506347212
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 245604.27045454553,
+    "solved": 0.4181818181818182,
+    "gain": 0.2784463145301608,
+    "lo": 0.19816223128910904,
+    "hi": 0.3543773274408962
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 430752.8477272728,
+    "solved": 0.2863636363636363,
+    "gain": 0.041288638216582824,
+    "lo": 0.00791110017994212,
+    "hi": 0.07867578311065877
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 455609.45270562783,
+    "solved": 0.2601731601731602,
+    "gain": 0.0009561024874328861,
+    "lo": -0.0246029300652856,
+    "hi": 0.027447558007506947
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 383704.2714285715,
+    "solved": 0.30389610389610383,
+    "gain": 0.08558919285529298,
+    "lo": 0.04438702703010576,
+    "hi": 0.13036754806739387
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 380426.24529220787,
+    "solved": 0.39025974025974025,
+    "gain": 0.17381784822816868,
+    "lo": 0.10556524931334077,
+    "hi": 0.2420668370149928
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 446609.422159091,
+    "solved": 0.28538961038961025,
+    "gain": 0.03129308175239298,
+    "lo": 0.0014275447399234589,
+    "hi": 0.06591676252975084
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 468394.31239177496,
+    "solved": 0.28268398268398276,
+    "gain": 0.01619303353027224,
+    "lo": -0.004889361940740061,
+    "hi": 0.0440473148998107
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 450696.3751623376,
+    "solved": 0.3022727272727272,
+    "gain": 0.04585094413056018,
+    "lo": 0.01277971767955696,
+    "hi": 0.08845045340269955
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 110766.29269480519,
+    "solved": 0.47857142857142865,
+    "gain": 0.4155514180940455,
+    "lo": 0.3240328542797823,
+    "hi": 0.4991198854596187
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 469453.62077922066,
+    "solved": 0.23961038961038958,
+    "gain": -0.027483248538785837,
+    "lo": -0.06145728240927391,
+    "hi": 0.010735572187191806
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 473147.13701298716,
+    "solved": 0.26212121212121214,
+    "gain": -0.006463501788527615,
+    "lo": -0.030021076881168455,
+    "hi": 0.022064375865075425
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 432567.75551948056,
+    "solved": 0.26103896103896096,
+    "gain": 0.01493137883318521,
+    "lo": -0.017608854363060627,
+    "hi": 0.05402898509834469
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 127688.04431818178,
+    "solved": 0.4662337662337663,
+    "gain": 0.3935861972396496,
+    "lo": 0.3028397397860649,
+    "hi": 0.48012774658534835
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 468352.40560064936,
+    "solved": 0.27012987012987,
+    "gain": 0.003662763666490265,
+    "lo": -0.02480825042644294,
+    "hi": 0.03849917254045153
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 511058.57348484837,
+    "solved": 0.24956709956709963,
+    "gain": -0.02759442031986789,
+    "lo": -0.056876337035144664,
+    "hi": -0.0007953614272700935
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 367384.4082792208,
+    "solved": 0.2844155844155844,
+    "gain": 0.07539379000764046,
+    "lo": 0.02414752921897438,
+    "hi": 0.1324192239810315
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 186256.83327922082,
+    "solved": 0.4577922077922079,
+    "gain": 0.3518221757619565,
+    "lo": 0.2668761620026198,
+    "hi": 0.43274723380284125
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 453490.87897727266,
+    "solved": 0.27954545454545454,
+    "gain": 0.021533750359513604,
+    "lo": -0.016400966502361808,
+    "hi": 0.0657885119269181
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 470169.0540584414,
+    "solved": 0.2640692640692642,
+    "gain": -0.0034314167971085108,
+    "lo": -0.029128588087526,
+    "hi": 0.029087680845628107
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 361741.618262987,
+    "solved": 0.27889610389610386,
+    "gain": 0.07308475083537139,
+    "lo": 0.022605641400701364,
+    "hi": 0.13177683872758802
+   }
+  ],
+  "swe-agent-llama-70b|cached|prune": [
+   {
+    "cfg": "prune k8 m0 t1 cap",
+    "cost": 19682.790625,
+    "solved": 0.0,
+    "gain": -0.13140875777071775,
+    "lo": -0.16137184555668885,
+    "hi": -0.10458083417138862
+   },
+   {
+    "cfg": "prune k8 m0 t12 cap",
+    "cost": 63968.445,
+    "solved": 0.17250000000000007,
+    "gain": -0.026842958027214897,
+    "lo": -0.045508558831790565,
+    "hi": -0.009804664977810098
+   },
+   {
+    "cfg": "prune k8 m0 t20 cap",
+    "cost": 84368.96062499998,
+    "solved": 0.2125000000000001,
+    "gain": 0.001627219202412572,
+    "lo": -0.008007919466391716,
+    "hi": 0.00985995020330523
+   },
+   {
+    "cfg": "prune k8 m0 t3 cap",
+    "cost": 27004.174374999995,
+    "solved": 0.0025,
+    "gain": -0.14926003648703673,
+    "lo": -0.1819533086860444,
+    "hi": -0.11979656793102829
+   },
+   {
+    "cfg": "prune k8 m0 t5 cap",
+    "cost": 35739.4725,
+    "solved": 0.0325,
+    "gain": -0.1365353422110749,
+    "lo": -0.16721576013489384,
+    "hi": -0.10778833886787996
+   },
+   {
+    "cfg": "prune k8 m0 t8 cap",
+    "cost": 48835.105625,
+    "solved": 0.09000000000000001,
+    "gain": -0.09632926811272273,
+    "lo": -0.12293322101564752,
+    "hi": -0.07055118873474263
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 31590.855000000003,
+    "solved": 0.22250000000000011,
+    "gain": 0.05946757926794047,
+    "lo": 0.043737616947547894,
+    "hi": 0.07620591048976416
+   },
+   {
+    "cfg": "prune k8 m1 t1 progress",
+    "cost": 32850.06781250001,
+    "solved": 0.12000000000000005,
+    "gain": -0.04485446280723465,
+    "lo": -0.06176567413827011,
+    "hi": -0.030148177401823708
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 32609.848124999997,
+    "solved": 0.11166666666666661,
+    "gain": -0.0528402056669281,
+    "lo": -0.06874563343339955,
+    "hi": -0.038134209324545566
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 32131.718437499992,
+    "solved": 0.12625000000000003,
+    "gain": -0.037565033432840705,
+    "lo": -0.05551340669671958,
+    "hi": -0.021370848356641638
+   },
+   {
+    "cfg": "prune k8 m1 t12 oracle",
+    "cost": 74028.26812499997,
+    "solved": 0.22250000000000011,
+    "gain": 0.016745218536074497,
+    "lo": 0.01025193089421805,
+    "hi": 0.02349774719628987
+   },
+   {
+    "cfg": "prune k8 m1 t12 progress",
+    "cost": 73456.95375,
+    "solved": 0.1937500000000001,
+    "gain": -0.011640643163098818,
+    "lo": -0.02724524769351994,
+    "hi": 0.0013005980139945755
+   },
+   {
+    "cfg": "prune k8 m1 t12 random",
+    "cost": 74164.53687500002,
+    "solved": 0.18583333333333343,
+    "gain": -0.020008301662119005,
+    "lo": -0.03472355072292387,
+    "hi": -0.007310530335934956
+   },
+   {
+    "cfg": "prune k8 m1 t12 trouble",
+    "cost": 73464.02937500001,
+    "solved": 0.18750000000000008,
+    "gain": -0.017895152949964938,
+    "lo": -0.03446618900203891,
+    "hi": -0.003258160546641343
+   },
+   {
+    "cfg": "prune k8 m1 t20 oracle",
+    "cost": 93735.79500000001,
+    "solved": 0.22250000000000011,
+    "gain": 0.007648803533825993,
+    "lo": 0.004039838983566777,
+    "hi": 0.011243907941183177
+   },
+   {
+    "cfg": "prune k8 m1 t20 progress",
+    "cost": 93658.10749999998,
+    "solved": 0.2150000000000001,
+    "gain": 0.00017406196912242433,
+    "lo": -0.009528792457112816,
+    "hi": 0.007178964029072226
+   },
+   {
+    "cfg": "prune k8 m1 t20 random",
+    "cost": 93762.5420833333,
+    "solved": 0.2191666666666668,
+    "gain": 0.004306773956261084,
+    "lo": -0.0029220189042481683,
+    "hi": 0.00980114234500087
+   },
+   {
+    "cfg": "prune k8 m1 t20 trouble",
+    "cost": 93116.42781249995,
+    "solved": 0.2187500000000001,
+    "gain": 0.00410017757765796,
+    "lo": -0.003080061236086941,
+    "hi": 0.009657489269547197
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 38632.66312499999,
+    "solved": 0.22250000000000011,
+    "gain": 0.04927830025037219,
+    "lo": 0.034912815605310545,
+    "hi": 0.06385581194270583
+   },
+   {
+    "cfg": "prune k8 m1 t3 progress",
+    "cost": 38806.777500000004,
+    "solved": 0.10250000000000004,
+    "gain": -0.07097363787636357,
+    "lo": -0.08995364608294959,
+    "hi": -0.05231558182486804
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 39373.66395833333,
+    "solved": 0.12499999999999996,
+    "gain": -0.049293905085112596,
+    "lo": -0.06629407878717146,
+    "hi": -0.03371804129136582
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 39035.935000000005,
+    "solved": 0.11750000000000005,
+    "gain": -0.05630522170611588,
+    "lo": -0.07618167586737364,
+    "hi": -0.038548447899388556
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 46543.431249999994,
+    "solved": 0.22250000000000011,
+    "gain": 0.03826772137096418,
+    "lo": 0.026003284103294836,
+    "hi": 0.05027562969798537
+   },
+   {
+    "cfg": "prune k8 m1 t5 progress",
+    "cost": 46270.810937500006,
+    "solved": 0.13250000000000003,
+    "gain": -0.05148281826303083,
+    "lo": -0.0724519299304126,
+    "hi": -0.03299322871457573
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 46870.126875,
+    "solved": 0.125,
+    "gain": -0.05953122044095521,
+    "lo": -0.07835273694150101,
+    "hi": -0.04330664768692492
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 46446.65312500003,
+    "solved": 0.13125000000000003,
+    "gain": -0.05289372210783472,
+    "lo": -0.07432808826132951,
+    "hi": -0.035227862930421544
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 59248.455,
+    "solved": 0.22250000000000011,
+    "gain": 0.026642029045569476,
+    "lo": 0.01746451618855872,
+    "hi": 0.03578617960996658
+   },
+   {
+    "cfg": "prune k8 m1 t8 progress",
+    "cost": 58016.5121875,
+    "solved": 0.16125000000000006,
+    "gain": -0.03348068552919817,
+    "lo": -0.05081641353308025,
+    "hi": -0.018109599356817618
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 59230.161875000005,
+    "solved": 0.15333333333333335,
+    "gain": -0.04250789855416559,
+    "lo": -0.0575475808605617,
+    "hi": -0.029037074890454744
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 58502.51031249999,
+    "solved": 0.16500000000000006,
+    "gain": -0.03017539659650087,
+    "lo": -0.046377710749882825,
+    "hi": -0.01533976938483194
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 69531.63624999998,
+    "solved": 0.22250000000000011,
+    "gain": 0.019611234099582264,
+    "lo": 0.0124033833972697,
+    "hi": 0.027297678872199957
+   },
+   {
+    "cfg": "prune k8 m4 t1 progress",
+    "cost": 71322.5353125,
+    "solved": 0.19250000000000012,
+    "gain": -0.011530230162665467,
+    "lo": -0.021041348475508988,
+    "hi": -0.002801225572798434
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 70637.94583333335,
+    "solved": 0.1916666666666667,
+    "gain": -0.011927227109910954,
+    "lo": -0.020742127310059328,
+    "hi": -0.004041355881658342
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 71608.27843749995,
+    "solved": 0.2012500000000001,
+    "gain": -0.002962354087011676,
+    "lo": -0.009995429317390725,
+    "hi": 0.0036833562859217668
+   },
+   {
+    "cfg": "prune k8 m4 t12 oracle",
+    "cost": 101587.33562499992,
+    "solved": 0.22250000000000011,
+    "gain": 0.005096042396528916,
+    "lo": 0.002418180392275063,
+    "hi": 0.007810975910053769
+   },
+   {
+    "cfg": "prune k8 m4 t12 progress",
+    "cost": 100671.50187499993,
+    "solved": 0.22250000000000011,
+    "gain": 0.0053938062261881525,
+    "lo": 0.0026049042314599735,
+    "hi": 0.008109455676105728
+   },
+   {
+    "cfg": "prune k8 m4 t12 random",
+    "cost": 101690.05208333327,
+    "solved": 0.21750000000000008,
+    "gain": 6.264632873559384e-05,
+    "lo": -0.004674343974522388,
+    "hi": 0.003967159785998011
+   },
+   {
+    "cfg": "prune k8 m4 t12 trouble",
+    "cost": 100492.64031249993,
+    "solved": 0.2200000000000001,
+    "gain": 0.0029519592521372595,
+    "lo": -0.002570151528913421,
+    "hi": 0.006931996564904083
+   },
+   {
+    "cfg": "prune k8 m4 t20 oracle",
+    "cost": 114138.7856249999,
+    "solved": 0.22250000000000011,
+    "gain": 0.0017571698373323175,
+    "lo": 0.0007501990808024779,
+    "hi": 0.002803961095852197
+   },
+   {
+    "cfg": "prune k8 m4 t20 progress",
+    "cost": 113688.48343749992,
+    "solved": 0.22250000000000011,
+    "gain": 0.0018587308682405657,
+    "lo": 0.0007926780131109625,
+    "hi": 0.0029821156120093256
+   },
+   {
+    "cfg": "prune k8 m4 t20 random",
+    "cost": 113980.84208333326,
+    "solved": 0.22250000000000011,
+    "gain": 0.0017927923800652723,
+    "lo": 0.0007538287263897256,
+    "hi": 0.002868931400209185
+   },
+   {
+    "cfg": "prune k8 m4 t20 trouble",
+    "cost": 113756.06343749989,
+    "solved": 0.22250000000000011,
+    "gain": 0.001843488893719214,
+    "lo": 0.0007899061370593631,
+    "hi": 0.0029712209318737345
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 74616.45625000002,
+    "solved": 0.22250000000000011,
+    "gain": 0.016370325423322063,
+    "lo": 0.010049900591633085,
+    "hi": 0.02305794536998711
+   },
+   {
+    "cfg": "prune k8 m4 t3 progress",
+    "cost": 74303.02000000002,
+    "solved": 0.1912500000000001,
+    "gain": -0.014679899901845928,
+    "lo": -0.025205285820958687,
+    "hi": -0.004986528794212075
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 74996.44812499998,
+    "solved": 0.20000000000000007,
+    "gain": -0.006371869770331995,
+    "lo": -0.014091729491332035,
+    "hi": 0.0008934642820400315
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 74693.87874999995,
+    "solved": 0.1987500000000001,
+    "gain": -0.007429021309106526,
+    "lo": -0.01854204000280112,
+    "hi": 0.0030345510586125206
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 79821.93875,
+    "solved": 0.22250000000000011,
+    "gain": 0.013704924564486576,
+    "lo": 0.008078388611953112,
+    "hi": 0.019381140686425238
+   },
+   {
+    "cfg": "prune k8 m4 t5 progress",
+    "cost": 78973.14906250002,
+    "solved": 0.19750000000000012,
+    "gain": -0.01090723149425421,
+    "lo": -0.022119652466178277,
+    "hi": -0.0009827586538692945
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 80268.81229166668,
+    "solved": 0.20416666666666672,
+    "gain": -0.004832602102244815,
+    "lo": -0.011294028437345192,
+    "hi": 0.0012893412737915546
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 79755.69718750002,
+    "solved": 0.2075000000000001,
+    "gain": -0.0012648071734768784,
+    "lo": -0.010328216204096295,
+    "hi": 0.006860424694419793
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 89246.21499999997,
+    "solved": 0.22250000000000011,
+    "gain": 0.009398618187130142,
+    "lo": 0.005150034432540608,
+    "hi": 0.013843296684852058
+   },
+   {
+    "cfg": "prune k8 m4 t8 progress",
+    "cost": 87627.96281250002,
+    "solved": 0.2012500000000001,
+    "gain": -0.011111941506755957,
+    "lo": -0.02216637664471243,
+    "hi": -0.001023408699043502
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 89574.90000000002,
+    "solved": 0.20583333333333342,
+    "gain": -0.007418237021775187,
+    "lo": -0.015243666157983298,
+    "hi": -0.0006984532454584666
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 88238.49406250003,
+    "solved": 0.2037500000000001,
+    "gain": -0.00889091620419763,
+    "lo": -0.019409871019599276,
+    "hi": 0.0006091565334730369
+   }
+  ],
+  "swe-agent-llama-70b|cached|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 17859.09865625,
+    "solved": 0.22250000000000011,
+    "gain": 0.09675092321168358,
+    "lo": 0.07552354530929647,
+    "hi": 0.11957053594233319
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 15283.117640624998,
+    "solved": 0.11931250000000004,
+    "gain": 0.0018240598933519508,
+    "lo": -0.003512342203628379,
+    "hi": 0.00758836630504241
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 15985.751874999994,
+    "solved": 0.11633333333333334,
+    "gain": -0.0034083089883418793,
+    "lo": -0.008462018796471524,
+    "hi": 0.0018698192301258808
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 15753.17246875,
+    "solved": 0.11787500000000006,
+    "gain": -0.0011208084187792483,
+    "lo": -0.006832095370915711,
+    "hi": 0.004661478175293943
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 26702.325531250015,
+    "solved": 0.1608750000000001,
+    "gain": 0.006767529316370979,
+    "lo": -0.0036489053830341856,
+    "hi": 0.017570235924239046
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 16302.937453125005,
+    "solved": 0.12250000000000005,
+    "gain": 0.0017412093353584984,
+    "lo": -0.003953055247118892,
+    "hi": 0.007269634960795915
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 16275.122906250002,
+    "solved": 0.11708333333333333,
+    "gain": -0.0035862618501280585,
+    "lo": -0.008487903738988003,
+    "hi": 0.001032603577220486
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 17433.371531250003,
+    "solved": 0.11937500000000006,
+    "gain": -0.005008858223496032,
+    "lo": -0.011753041356177094,
+    "hi": 0.0013254109643283847
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 22530.661906249996,
+    "solved": 0.1443750000000001,
+    "gain": 0.0036451890721032887,
+    "lo": -0.005173017977593061,
+    "hi": 0.012915691528507677
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 15864.026687500002,
+    "solved": 0.11700000000000006,
+    "gain": -0.0023512948995294963,
+    "lo": -0.007919055177244467,
+    "hi": 0.0030184608160810445
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 16063.557947916674,
+    "solved": 0.12108333333333335,
+    "gain": 0.0010921830781393804,
+    "lo": -0.003910659993842902,
+    "hi": 0.005835155870865345
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 16368.719468749998,
+    "solved": 0.12231250000000005,
+    "gain": 0.001342760058958628,
+    "lo": -0.003706127259424567,
+    "hi": 0.006474495180952465
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 23280.192312499996,
+    "solved": 0.22200000000000011,
+    "gain": 0.078866600563361,
+    "lo": 0.060446032951680974,
+    "hi": 0.09875513487903129
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 15209.294937499999,
+    "solved": 0.11893750000000006,
+    "gain": 0.001685793986373349,
+    "lo": -0.0030698333809044886,
+    "hi": 0.006644734228219289
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 16215.007812500004,
+    "solved": 0.12058333333333335,
+    "gain": 0.00010651478352766142,
+    "lo": -0.004717361314246515,
+    "hi": 0.004747333181311915
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 15582.88626562501,
+    "solved": 0.11950000000000005,
+    "gain": 0.0010502641055848277,
+    "lo": -0.00516047054171053,
+    "hi": 0.007001077884873094
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 27576.544374999998,
+    "solved": 0.2135000000000001,
+    "gain": 0.05658909085751465,
+    "lo": 0.039765661455163644,
+    "hi": 0.07450531389286569
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 15270.181671874998,
+    "solved": 0.11837500000000006,
+    "gain": 0.0009280428613245573,
+    "lo": -0.003925837567276351,
+    "hi": 0.005700366510168365
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 16491.635708333335,
+    "solved": 0.11975,
+    "gain": -0.0016139068201123513,
+    "lo": -0.006761632874882451,
+    "hi": 0.0033900836147478814
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 16639.293812500007,
+    "solved": 0.11756250000000004,
+    "gain": -0.004274915725739431,
+    "lo": -0.01150819689938526,
+    "hi": 0.003287967295281663
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 29566.30649999999,
+    "solved": 0.19500000000000012,
+    "gain": 0.03191598856569702,
+    "lo": 0.018321085328007358,
+    "hi": 0.047229659226453155
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 16651.783968750005,
+    "solved": 0.12412500000000004,
+    "gain": 0.0022475309344833494,
+    "lo": -0.0033725090386730627,
+    "hi": 0.00805704043114965
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 16667.33519791667,
+    "solved": 0.12104166666666669,
+    "gain": -0.0008856719643941524,
+    "lo": -0.0062815809323281055,
+    "hi": 0.004531981231104258
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 16300.397406250004,
+    "solved": 0.11962500000000006,
+    "gain": -0.0011256452612935924,
+    "lo": -0.007312778708697669,
+    "hi": 0.004597233740584024
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 17834.246656249998,
+    "solved": 0.22250000000000011,
+    "gain": 0.09683061841967139,
+    "lo": 0.07553576101320537,
+    "hi": 0.11939472782744943
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 15183.9170625,
+    "solved": 0.11806250000000006,
+    "gain": 0.001004046074833384,
+    "lo": -0.00418734149877151,
+    "hi": 0.0061525547039026325
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 17377.418104166663,
+    "solved": 0.11862500000000001,
+    "gain": -0.005579427191424791,
+    "lo": -0.012070566035340988,
+    "hi": 0.0010018170274549685
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 15611.653046875,
+    "solved": 0.12075000000000008,
+    "gain": 0.002208015006322936,
+    "lo": -0.003918831180615678,
+    "hi": 0.008402261750648156
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 26670.716125000006,
+    "solved": 0.16112500000000007,
+    "gain": 0.007118894124252206,
+    "lo": -0.004010096006976177,
+    "hi": 0.01913478558574729
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 18305.768500000002,
+    "solved": 0.12625000000000006,
+    "gain": -0.0009314543072094505,
+    "lo": -0.007191486379021714,
+    "hi": 0.005170508709350207
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 18169.98446874999,
+    "solved": 0.12225000000000003,
+    "gain": -0.004496023089927581,
+    "lo": -0.009886122286618535,
+    "hi": 0.0015528547669182795
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 19569.597031250007,
+    "solved": 0.12450000000000006,
+    "gain": -0.006734290202061677,
+    "lo": -0.014150675999737863,
+    "hi": 0.0003339534030115522
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 22312.05271875,
+    "solved": 0.14400000000000007,
+    "gain": 0.003971223381851102,
+    "lo": -0.004967816416380336,
+    "hi": 0.012575193333257916
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 17362.01671875001,
+    "solved": 0.12262500000000005,
+    "gain": -0.0015300381436989946,
+    "lo": -0.006716597851674417,
+    "hi": 0.0038609848448300714
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 17288.39407291667,
+    "solved": 0.125375,
+    "gain": 0.0014560544070935932,
+    "lo": -0.0030327736110318713,
+    "hi": 0.005975877808069414
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 17945.70054687499,
+    "solved": 0.12468750000000006,
+    "gain": -0.0013392910843688655,
+    "lo": -0.006818458855050725,
+    "hi": 0.0036927943742236804
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 23273.667249999995,
+    "solved": 0.22212500000000013,
+    "gain": 0.07901252508505227,
+    "lo": 0.06068382102378673,
+    "hi": 0.09904558278541735
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 15208.856265625003,
+    "solved": 0.12087500000000007,
+    "gain": 0.0036247007160657846,
+    "lo": -0.0021260404007922796,
+    "hi": 0.009667790456831521
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 18266.90444791667,
+    "solved": 0.12270833333333336,
+    "gain": -0.004348492021919392,
+    "lo": -0.010849607001094034,
+    "hi": 0.002313421558590135
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 16902.25489062501,
+    "solved": 0.10718750000000005,
+    "gain": -0.015493177347092407,
+    "lo": -0.02750989158442951,
+    "hi": -0.004842676231066673
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 27709.648218750004,
+    "solved": 0.21512500000000012,
+    "gain": 0.057787254445490266,
+    "lo": 0.04133371456795742,
+    "hi": 0.0752620702752496
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 18300.360968749996,
+    "solved": 0.12000000000000005,
+    "gain": -0.007164113476384182,
+    "lo": -0.015115317735906615,
+    "hi": -8.206104241648429e-06
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 18860.105427083334,
+    "solved": 0.11941666666666667,
+    "gain": -0.009542431158135661,
+    "lo": -0.015606408612462513,
+    "hi": -0.0032241617495041754
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 16634.003984375,
+    "solved": 0.11850000000000005,
+    "gain": -0.0033204523444163025,
+    "lo": -0.011264452028052525,
+    "hi": 0.004382780270557167
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 29408.575531250008,
+    "solved": 0.19600000000000012,
+    "gain": 0.03321414702854922,
+    "lo": 0.019821548857624806,
+    "hi": 0.048645799658437766
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 16659.490359375002,
+    "solved": 0.12375000000000005,
+    "gain": 0.0018478181385838677,
+    "lo": -0.003485484889455769,
+    "hi": 0.007321139907469987
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 19195.900166666674,
+    "solved": 0.11549999999999999,
+    "gain": -0.014535921887746911,
+    "lo": -0.022554505837992834,
+    "hi": -0.007603012047353871
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 17637.16790625,
+    "solved": 0.11906250000000004,
+    "gain": -0.0059748909167514075,
+    "lo": -0.014198718220965884,
+    "hi": 0.0029055923723223715
+   }
+  ],
+  "swe-agent-llama-70b|no-cache|prune": [
+   {
+    "cfg": "prune k8 m0 t1 cap",
+    "cost": 19038.253749999996,
+    "solved": 0.0,
+    "gain": -0.007275341695358425,
+    "lo": -0.009041139253410439,
+    "hi": -0.00561281562437987
+   },
+   {
+    "cfg": "prune k8 m0 t12 cap",
+    "cost": 412713.1056250001,
+    "solved": 0.17250000000000007,
+    "gain": 0.03968356125368713,
+    "lo": 0.021058257069285945,
+    "hi": 0.05698245547815186
+   },
+   {
+    "cfg": "prune k8 m0 t20 cap",
+    "cost": 773912.2187500001,
+    "solved": 0.2125000000000001,
+    "gain": 0.04039858490971912,
+    "lo": 0.02624302354546898,
+    "hi": 0.054550473223050566
+   },
+   {
+    "cfg": "prune k8 m0 t3 cap",
+    "cost": 63277.08499999999,
+    "solved": 0.0025,
+    "gain": -0.021680916007658486,
+    "lo": -0.02879492547887067,
+    "hi": -0.014025734258693037
+   },
+   {
+    "cfg": "prune k8 m0 t5 cap",
+    "cost": 122097.34749999999,
+    "solved": 0.0325,
+    "gain": -0.014158687021619133,
+    "lo": -0.030467820526366707,
+    "hi": 0.003009331930280661
+   },
+   {
+    "cfg": "prune k8 m0 t8 cap",
+    "cost": 235616.45749999996,
+    "solved": 0.09000000000000001,
+    "gain": -3.925779497480908e-05,
+    "lo": -0.020994797847847104,
+    "hi": 0.022080070676203017
+   },
+   {
+    "cfg": "prune k8 m1 t1 oracle",
+    "cost": 280651.6256250001,
+    "solved": 0.22250000000000011,
+    "gain": 0.11525085306709476,
+    "lo": 0.08926349195908269,
+    "hi": 0.14437328213954972
+   },
+   {
+    "cfg": "prune k8 m1 t1 progress",
+    "cost": 349923.1671874998,
+    "solved": 0.12000000000000005,
+    "gain": -0.004278372142741904,
+    "lo": -0.018871843053240734,
+    "hi": 0.009199700626097184
+   },
+   {
+    "cfg": "prune k8 m1 t1 random",
+    "cost": 319876.3510416668,
+    "solved": 0.11166666666666661,
+    "gain": -0.008525991683988585,
+    "lo": -0.019509939333590135,
+    "hi": 0.004948369163010655
+   },
+   {
+    "cfg": "prune k8 m1 t1 trouble",
+    "cost": 309513.1525000001,
+    "solved": 0.12625000000000003,
+    "gain": 0.007971613063116098,
+    "lo": -0.0073218131678906345,
+    "hi": 0.027807951823920624
+   },
+   {
+    "cfg": "prune k8 m1 t12 oracle",
+    "cost": 766966.6006250002,
+    "solved": 0.22250000000000011,
+    "gain": 0.05089021801491436,
+    "lo": 0.03631470252983812,
+    "hi": 0.06580384315739181
+   },
+   {
+    "cfg": "prune k8 m1 t12 progress",
+    "cost": 766393.1171875,
+    "solved": 0.1937500000000001,
+    "gain": 0.022180811010106716,
+    "lo": 0.007027757302061321,
+    "hi": 0.03877786604867736
+   },
+   {
+    "cfg": "prune k8 m1 t12 random",
+    "cost": 775416.3310416667,
+    "solved": 0.18583333333333343,
+    "gain": 0.013625452355753992,
+    "lo": 0.0006692414641200019,
+    "hi": 0.025556474857980516
+   },
+   {
+    "cfg": "prune k8 m1 t12 trouble",
+    "cost": 725998.8153125,
+    "solved": 0.18750000000000008,
+    "gain": 0.01879004912334517,
+    "lo": 0.0030275128896350345,
+    "hi": 0.03401948194900424
+   },
+   {
+    "cfg": "prune k8 m1 t20 oracle",
+    "cost": 1210434.290625,
+    "solved": 0.22250000000000011,
+    "gain": 0.02667508293577131,
+    "lo": 0.017148701224328135,
+    "hi": 0.036426565335866606
+   },
+   {
+    "cfg": "prune k8 m1 t20 progress",
+    "cost": 1193910.4075,
+    "solved": 0.2150000000000001,
+    "gain": 0.019914733185724315,
+    "lo": 0.009010114023228634,
+    "hi": 0.029928993735480965
+   },
+   {
+    "cfg": "prune k8 m1 t20 random",
+    "cost": 1201769.1522916667,
+    "solved": 0.2191666666666668,
+    "gain": 0.02372962282119917,
+    "lo": 0.013618180055571836,
+    "hi": 0.033772723359067974
+   },
+   {
+    "cfg": "prune k8 m1 t20 trouble",
+    "cost": 1140916.0303125002,
+    "solved": 0.2187500000000001,
+    "gain": 0.026036893775115977,
+    "lo": 0.014813786808925906,
+    "hi": 0.03689327952823971
+   },
+   {
+    "cfg": "prune k8 m1 t3 oracle",
+    "cost": 359170.72624999995,
+    "solved": 0.22250000000000011,
+    "gain": 0.09696416086237211,
+    "lo": 0.0744029242808462,
+    "hi": 0.12149771373211951
+   },
+   {
+    "cfg": "prune k8 m1 t3 progress",
+    "cost": 383025.34343750007,
+    "solved": 0.10250000000000004,
+    "gain": -0.026279548486894094,
+    "lo": -0.04045075458128828,
+    "hi": -0.012565324214220288
+   },
+   {
+    "cfg": "prune k8 m1 t3 random",
+    "cost": 389484.3270833333,
+    "solved": 0.12499999999999996,
+    "gain": -0.004657829847440384,
+    "lo": -0.017476220123758445,
+    "hi": 0.007246392374099139
+   },
+   {
+    "cfg": "prune k8 m1 t3 trouble",
+    "cost": 385798.74656250025,
+    "solved": 0.11750000000000005,
+    "gain": -0.01165667101940579,
+    "lo": -0.027079327502924928,
+    "hi": 0.002998836468662435
+   },
+   {
+    "cfg": "prune k8 m1 t5 oracle",
+    "cost": 398423.7293749999,
+    "solved": 0.22250000000000011,
+    "gain": 0.09162660577932288,
+    "lo": 0.07170208964231654,
+    "hi": 0.1151936246884033
+   },
+   {
+    "cfg": "prune k8 m1 t5 progress",
+    "cost": 426870.83281249984,
+    "solved": 0.13250000000000003,
+    "gain": -0.0022415818614376637,
+    "lo": -0.019549994529145426,
+    "hi": 0.015216686705979098
+   },
+   {
+    "cfg": "prune k8 m1 t5 random",
+    "cost": 421931.333125,
+    "solved": 0.125,
+    "gain": -0.009069917286353396,
+    "lo": -0.022518544674504305,
+    "hi": 0.003813426563076626
+   },
+   {
+    "cfg": "prune k8 m1 t5 trouble",
+    "cost": 429070.1971875001,
+    "solved": 0.13125000000000003,
+    "gain": -0.0037906476032836256,
+    "lo": -0.023321457422583527,
+    "hi": 0.014256273797751549
+   },
+   {
+    "cfg": "prune k8 m1 t8 oracle",
+    "cost": 569235.0262500001,
+    "solved": 0.22250000000000011,
+    "gain": 0.06839998276212172,
+    "lo": 0.05109589117784194,
+    "hi": 0.08687928192557642
+   },
+   {
+    "cfg": "prune k8 m1 t8 progress",
+    "cost": 557079.0721875,
+    "solved": 0.16125000000000006,
+    "gain": 0.008802928249859066,
+    "lo": -0.008185994722651005,
+    "hi": 0.024497425251875468
+   },
+   {
+    "cfg": "prune k8 m1 t8 random",
+    "cost": 557314.1247916666,
+    "solved": 0.15333333333333335,
+    "gain": 0.0008542995389595187,
+    "lo": -0.011076649075370362,
+    "hi": 0.011761354116664218
+   },
+   {
+    "cfg": "prune k8 m1 t8 trouble",
+    "cost": 526195.8321875001,
+    "solved": 0.16500000000000006,
+    "gain": 0.016752377502648685,
+    "lo": 0.002302490075772385,
+    "hi": 0.03285885858876836
+   },
+   {
+    "cfg": "prune k8 m4 t1 oracle",
+    "cost": 1180073.723124999,
+    "solved": 0.22250000000000011,
+    "gain": 0.028034097712758915,
+    "lo": 0.018029425731439612,
+    "hi": 0.03859672003170462
+   },
+   {
+    "cfg": "prune k8 m4 t1 progress",
+    "cost": 1269022.89125,
+    "solved": 0.19250000000000012,
+    "gain": -0.005638291261997219,
+    "lo": -0.014766048458563672,
+    "hi": 0.002769154541031286
+   },
+   {
+    "cfg": "prune k8 m4 t1 random",
+    "cost": 1255768.8618750004,
+    "solved": 0.1916666666666667,
+    "gain": -0.006058377234709089,
+    "lo": -0.014052801730601095,
+    "hi": 0.0012701726318896705
+   },
+   {
+    "cfg": "prune k8 m4 t1 trouble",
+    "cost": 1270257.0709374999,
+    "solved": 0.2012500000000001,
+    "gain": 0.0030732282515060216,
+    "lo": -0.004005138200366488,
+    "hi": 0.010038724731377263
+   },
+   {
+    "cfg": "prune k8 m4 t12 oracle",
+    "cost": 1740155.7075000003,
+    "solved": 0.22250000000000011,
+    "gain": 0.01128158303714577,
+    "lo": 0.006173713892498245,
+    "hi": 0.016799902875097066
+   },
+   {
+    "cfg": "prune k8 m4 t12 progress",
+    "cost": 1742943.4956249995,
+    "solved": 0.22250000000000011,
+    "gain": 0.01121926875005727,
+    "lo": 0.006302896003351274,
+    "hi": 0.016433956686317402
+   },
+   {
+    "cfg": "prune k8 m4 t12 random",
+    "cost": 1747232.944791666,
+    "solved": 0.21750000000000008,
+    "gain": 0.006123388448241535,
+    "lo": 0.0009882803129072381,
+    "hi": 0.010899139063793774
+   },
+   {
+    "cfg": "prune k8 m4 t12 trouble",
+    "cost": 1731350.4590624995,
+    "solved": 0.2200000000000001,
+    "gain": 0.008978403152024528,
+    "lo": 0.0025881324051099837,
+    "hi": 0.014662329409027569
+   },
+   {
+    "cfg": "prune k8 m4 t20 oracle",
+    "cost": 2148786.188125,
+    "solved": 0.22250000000000011,
+    "gain": 0.003949140057474904,
+    "lo": 0.0017595392788815,
+    "hi": 0.00648896241991402
+   },
+   {
+    "cfg": "prune k8 m4 t20 progress",
+    "cost": 2111790.1946875,
+    "solved": 0.22250000000000011,
+    "gain": 0.004537551271741824,
+    "lo": 0.0020023521068133,
+    "hi": 0.007428715795744094
+   },
+   {
+    "cfg": "prune k8 m4 t20 random",
+    "cost": 2127779.4560416667,
+    "solved": 0.22250000000000011,
+    "gain": 0.004283246418311404,
+    "lo": 0.0018656368591859727,
+    "hi": 0.007008952374915705
+   },
+   {
+    "cfg": "prune k8 m4 t20 trouble",
+    "cost": 2111152.7196875,
+    "solved": 0.22250000000000011,
+    "gain": 0.0045476901382503765,
+    "lo": 0.0020497212322568487,
+    "hi": 0.007452311120183525
+   },
+   {
+    "cfg": "prune k8 m4 t3 oracle",
+    "cost": 1249483.183125,
+    "solved": 0.22250000000000011,
+    "gain": 0.024970937266287352,
+    "lo": 0.016011079722580906,
+    "hi": 0.03447152579770628
+   },
+   {
+    "cfg": "prune k8 m4 t3 progress",
+    "cost": 1311604.675625,
+    "solved": 0.1912500000000001,
+    "gain": -0.008215948648717414,
+    "lo": -0.01804479268927894,
+    "hi": 0.0009544445497936938
+   },
+   {
+    "cfg": "prune k8 m4 t3 random",
+    "cost": 1273317.1283333339,
+    "solved": 0.20000000000000007,
+    "gain": 0.001727818726870084,
+    "lo": -0.005355898551798513,
+    "hi": 0.009017991490231188
+   },
+   {
+    "cfg": "prune k8 m4 t3 trouble",
+    "cost": 1312402.0024999995,
+    "solved": 0.1987500000000001,
+    "gain": -0.0007408085020739752,
+    "lo": -0.01145265826408901,
+    "hi": 0.009731612217840243
+   },
+   {
+    "cfg": "prune k8 m4 t5 oracle",
+    "cost": 1322630.54875,
+    "solved": 0.22250000000000011,
+    "gain": 0.022690275670805504,
+    "lo": 0.014220578623928386,
+    "hi": 0.03092480357846538
+   },
+   {
+    "cfg": "prune k8 m4 t5 progress",
+    "cost": 1347499.8021875003,
+    "solved": 0.19750000000000012,
+    "gain": -0.0030851227422280803,
+    "lo": -0.013932582843075669,
+    "hi": 0.00657441851349933
+   },
+   {
+    "cfg": "prune k8 m4 t5 random",
+    "cost": 1346534.311666666,
+    "solved": 0.20416666666666672,
+    "gain": 0.003611646951838826,
+    "lo": -0.0027250388441359087,
+    "hi": 0.010228885700694487
+   },
+   {
+    "cfg": "prune k8 m4 t5 trouble",
+    "cost": 1341953.9518749998,
+    "solved": 0.2075000000000001,
+    "gain": 0.007087791315768921,
+    "lo": -0.0024891488560336694,
+    "hi": 0.01613175211734026
+   },
+   {
+    "cfg": "prune k8 m4 t8 oracle",
+    "cost": 1462655.689375,
+    "solved": 0.22250000000000011,
+    "gain": 0.018324432035881244,
+    "lo": 0.01102519266326279,
+    "hi": 0.02599100904737142
+   },
+   {
+    "cfg": "prune k8 m4 t8 progress",
+    "cost": 1476381.381875,
+    "solved": 0.2012500000000001,
+    "gain": -0.003353521308558066,
+    "lo": -0.013725590773329221,
+    "hi": 0.006122536212164203
+   },
+   {
+    "cfg": "prune k8 m4 t8 random",
+    "cost": 1484754.6697916673,
+    "solved": 0.20583333333333342,
+    "gain": 0.0009687412942535889,
+    "lo": -0.006629821482948264,
+    "hi": 0.00785332432799319
+   },
+   {
+    "cfg": "prune k8 m4 t8 trouble",
+    "cost": 1434839.5862499995,
+    "solved": 0.2037500000000001,
+    "gain": 0.00044171027059417,
+    "lo": -0.00881372338922486,
+    "hi": 0.009421294383445957
+   }
+  ],
+  "swe-agent-llama-70b|no-cache|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 38270.188375,
+    "solved": 0.22250000000000011,
+    "gain": 0.20798044952428374,
+    "lo": 0.17282369814002832,
+    "hi": 0.24461505615375193
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 314162.6306562499,
+    "solved": 0.11931250000000004,
+    "gain": 0.0012785582527768957,
+    "lo": -0.004323261662605878,
+    "hi": 0.007728164915338
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 313341.3535937499,
+    "solved": 0.11633333333333334,
+    "gain": -0.0015748266939076272,
+    "lo": -0.007126034762634296,
+    "hi": 0.004931048884477152
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 315498.51901562494,
+    "solved": 0.11787500000000006,
+    "gain": -0.000363538153501472,
+    "lo": -0.006326550875284693,
+    "hi": 0.006233702140092092
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 181631.08234375005,
+    "solved": 0.1608750000000001,
+    "gain": 0.09196492194635177,
+    "lo": 0.07327049948281027,
+    "hi": 0.11168075250208813
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 307866.38542187505,
+    "solved": 0.12250000000000005,
+    "gain": 0.005696772403938746,
+    "lo": -0.0006244130920885836,
+    "hi": 0.013582157467937804
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 299880.9967916667,
+    "solved": 0.11708333333333333,
+    "gain": 0.003309729008221532,
+    "lo": -0.0035343107619490604,
+    "hi": 0.009763924911365754
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 295353.7657812501,
+    "solved": 0.11937500000000006,
+    "gain": 0.007319008311828218,
+    "lo": -0.0013682444871918182,
+    "hi": 0.016610813866001533
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 216703.33759374998,
+    "solved": 0.1443750000000001,
+    "gain": 0.06215865401242543,
+    "lo": 0.04777886027407006,
+    "hi": 0.07734922355308521
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 312508.9472656249,
+    "solved": 0.11700000000000006,
+    "gain": -0.0007806738177065786,
+    "lo": -0.00631841862351168,
+    "hi": 0.0059438926666773645
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 295148.0099791667,
+    "solved": 0.12108333333333335,
+    "gain": 0.009105404541658063,
+    "lo": 0.0022598437021922524,
+    "hi": 0.01553699902443843
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 301258.60721875005,
+    "solved": 0.12231250000000005,
+    "gain": 0.008016236002144739,
+    "lo": 0.000715085320861876,
+    "hi": 0.01695434887310124
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 72771.96596875,
+    "solved": 0.22200000000000011,
+    "gain": 0.19439061844308533,
+    "lo": 0.16178271644813672,
+    "hi": 0.2287021472787158
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 308775.60396875005,
+    "solved": 0.11893750000000006,
+    "gain": 0.0017893186646090187,
+    "lo": -0.0033985547810872533,
+    "hi": 0.0084421744424428
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 309938.7061666666,
+    "solved": 0.12058333333333335,
+    "gain": 0.003196301760074363,
+    "lo": -0.0017561560323406489,
+    "hi": 0.010376658321096873
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 309315.3925624999,
+    "solved": 0.11950000000000005,
+    "gain": 0.002208431286718812,
+    "lo": -0.00439526071672714,
+    "hi": 0.010994744583567296
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 108809.3570625,
+    "solved": 0.2135000000000001,
+    "gain": 0.17221818197970368,
+    "lo": 0.14150512207746413,
+    "hi": 0.20279600841147088
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 312340.3016562502,
+    "solved": 0.11837500000000006,
+    "gain": 0.0006201549017148811,
+    "lo": -0.004478186878345719,
+    "hi": 0.006409144233707059
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 311008.84653125,
+    "solved": 0.11975,
+    "gain": 0.002199072341210598,
+    "lo": -0.0034660614231736297,
+    "hi": 0.008646757871393762
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 309040.1418125001,
+    "solved": 0.11756250000000004,
+    "gain": 0.00031395410571452564,
+    "lo": -0.00735472710968426,
+    "hi": 0.011592631137180273
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 154449.8740625,
+    "solved": 0.19500000000000012,
+    "gain": 0.13640235944374285,
+    "lo": 0.11074767626238897,
+    "hi": 0.16269569818643906
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 308663.96471874986,
+    "solved": 0.12412500000000004,
+    "gain": 0.007019174132253059,
+    "lo": 0.0005295144054892894,
+    "hi": 0.016395632675187618
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 311124.6107604167,
+    "solved": 0.12104166666666669,
+    "gain": 0.0034730092738790297,
+    "lo": -0.00244060960763896,
+    "hi": 0.011173606290763385
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 299301.2804375,
+    "solved": 0.11962500000000006,
+    "gain": 0.006071337651223571,
+    "lo": -0.0019972300606969063,
+    "hi": 0.014431293643204111
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 38276.57190625001,
+    "solved": 0.22250000000000011,
+    "gain": 0.2079780276390479,
+    "lo": 0.172957559098703,
+    "hi": 0.2451359102419621
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 313575.19882812514,
+    "solved": 0.11806250000000006,
+    "gain": 0.0001185256816600283,
+    "lo": -0.005377885926318626,
+    "hi": 0.006175049062159552
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 313942.56889583333,
+    "solved": 0.11862500000000001,
+    "gain": 0.0006247615521765004,
+    "lo": -0.007183999270179785,
+    "hi": 0.010357634935345417
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 314410.4304062502,
+    "solved": 0.12075000000000008,
+    "gain": 0.0026781067742937537,
+    "lo": -0.0036738556848305466,
+    "hi": 0.009618790792610257
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 180267.57928125,
+    "solved": 0.16112500000000007,
+    "gain": 0.0927322293435815,
+    "lo": 0.07453705226528362,
+    "hi": 0.11243549176418556
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 290553.61399999994,
+    "solved": 0.12625000000000006,
+    "gain": 0.016015165955371197,
+    "lo": 0.005903948500536718,
+    "hi": 0.02666437928407182
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 291824.6644687499,
+    "solved": 0.12225000000000003,
+    "gain": 0.011532934688115282,
+    "lo": 0.002953785206464623,
+    "hi": 0.0203585234684959
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 277448.31773437513,
+    "solved": 0.12450000000000006,
+    "gain": 0.019237260912506535,
+    "lo": 0.007477085209656789,
+    "hi": 0.031154478421507648
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 215059.54625,
+    "solved": 0.14400000000000007,
+    "gain": 0.06240730161910181,
+    "lo": 0.04808682973870352,
+    "hi": 0.07844033145281741
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 275178.56064062496,
+    "solved": 0.12262500000000005,
+    "gain": 0.018223397324154025,
+    "lo": 0.009466853165236579,
+    "hi": 0.02793880887730047
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 278377.0214375001,
+    "solved": 0.125375,
+    "gain": 0.019759914585846722,
+    "lo": 0.012352071330445559,
+    "hi": 0.027444965336058127
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 272531.2723593749,
+    "solved": 0.12468750000000006,
+    "gain": 0.02129026749988308,
+    "lo": 0.011243494177335169,
+    "hi": 0.030601176783165054
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 73520.96709375002,
+    "solved": 0.22212500000000013,
+    "gain": 0.19423145052799062,
+    "lo": 0.1616422458518613,
+    "hi": 0.22876166141919077
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 307670.247484375,
+    "solved": 0.12087500000000007,
+    "gain": 0.00414618632256987,
+    "lo": -0.0020740032343709238,
+    "hi": 0.011645356094585953
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 316914.6593854168,
+    "solved": 0.12270833333333336,
+    "gain": 0.004252907871538564,
+    "lo": -0.002328239101381581,
+    "hi": 0.011590224154204623
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 304572.3116875,
+    "solved": 0.10718750000000005,
+    "gain": -0.008365969706491158,
+    "lo": -0.020161702738943323,
+    "hi": 0.004339206416470122
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 109805.97571874999,
+    "solved": 0.21512500000000012,
+    "gain": 0.17346506900198144,
+    "lo": 0.1430509815061152,
+    "hi": 0.2042402877931785
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 318489.90557812504,
+    "solved": 0.12000000000000005,
+    "gain": 0.0013033195652353557,
+    "lo": -0.006896116274414358,
+    "hi": 0.010430241193796637
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 311362.1076041667,
+    "solved": 0.11941666666666667,
+    "gain": 0.0018116357248524756,
+    "lo": -0.004782799423164548,
+    "hi": 0.010728435480842713
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 307119.039296875,
+    "solved": 0.11850000000000005,
+    "gain": 0.001980312418909183,
+    "lo": -0.006185893853480135,
+    "hi": 0.01322033572005305
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 153640.22256249996,
+    "solved": 0.19600000000000012,
+    "gain": 0.1377095378591402,
+    "lo": 0.11175857753424559,
+    "hi": 0.16382626085807228
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 301439.6063437499,
+    "solved": 0.12375000000000005,
+    "gain": 0.009385065686081898,
+    "lo": 0.0021475358154433265,
+    "hi": 0.01754118382810923
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 307041.1021874999,
+    "solved": 0.11549999999999999,
+    "gain": -0.0009901185655842304,
+    "lo": -0.008714897321065939,
+    "hi": 0.008029062556907128
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 298446.43753125,
+    "solved": 0.11906250000000004,
+    "gain": 0.005833161498404113,
+    "lo": -0.0042859810806014295,
+    "hi": 0.017850654673706813
+   }
+  ],
+  "swe-agent-llama-8b|cached|prune": [
+   {
+    "cfg": "prune k4 m0 t1 cap",
+    "cost": 9732.728749999998,
+    "solved": 0.0,
+    "gain": -0.0351935054908895,
+    "lo": -0.04729369495471844,
+    "hi": -0.02453737280755807
+   },
+   {
+    "cfg": "prune k4 m0 t12 cap",
+    "cost": 33623.16249999999,
+    "solved": 0.0725,
+    "gain": -0.018992171519935597,
+    "lo": -0.03774323096271058,
+    "hi": -0.0036571066853580735
+   },
+   {
+    "cfg": "prune k4 m0 t20 cap",
+    "cost": 48319.18937499999,
+    "solved": 0.10750000000000003,
+    "gain": 0.0001695340154026781,
+    "lo": -0.013254665125185118,
+    "hi": 0.012223979610700436
+   },
+   {
+    "cfg": "prune k4 m0 t3 cap",
+    "cost": 13362.885625000003,
+    "solved": 0.005,
+    "gain": -0.04332013720895757,
+    "lo": -0.06046156357878497,
+    "hi": -0.02975251806953245
+   },
+   {
+    "cfg": "prune k4 m0 t5 cap",
+    "cost": 17968.072499999995,
+    "solved": 0.015,
+    "gain": -0.049972473232591685,
+    "lo": -0.07023819936157034,
+    "hi": -0.03348654140907598
+   },
+   {
+    "cfg": "prune k4 m0 t8 cap",
+    "cost": 24874.413749999996,
+    "solved": 0.04,
+    "gain": -0.03831073901008502,
+    "lo": -0.057004710839504834,
+    "hi": -0.021566044792349685
+   },
+   {
+    "cfg": "prune k4 m1 t1 oracle",
+    "cost": 26758.301875000005,
+    "solved": 0.12750000000000003,
+    "gain": 0.04635087290889982,
+    "lo": 0.03232854974015211,
+    "hi": 0.06273975799112558
+   },
+   {
+    "cfg": "prune k4 m1 t1 progress",
+    "cost": 26694.6409375,
+    "solved": 0.07375,
+    "gain": -0.007303211392164402,
+    "lo": -0.01784245866248372,
+    "hi": 0.003137940379454257
+   },
+   {
+    "cfg": "prune k4 m1 t1 random",
+    "cost": 26570.54749999999,
+    "solved": 0.07249999999999997,
+    "gain": -0.008366244167700279,
+    "lo": -0.01705611977457379,
+    "hi": -0.00027799029116187297
+   },
+   {
+    "cfg": "prune k4 m1 t1 trouble",
+    "cost": 26690.828124999993,
+    "solved": 0.0625,
+    "gain": -0.018547466761466028,
+    "lo": -0.030265221083861454,
+    "hi": -0.007498087434677724
+   },
+   {
+    "cfg": "prune k4 m1 t12 oracle",
+    "cost": 47096.001875000016,
+    "solved": 0.12750000000000003,
+    "gain": 0.0212094751472076,
+    "lo": 0.01366741682545186,
+    "hi": 0.030689034792986312
+   },
+   {
+    "cfg": "prune k4 m1 t12 progress",
+    "cost": 47234.991875,
+    "solved": 0.09750000000000002,
+    "gain": -0.008908692687167402,
+    "lo": -0.022951179342555937,
+    "hi": 0.0036719754124058964
+   },
+   {
+    "cfg": "prune k4 m1 t12 random",
+    "cost": 47159.203749999986,
+    "solved": 0.10083333333333336,
+    "gain": -0.00551092508804088,
+    "lo": -0.015758235483458186,
+    "hi": 0.0043822772289949736
+   },
+   {
+    "cfg": "prune k4 m1 t12 trouble",
+    "cost": 46381.41437499999,
+    "solved": 0.10500000000000002,
+    "gain": -0.0006829900852087928,
+    "lo": -0.013915010441158147,
+    "hi": 0.011264888652973131
+   },
+   {
+    "cfg": "prune k4 m1 t20 oracle",
+    "cost": 59155.26874999999,
+    "solved": 0.12750000000000003,
+    "gain": 0.011212510962601285,
+    "lo": 0.006682667605419052,
+    "hi": 0.01651191706504042
+   },
+   {
+    "cfg": "prune k4 m1 t20 progress",
+    "cost": 59081.72968749999,
+    "solved": 0.11500000000000003,
+    "gain": -0.0012423781287564523,
+    "lo": -0.012346860216696712,
+    "hi": 0.008031966335126942
+   },
+   {
+    "cfg": "prune k4 m1 t20 random",
+    "cost": 58954.62916666665,
+    "solved": 0.11500000000000002,
+    "gain": -0.0011644111301467724,
+    "lo": -0.010789929987811857,
+    "hi": 0.0073344882325779535
+   },
+   {
+    "cfg": "prune k4 m1 t20 trouble",
+    "cost": 58835.28531249998,
+    "solved": 0.12000000000000002,
+    "gain": 0.003908797713144202,
+    "lo": -0.0050381728977430314,
+    "hi": 0.011465155444022811
+   },
+   {
+    "cfg": "prune k4 m1 t3 oracle",
+    "cost": 29198.639375000013,
+    "solved": 0.12750000000000003,
+    "gain": 0.04267410209552977,
+    "lo": 0.02974569668624502,
+    "hi": 0.05857784934411921
+   },
+   {
+    "cfg": "prune k4 m1 t3 progress",
+    "cost": 29396.469687500008,
+    "solved": 0.07125000000000001,
+    "gain": -0.01387396188906248,
+    "lo": -0.027153894165213282,
+    "hi": -0.003235601555867323
+   },
+   {
+    "cfg": "prune k4 m1 t3 random",
+    "cost": 29430.57479166667,
+    "solved": 0.06749999999999998,
+    "gain": -0.01767534685183382,
+    "lo": -0.028160456639852963,
+    "hi": -0.007808092949462772
+   },
+   {
+    "cfg": "prune k4 m1 t3 trouble",
+    "cost": 29602.663125000006,
+    "solved": 0.07,
+    "gain": -0.015434626300402488,
+    "lo": -0.027960909456634382,
+    "hi": -0.0038322237980830958
+   },
+   {
+    "cfg": "prune k4 m1 t5 oracle",
+    "cost": 33153.34,
+    "solved": 0.12750000000000003,
+    "gain": 0.0367156935419522,
+    "lo": 0.025225119651381023,
+    "hi": 0.051318105450618476
+   },
+   {
+    "cfg": "prune k4 m1 t5 progress",
+    "cost": 33638.560625,
+    "solved": 0.07125,
+    "gain": -0.020265371334133697,
+    "lo": -0.03430729757498426,
+    "hi": -0.008644029374789556
+   },
+   {
+    "cfg": "prune k4 m1 t5 random",
+    "cost": 33519.54125,
+    "solved": 0.07499999999999998,
+    "gain": -0.016336049021451332,
+    "lo": -0.027368868043776483,
+    "hi": -0.005718007875916553
+   },
+   {
+    "cfg": "prune k4 m1 t5 trouble",
+    "cost": 33460.33999999998,
+    "solved": 0.07,
+    "gain": -0.02124685257705987,
+    "lo": -0.03377620578922506,
+    "hi": -0.01057485275616777
+   },
+   {
+    "cfg": "prune k4 m1 t8 oracle",
+    "cost": 38849.208750000005,
+    "solved": 0.12750000000000003,
+    "gain": 0.028220811819773095,
+    "lo": 0.018726759044488797,
+    "hi": 0.040398656884569194
+   },
+   {
+    "cfg": "prune k4 m1 t8 progress",
+    "cost": 39657.4784375,
+    "solved": 0.085,
+    "gain": -0.014966370557108949,
+    "lo": -0.029845066757660767,
+    "hi": -0.002187588531852618
+   },
+   {
+    "cfg": "prune k4 m1 t8 random",
+    "cost": 39331.42229166666,
+    "solved": 0.08166666666666667,
+    "gain": -0.018022494388767463,
+    "lo": -0.029415579287113292,
+    "hi": -0.007635471828787592
+   },
+   {
+    "cfg": "prune k4 m1 t8 trouble",
+    "cost": 38762.91437500001,
+    "solved": 0.09125000000000001,
+    "gain": -0.007955821611319136,
+    "lo": -0.02022825763438714,
+    "hi": 0.004747033165701518
+   },
+   {
+    "cfg": "prune k4 m2 t1 oracle",
+    "cost": 43465.159375,
+    "solved": 0.12750000000000003,
+    "gain": 0.024296379206360824,
+    "lo": 0.015753789988383903,
+    "hi": 0.034732046271171754
+   },
+   {
+    "cfg": "prune k4 m2 t1 progress",
+    "cost": 43542.00437499999,
+    "solved": 0.10500000000000002,
+    "gain": 0.0017310463965720252,
+    "lo": -0.007836196124966777,
+    "hi": 0.010619588235174659
+   },
+   {
+    "cfg": "prune k4 m2 t1 random",
+    "cost": 43201.876458333354,
+    "solved": 0.10416666666666666,
+    "gain": 0.0011868862362940935,
+    "lo": -0.004379673218630192,
+    "hi": 0.006480292957504907
+   },
+   {
+    "cfg": "prune k4 m2 t1 trouble",
+    "cost": 43573.675937499975,
+    "solved": 0.10500000000000002,
+    "gain": 0.0017041195676498339,
+    "lo": -0.006981413188457276,
+    "hi": 0.009159859376078506
+   },
+   {
+    "cfg": "prune k4 m2 t12 oracle",
+    "cost": 59730.11999999998,
+    "solved": 0.12750000000000003,
+    "gain": 0.010859881199043506,
+    "lo": 0.006439750132579144,
+    "hi": 0.015973144080797568
+   },
+   {
+    "cfg": "prune k4 m2 t12 progress",
+    "cost": 59663.20343749998,
+    "solved": 0.11625000000000003,
+    "gain": -0.0003490703182186111,
+    "lo": -0.009528005600679828,
+    "hi": 0.00775008051092457
+   },
+   {
+    "cfg": "prune k4 m2 t12 random",
+    "cost": 59652.750624999986,
+    "solved": 0.11166666666666668,
+    "gain": -0.004925991605304547,
+    "lo": -0.012474716493783858,
+    "hi": 0.00264658948572895
+   },
+   {
+    "cfg": "prune k4 m2 t12 trouble",
+    "cost": 58706.155937500014,
+    "solved": 0.12000000000000002,
+    "gain": 0.003988009267393414,
+    "lo": -0.004435063193796222,
+    "hi": 0.011356493105378269
+   },
+   {
+    "cfg": "prune k4 m2 t20 oracle",
+    "cost": 67949.35499999998,
+    "solved": 0.12750000000000003,
+    "gain": 0.005817973584376412,
+    "lo": 0.003475619297668295,
+    "hi": 0.008651872962154755
+   },
+   {
+    "cfg": "prune k4 m2 t20 progress",
+    "cost": 68017.81656249998,
+    "solved": 0.12250000000000003,
+    "gain": 0.0007759773556177962,
+    "lo": -0.006605507619589646,
+    "hi": 0.006305759367529279
+   },
+   {
+    "cfg": "prune k4 m2 t20 random",
+    "cost": 67776.24041666664,
+    "solved": 0.12166666666666667,
+    "gain": 9.083355685780836e-05,
+    "lo": -0.005490353971505647,
+    "hi": 0.004600681011709626
+   },
+   {
+    "cfg": "prune k4 m2 t20 trouble",
+    "cost": 67579.02562499998,
+    "solved": 0.12500000000000003,
+    "gain": 0.0035451439348710007,
+    "lo": -0.002124774324877927,
+    "hi": 0.0077996982951501976
+   },
+   {
+    "cfg": "prune k4 m2 t3 oracle",
+    "cost": 45614.438125000015,
+    "solved": 0.12750000000000003,
+    "gain": 0.022469085045948523,
+    "lo": 0.014603362682960606,
+    "hi": 0.03194221662526843
+   },
+   {
+    "cfg": "prune k4 m2 t3 progress",
+    "cost": 45627.26812500001,
+    "solved": 0.10000000000000002,
+    "gain": -0.005041822884946007,
+    "lo": -0.013890291701013408,
+    "hi": 0.0025596665098846557
+   },
+   {
+    "cfg": "prune k4 m2 t3 random",
+    "cost": 45788.289999999986,
+    "solved": 0.09999999999999999,
+    "gain": -0.005178721987440821,
+    "lo": -0.01206503473321065,
+    "hi": 0.00042114110612642935
+   },
+   {
+    "cfg": "prune k4 m2 t3 trouble",
+    "cost": 45395.997500000005,
+    "solved": 0.10125000000000002,
+    "gain": -0.0035951990349510216,
+    "lo": -0.01150269702809317,
+    "hi": 0.003826905110755236
+   },
+   {
+    "cfg": "prune k4 m2 t5 oracle",
+    "cost": 47524.998749999984,
+    "solved": 0.12750000000000003,
+    "gain": 0.02084474652160584,
+    "lo": 0.013513534711960304,
+    "hi": 0.030013794110433315
+   },
+   {
+    "cfg": "prune k4 m2 t5 progress",
+    "cost": 48720.141249999964,
+    "solved": 0.10125000000000002,
+    "gain": -0.006421351046525109,
+    "lo": -0.015659766454521606,
+    "hi": 0.0020865920902959014
+   },
+   {
+    "cfg": "prune k4 m2 t5 random",
+    "cost": 48997.20166666669,
+    "solved": 0.09916666666666665,
+    "gain": -0.008740238228542141,
+    "lo": -0.01746708283089186,
+    "hi": -0.0013354295084654353
+   },
+   {
+    "cfg": "prune k4 m2 t5 trouble",
+    "cost": 48439.424999999974,
+    "solved": 0.09625000000000002,
+    "gain": -0.011182689046839028,
+    "lo": -0.023014766147296643,
+    "hi": -0.0005722327219756001
+   },
+   {
+    "cfg": "prune k4 m2 t8 oracle",
+    "cost": 52891.41750000001,
+    "solved": 0.12750000000000003,
+    "gain": 0.0162822738110735,
+    "lo": 0.010290302169373062,
+    "hi": 0.023525239936039413
+   },
+   {
+    "cfg": "prune k4 m2 t8 progress",
+    "cost": 53624.9365625,
+    "solved": 0.10500000000000002,
+    "gain": -0.006841356371590029,
+    "lo": -0.017240838523559086,
+    "hi": 0.002919072301963673
+   },
+   {
+    "cfg": "prune k4 m2 t8 random",
+    "cost": 53405.472083333356,
+    "solved": 0.10583333333333333,
+    "gain": -0.005821436649125419,
+    "lo": -0.012655367152350355,
+    "hi": 0.00011310314680182943
+   },
+   {
+    "cfg": "prune k4 m2 t8 trouble",
+    "cost": 52844.63531250001,
+    "solved": 0.11000000000000003,
+    "gain": -0.0011779524657507395,
+    "lo": -0.011502169451401225,
+    "hi": 0.00837410852785561
+   }
+  ],
+  "swe-agent-llama-8b|cached|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 10267.97646875,
+    "solved": 0.12750000000000003,
+    "gain": 0.08982336624550771,
+    "lo": 0.06745397835159231,
+    "hi": 0.11455147950282979
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 19332.775968750007,
+    "solved": 0.07050000000000001,
+    "gain": -0.00032984456172463483,
+    "lo": -0.0047562998720434525,
+    "hi": 0.0038816002959564757
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 20002.61495833333,
+    "solved": 0.07004166666666667,
+    "gain": -0.001829775952382942,
+    "lo": -0.006377271625777352,
+    "hi": 0.0023955965064203248
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 19597.904859375005,
+    "solved": 0.06775,
+    "gain": -0.0034921193646403476,
+    "lo": -0.010624344518555276,
+    "hi": 0.002247099029893797
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 24961.044687499998,
+    "solved": 0.10925000000000004,
+    "gain": 0.029668210784830257,
+    "lo": 0.01795786440461955,
+    "hi": 0.04377000449714411
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 20640.095203125013,
+    "solved": 0.06956250000000001,
+    "gain": -0.0033002229041388526,
+    "lo": -0.008301523093718123,
+    "hi": 0.00166734020636373
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 20778.909197916677,
+    "solved": 0.06837499999999999,
+    "gain": -0.004703578340375061,
+    "lo": -0.010533321388178517,
+    "hi": 0.0004485251317825971
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 20740.988843750005,
+    "solved": 0.0735625,
+    "gain": 0.0005428877213909944,
+    "lo": -0.00323919865597874,
+    "hi": 0.004418417082987066
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 29963.75859375001,
+    "solved": 0.09650000000000003,
+    "gain": 0.009139002397238458,
+    "lo": 7.131543602247434e-05,
+    "hi": 0.019039576618557083
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 20262.666640624997,
+    "solved": 0.0720625,
+    "gain": -0.00021332237491837602,
+    "lo": -0.004553464628130654,
+    "hi": 0.003908896605319846
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 21114.412312499997,
+    "solved": 0.07158333333333333,
+    "gain": -0.002016951563111033,
+    "lo": -0.006508875672572862,
+    "hi": 0.0024997113252942455
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 21514.827453125006,
+    "solved": 0.0728125,
+    "gain": -0.0014104295007215106,
+    "lo": -0.005987086987232438,
+    "hi": 0.0032309962515119466
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 13473.689812500004,
+    "solved": 0.12750000000000003,
+    "gain": 0.07806053372033137,
+    "lo": 0.05830024082488743,
+    "hi": 0.10027512008690732
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 19368.879906250004,
+    "solved": 0.06981250000000001,
+    "gain": -0.0010734860998354162,
+    "lo": -0.0055765754266730635,
+    "hi": 0.003649377829624355
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 20381.83238541666,
+    "solved": 0.071125,
+    "gain": -0.0013361248285003874,
+    "lo": -0.007706462541873616,
+    "hi": 0.004737997594262529
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 19373.884421875006,
+    "solved": 0.07018750000000001,
+    "gain": -0.0007062681098914392,
+    "lo": -0.004945920403293511,
+    "hi": 0.0036110987688244534
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 16687.890093750004,
+    "solved": 0.12462500000000004,
+    "gain": 0.06339155978799874,
+    "lo": 0.04631617053122498,
+    "hi": 0.08372107347201983
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 19395.7809375,
+    "solved": 0.06956250000000001,
+    "gain": -0.0013653171403179426,
+    "lo": -0.005800259295572611,
+    "hi": 0.002778767735907638
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 20947.987645833346,
+    "solved": 0.06991666666666665,
+    "gain": -0.0034248282635519905,
+    "lo": -0.009508769598689059,
+    "hi": 0.002374317539989717
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 20142.300609375005,
+    "solved": 0.0743125,
+    "gain": 0.0022238465212903874,
+    "lo": -0.003418128829239006,
+    "hi": 0.008461484546980112
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 20666.612749999997,
+    "solved": 0.11850000000000004,
+    "gain": 0.04559604237268211,
+    "lo": 0.031601607391141005,
+    "hi": 0.06255487072009067
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 20904.174859375,
+    "solved": 0.07068750000000001,
+    "gain": -0.002585866150062982,
+    "lo": -0.008219053244829558,
+    "hi": 0.0026157305112261414
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 20725.513875000015,
+    "solved": 0.06962499999999999,
+    "gain": -0.003370548738507867,
+    "lo": -0.007630607119627424,
+    "hi": 0.0005420878475380245
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 20241.953046875,
+    "solved": 0.07150000000000001,
+    "gain": -0.0007436127852323005,
+    "lo": -0.005307653228250063,
+    "hi": 0.003694519657920053
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 10264.74434375,
+    "solved": 0.12750000000000003,
+    "gain": 0.08983522599121752,
+    "lo": 0.067458738504911,
+    "hi": 0.11470246900170399
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 19377.219796875004,
+    "solved": 0.06862500000000002,
+    "gain": -0.0022739546101914615,
+    "lo": -0.006802421635505429,
+    "hi": 0.0022614155669791348
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 20224.520937500012,
+    "solved": 0.06933333333333334,
+    "gain": -0.002883172562717487,
+    "lo": -0.0102566897062527,
+    "hi": 0.004826555549294378
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 19575.471562500003,
+    "solved": 0.069625,
+    "gain": -0.001582235640629398,
+    "lo": -0.008767856063837697,
+    "hi": 0.0044856339983901
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 24942.021093750005,
+    "solved": 0.10975000000000004,
+    "gain": 0.030197792428481154,
+    "lo": 0.017567419696204446,
+    "hi": 0.043629978415502035
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 23162.486562499995,
+    "solved": 0.0753125,
+    "gain": -0.0014725355503056592,
+    "lo": -0.00801567383522519,
+    "hi": 0.005502001351399476
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 22976.06380208333,
+    "solved": 0.07262500000000001,
+    "gain": -0.003870148595215228,
+    "lo": -0.009469986036872073,
+    "hi": 0.001596392920852974
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 22110.122734375007,
+    "solved": 0.07418750000000002,
+    "gain": -0.0009611122664715671,
+    "lo": -0.007964792442908781,
+    "hi": 0.0058839646043499505
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 29826.934125000007,
+    "solved": 0.09950000000000002,
+    "gain": 0.012351764125147394,
+    "lo": 0.003036247000773867,
+    "hi": 0.022867423434589213
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 22549.590203125,
+    "solved": 0.07537500000000003,
+    "gain": -0.0004569831493642651,
+    "lo": -0.005698738800954642,
+    "hi": 0.004271591361526618
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 23489.94730208334,
+    "solved": 0.07329166666666666,
+    "gain": -0.004002569565451183,
+    "lo": -0.009793515127573931,
+    "hi": 0.0013400739115110992
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 23240.619390624997,
+    "solved": 0.07687500000000001,
+    "gain": -3.1531914736357414e-05,
+    "lo": -0.006592047685283878,
+    "hi": 0.0073794171506351884
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 13485.325625000005,
+    "solved": 0.12750000000000003,
+    "gain": 0.07801783803950928,
+    "lo": 0.058261705800056074,
+    "hi": 0.10015941483478075
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 19351.121765625,
+    "solved": 0.07112500000000001,
+    "gain": 0.0002666277671749401,
+    "lo": -0.004057734304031728,
+    "hi": 0.004629537654508688
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 21175.515864583344,
+    "solved": 0.06887499999999999,
+    "gain": -0.004820300776581868,
+    "lo": -0.011475969677540552,
+    "hi": 0.0017651820850475368
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 19339.75125,
+    "solved": 0.06712500000000002,
+    "gain": -0.0037156911077039917,
+    "lo": -0.014417316570742968,
+    "hi": 0.005708755228083522
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 16670.412500000006,
+    "solved": 0.12437500000000004,
+    "gain": 0.06320569091457781,
+    "lo": 0.045981852208085976,
+    "hi": 0.08355690691111593
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 20620.993421875,
+    "solved": 0.06431250000000001,
+    "gain": -0.008520519679108857,
+    "lo": -0.018849813831214157,
+    "hi": 0.0010046438994405053
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 21932.16480208333,
+    "solved": 0.06429166666666666,
+    "gain": -0.010580221432589923,
+    "lo": -0.01886722691832664,
+    "hi": -0.0029265083350232856
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 20037.330843749995,
+    "solved": 0.0733125,
+    "gain": 0.001387074260572746,
+    "lo": -0.004181975386416051,
+    "hi": 0.007566057838394254
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 20699.129187499995,
+    "solved": 0.11712500000000003,
+    "gain": 0.04417047938865486,
+    "lo": 0.03067489223839129,
+    "hi": 0.06069796677478575
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 21002.719468750012,
+    "solved": 0.07112500000000002,
+    "gain": -0.0023016027864503352,
+    "lo": -0.008095128466397625,
+    "hi": 0.0029926426257881706
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 22607.650854166674,
+    "solved": 0.070375,
+    "gain": -0.0055472673255207855,
+    "lo": -0.01162908878024088,
+    "hi": -0.00030254327563554104
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 20931.52306250001,
+    "solved": 0.07168750000000002,
+    "gain": -0.001628392541762072,
+    "lo": -0.00695853285499525,
+    "hi": 0.0029029073117204764
+   }
+  ],
+  "swe-agent-llama-8b|no-cache|prune": [
+   {
+    "cfg": "prune k4 m0 t1 cap",
+    "cost": 9379.082499999999,
+    "solved": 0.0,
+    "gain": -0.001504467795288872,
+    "lo": -0.002055053188866469,
+    "hi": -0.0010470694862902482
+   },
+   {
+    "cfg": "prune k4 m0 t12 cap",
+    "cost": 217507.71500000003,
+    "solved": 0.0725,
+    "gain": 0.03761030237292715,
+    "lo": 0.02005736768479847,
+    "hi": 0.05640229248240453
+   },
+   {
+    "cfg": "prune k4 m0 t20 cap",
+    "cost": 467208.00625,
+    "solved": 0.10750000000000003,
+    "gain": 0.03544029141868592,
+    "lo": 0.020955234749115093,
+    "hi": 0.05155151702845572
+   },
+   {
+    "cfg": "prune k4 m0 t3 cap",
+    "cost": 31534.270625000012,
+    "solved": 0.005,
+    "gain": -5.830869951686801e-05,
+    "lo": -0.005578692374319642,
+    "hi": 0.00792501365089305
+   },
+   {
+    "cfg": "prune k4 m0 t5 cap",
+    "cost": 60912.65875000002,
+    "solved": 0.015,
+    "gain": 0.005229200626522266,
+    "lo": -0.005236191171416781,
+    "hi": 0.016624924588933988
+   },
+   {
+    "cfg": "prune k4 m0 t8 cap",
+    "cost": 118524.09125,
+    "solved": 0.04,
+    "gain": 0.02098794010485518,
+    "lo": 0.005884167327086763,
+    "hi": 0.038597682140154146
+   },
+   {
+    "cfg": "prune k4 m1 t1 oracle",
+    "cost": 451959.8749999998,
+    "solved": 0.12750000000000003,
+    "gain": 0.056459417507865525,
+    "lo": 0.03919794089385136,
+    "hi": 0.07658404323268504
+   },
+   {
+    "cfg": "prune k4 m1 t1 progress",
+    "cost": 462678.5040624998,
+    "solved": 0.07375,
+    "gain": 0.001993025817714447,
+    "lo": -0.008289399364754181,
+    "hi": 0.012347837301649801
+   },
+   {
+    "cfg": "prune k4 m1 t1 random",
+    "cost": 447079.3070833334,
+    "solved": 0.07249999999999997,
+    "gain": 0.0017856157817613405,
+    "lo": -0.005928866080193945,
+    "hi": 0.009993348099867417
+   },
+   {
+    "cfg": "prune k4 m1 t1 trouble",
+    "cost": 439685.04218750016,
+    "solved": 0.0625,
+    "gain": -0.0077201801651584495,
+    "lo": -0.018261918444047384,
+    "hi": 0.00282184354921077
+   },
+   {
+    "cfg": "prune k4 m1 t12 oracle",
+    "cost": 714410.9468749998,
+    "solved": 0.12750000000000003,
+    "gain": 0.03891820343411051,
+    "lo": 0.026311404233242897,
+    "hi": 0.05431998616688981
+   },
+   {
+    "cfg": "prune k4 m1 t12 progress",
+    "cost": 704093.8009374996,
+    "solved": 0.09750000000000002,
+    "gain": 0.009607761545749896,
+    "lo": -0.003489935963260882,
+    "hi": 0.023587103309706824
+   },
+   {
+    "cfg": "prune k4 m1 t12 random",
+    "cost": 681854.460625,
+    "solved": 0.10083333333333336,
+    "gain": 0.014427486329092049,
+    "lo": 0.0040364060816174205,
+    "hi": 0.02583768931900577
+   },
+   {
+    "cfg": "prune k4 m1 t12 trouble",
+    "cost": 668311.6009374998,
+    "solved": 0.10500000000000002,
+    "gain": 0.01949930533235275,
+    "lo": 0.005840332404093584,
+    "hi": 0.034024524427222626
+   },
+   {
+    "cfg": "prune k4 m1 t20 oracle",
+    "cost": 941961.4956249999,
+    "solved": 0.12750000000000003,
+    "gain": 0.025724229644027458,
+    "lo": 0.01686182729695717,
+    "hi": 0.03702736517981971
+   },
+   {
+    "cfg": "prune k4 m1 t20 progress",
+    "cost": 933385.1481250001,
+    "solved": 0.11500000000000003,
+    "gain": 0.013547683790712986,
+    "lo": 0.0020232897739084254,
+    "hi": 0.02518522531643691
+   },
+   {
+    "cfg": "prune k4 m1 t20 random",
+    "cost": 934306.7218749996,
+    "solved": 0.11500000000000002,
+    "gain": 0.013512926937528813,
+    "lo": 0.003569962831049432,
+    "hi": 0.023744792838264077
+   },
+   {
+    "cfg": "prune k4 m1 t20 trouble",
+    "cost": 924622.4125,
+    "solved": 0.12000000000000002,
+    "gain": 0.018878167504696744,
+    "lo": 0.008765900125470169,
+    "hi": 0.02975806723995281
+   },
+   {
+    "cfg": "prune k4 m1 t3 oracle",
+    "cost": 447010.14687499986,
+    "solved": 0.12750000000000003,
+    "gain": 0.056790238182466785,
+    "lo": 0.04045157819478405,
+    "hi": 0.07726879086941628
+   },
+   {
+    "cfg": "prune k4 m1 t3 progress",
+    "cost": 475521.7518750001,
+    "solved": 0.07125000000000001,
+    "gain": -0.0013653671683452467,
+    "lo": -0.013507225501151857,
+    "hi": 0.008890177206417896
+   },
+   {
+    "cfg": "prune k4 m1 t3 random",
+    "cost": 476891.5264583333,
+    "solved": 0.06749999999999998,
+    "gain": -0.005206917601069283,
+    "lo": -0.014373899907477486,
+    "hi": 0.004039314468621259
+   },
+   {
+    "cfg": "prune k4 m1 t3 trouble",
+    "cost": 478124.5353124998,
+    "solved": 0.07,
+    "gain": -0.0027893271416790655,
+    "lo": -0.014018409856906514,
+    "hi": 0.008314054909684529
+   },
+   {
+    "cfg": "prune k4 m1 t5 oracle",
+    "cost": 476655.27312500007,
+    "solved": 0.12750000000000003,
+    "gain": 0.05480887265753413,
+    "lo": 0.038433363561382515,
+    "hi": 0.07471336382171696
+   },
+   {
+    "cfg": "prune k4 m1 t5 progress",
+    "cost": 537195.0759375,
+    "solved": 0.07125,
+    "gain": -0.0054873735000078305,
+    "lo": -0.01742826586890647,
+    "hi": 0.005840695161694559
+   },
+   {
+    "cfg": "prune k4 m1 t5 random",
+    "cost": 512769.7895833333,
+    "solved": 0.07499999999999998,
+    "gain": -0.00010488187522504633,
+    "lo": -0.009715454621219899,
+    "hi": 0.010036358042888825
+   },
+   {
+    "cfg": "prune k4 m1 t5 trouble",
+    "cost": 535926.3734374997,
+    "solved": 0.07,
+    "gain": -0.00665257833422922,
+    "lo": -0.017312361010690093,
+    "hi": 0.003305459969559055
+   },
+   {
+    "cfg": "prune k4 m1 t8 oracle",
+    "cost": 550375.6287499998,
+    "solved": 0.12750000000000003,
+    "gain": 0.049881689352954714,
+    "lo": 0.03490367374824787,
+    "hi": 0.06786006459237305
+   },
+   {
+    "cfg": "prune k4 m1 t8 progress",
+    "cost": 600785.2334375,
+    "solved": 0.085,
+    "gain": 0.004012506438670571,
+    "lo": -0.008049427763611897,
+    "hi": 0.017395180732728242
+   },
+   {
+    "cfg": "prune k4 m1 t8 random",
+    "cost": 546273.7739583333,
+    "solved": 0.08166666666666667,
+    "gain": 0.004322508121519991,
+    "lo": -0.005000961920367212,
+    "hi": 0.014625541313088403
+   },
+   {
+    "cfg": "prune k4 m1 t8 trouble",
+    "cost": 539020.9478125,
+    "solved": 0.09125000000000001,
+    "gain": 0.01439059228918936,
+    "lo": 0.002728683105212566,
+    "hi": 0.029097700914453503
+   },
+   {
+    "cfg": "prune k4 m2 t1 oracle",
+    "cost": 866380.0787500006,
+    "solved": 0.12750000000000003,
+    "gain": 0.028761174713375373,
+    "lo": 0.018673231227392242,
+    "hi": 0.0410289075300381
+   },
+   {
+    "cfg": "prune k4 m2 t1 progress",
+    "cost": 891021.3912499999,
+    "solved": 0.10500000000000002,
+    "gain": 0.005145419053935105,
+    "lo": -0.004080471795081113,
+    "hi": 0.01439069530907143
+   },
+   {
+    "cfg": "prune k4 m2 t1 random",
+    "cost": 877044.9189583333,
+    "solved": 0.10416666666666666,
+    "gain": 0.004839203811231249,
+    "lo": -0.0006260660473771827,
+    "hi": 0.010339793242262326
+   },
+   {
+    "cfg": "prune k4 m2 t1 trouble",
+    "cost": 867240.9315624998,
+    "solved": 0.10500000000000002,
+    "gain": 0.006203638642510181,
+    "lo": -0.002729686866404708,
+    "hi": 0.01520180352211139
+   },
+   {
+    "cfg": "prune k4 m2 t12 oracle",
+    "cost": 1155103.8631249997,
+    "solved": 0.12750000000000003,
+    "gain": 0.017685634822368415,
+    "lo": 0.011043720009569958,
+    "hi": 0.025357868074494493
+   },
+   {
+    "cfg": "prune k4 m2 t12 progress",
+    "cost": 1152845.5659375,
+    "solved": 0.11625000000000003,
+    "gain": 0.006520805763698054,
+    "lo": -0.0030265313674693794,
+    "hi": 0.015119281721759662
+   },
+   {
+    "cfg": "prune k4 m2 t12 random",
+    "cost": 1140548.6672916664,
+    "solved": 0.11166666666666668,
+    "gain": 0.0024012459491460497,
+    "lo": -0.004988576646984427,
+    "hi": 0.010208172097012722
+   },
+   {
+    "cfg": "prune k4 m2 t12 trouble",
+    "cost": 1080591.12875,
+    "solved": 0.12000000000000002,
+    "gain": 0.012995858278737449,
+    "lo": 0.003854075983020718,
+    "hi": 0.022259872106714693
+   },
+   {
+    "cfg": "prune k4 m2 t20 oracle",
+    "cost": 1318731.3425,
+    "solved": 0.12750000000000003,
+    "gain": 0.011614876419760861,
+    "lo": 0.006715385391737692,
+    "hi": 0.01758920107865571
+   },
+   {
+    "cfg": "prune k4 m2 t20 progress",
+    "cost": 1319075.6459375,
+    "solved": 0.12250000000000003,
+    "gain": 0.006605507285195225,
+    "lo": -0.0007728940362653777,
+    "hi": 0.013441310338103892
+   },
+   {
+    "cfg": "prune k4 m2 t20 random",
+    "cost": 1319240.3849999993,
+    "solved": 0.12166666666666667,
+    "gain": 0.00576769109669209,
+    "lo": 7.738288753605711e-05,
+    "hi": 0.011526441967452505
+   },
+   {
+    "cfg": "prune k4 m2 t20 trouble",
+    "cost": 1299624.6799999997,
+    "solved": 0.12500000000000003,
+    "gain": 0.009735079384800088,
+    "lo": 0.0034799453730368426,
+    "hi": 0.015880965824225123
+   },
+   {
+    "cfg": "prune k4 m2 t3 oracle",
+    "cost": 891854.089375,
+    "solved": 0.12750000000000003,
+    "gain": 0.027614014115939237,
+    "lo": 0.01823950148641717,
+    "hi": 0.03942803188262664
+   },
+   {
+    "cfg": "prune k4 m2 t3 progress",
+    "cost": 921174.2859375,
+    "solved": 0.10000000000000002,
+    "gain": -0.0009917875274498417,
+    "lo": -0.009703881402859453,
+    "hi": 0.007198468017524616
+   },
+   {
+    "cfg": "prune k4 m2 t3 random",
+    "cost": 914300.2314583334,
+    "solved": 0.09999999999999999,
+    "gain": -0.000732534806425128,
+    "lo": -0.007201241560506371,
+    "hi": 0.0051396649589344505
+   },
+   {
+    "cfg": "prune k4 m2 t3 trouble",
+    "cost": 904040.7153125001,
+    "solved": 0.10125000000000002,
+    "gain": 0.000904399496360217,
+    "lo": -0.0066136294568495445,
+    "hi": 0.008729377658515896
+   },
+   {
+    "cfg": "prune k4 m2 t5 oracle",
+    "cost": 862668.2724999998,
+    "solved": 0.12750000000000003,
+    "gain": 0.029009257480065595,
+    "lo": 0.019123688395389613,
+    "hi": 0.04098644493451017
+   },
+   {
+    "cfg": "prune k4 m2 t5 progress",
+    "cost": 960305.1940624996,
+    "solved": 0.10125000000000002,
+    "gain": -0.0012175969552513655,
+    "lo": -0.010129550460312206,
+    "hi": 0.006749647662679463
+   },
+   {
+    "cfg": "prune k4 m2 t5 random",
+    "cost": 961340.13125,
+    "solved": 0.09916666666666665,
+    "gain": -0.0033399626068129906,
+    "lo": -0.011416097083332086,
+    "hi": 0.003959251927401117
+   },
+   {
+    "cfg": "prune k4 m2 t5 trouble",
+    "cost": 944706.9246875001,
+    "solved": 0.09625000000000002,
+    "gain": -0.005629313316970433,
+    "lo": -0.016934023279385403,
+    "hi": 0.004915141204218313
+   },
+   {
+    "cfg": "prune k4 m2 t8 oracle",
+    "cost": 998133.8356249997,
+    "solved": 0.12750000000000003,
+    "gain": 0.023605708175298487,
+    "lo": 0.015043497395736296,
+    "hi": 0.03366815397213849
+   },
+   {
+    "cfg": "prune k4 m2 t8 progress",
+    "cost": 1059670.4893749997,
+    "solved": 0.10500000000000002,
+    "gain": -0.0012151266356265483,
+    "lo": -0.011028217916740154,
+    "hi": 0.0087210786138715
+   },
+   {
+    "cfg": "prune k4 m2 t8 random",
+    "cost": 996883.0664583327,
+    "solved": 0.10583333333333333,
+    "gain": 0.0019862138595078266,
+    "lo": -0.004232614087559625,
+    "hi": 0.008026392786540706
+   },
+   {
+    "cfg": "prune k4 m2 t8 trouble",
+    "cost": 954611.8374999999,
+    "solved": 0.11000000000000003,
+    "gain": 0.007747126129220183,
+    "lo": -0.0028534346988207727,
+    "hi": 0.018568261308651194
+   }
+  ],
+  "swe-agent-llama-8b|no-cache|abort": [
+   {
+    "cfg": "abort q0.25 N1 t1 oracle",
+    "cost": 45458.69009375,
+    "solved": 0.12750000000000003,
+    "gain": 0.12000854182435944,
+    "lo": 0.09210218312616889,
+    "hi": 0.15153646540982754
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 progress",
+    "cost": 437228.605671875,
+    "solved": 0.07050000000000001,
+    "gain": -0.000783322616066312,
+    "lo": -0.005189544918076906,
+    "hi": 0.003464256687490574
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 random",
+    "cost": 442039.9242395835,
+    "solved": 0.07004166666666667,
+    "gain": -0.0015659438004593795,
+    "lo": -0.006175344867477209,
+    "hi": 0.0029594695948499156
+   },
+   {
+    "cfg": "abort q0.25 N1 t1 trouble",
+    "cost": 434029.2749218751,
+    "solved": 0.06775,
+    "gain": -0.0033176844122878163,
+    "lo": -0.010336152671310871,
+    "hi": 0.002578313654817689
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 oracle",
+    "cost": 184784.20837500005,
+    "solved": 0.10925000000000004,
+    "gain": 0.07879810695809093,
+    "lo": 0.058613300390340885,
+    "hi": 0.10163457253395146
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 progress",
+    "cost": 429786.1709375,
+    "solved": 0.06956250000000001,
+    "gain": -0.0012191948122328433,
+    "lo": -0.006362805288686862,
+    "hi": 0.0048165350256921795
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 random",
+    "cost": 421163.85284375004,
+    "solved": 0.06837499999999999,
+    "gain": -0.0010315619172865803,
+    "lo": -0.006860661077091295,
+    "hi": 0.004654072294048285
+   },
+   {
+    "cfg": "abort q0.25 N1 t12 trouble",
+    "cost": 417686.8003750001,
+    "solved": 0.0735625,
+    "gain": 0.004728946083833313,
+    "lo": 0.0004651332643166549,
+    "hi": 0.009513082005601073
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 oracle",
+    "cost": 314028.0449374999,
+    "solved": 0.09650000000000003,
+    "gain": 0.04474910353167203,
+    "lo": 0.031382306525117865,
+    "hi": 0.06005939288514615
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 progress",
+    "cost": 438156.096234375,
+    "solved": 0.0720625,
+    "gain": 0.0007166635600912991,
+    "lo": -0.0034614869841222626,
+    "hi": 0.004852899099441491
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 random",
+    "cost": 430855.01953124994,
+    "solved": 0.07158333333333333,
+    "gain": 0.0007295970196497664,
+    "lo": -0.003725841030471731,
+    "hi": 0.006254826892741769
+   },
+   {
+    "cfg": "abort q0.25 N1 t20 trouble",
+    "cost": 433416.6572812501,
+    "solved": 0.0728125,
+    "gain": 0.001786106650734462,
+    "lo": -0.0025546034818682757,
+    "hi": 0.006787661654133449
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 oracle",
+    "cost": 63861.6103125,
+    "solved": 0.12750000000000003,
+    "gain": 0.11697579479966304,
+    "lo": 0.08959773434544731,
+    "hi": 0.14784083181344618
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 progress",
+    "cost": 436588.86162500025,
+    "solved": 0.06981250000000001,
+    "gain": -0.0014277032051876193,
+    "lo": -0.005909305665387599,
+    "hi": 0.0033029149652109373
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 random",
+    "cost": 435567.99970833334,
+    "solved": 0.071125,
+    "gain": -4.6396055437353256e-05,
+    "lo": -0.006296741439415092,
+    "hi": 0.006394510732897946
+   },
+   {
+    "cfg": "abort q0.25 N1 t3 trouble",
+    "cost": 431795.69040625007,
+    "solved": 0.07018750000000001,
+    "gain": -0.000729638504229746,
+    "lo": -0.0050733581201736055,
+    "hi": 0.003943524968257336
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 oracle",
+    "cost": 86322.07550000002,
+    "solved": 0.12462500000000004,
+    "gain": 0.11039937632036724,
+    "lo": 0.08541181896758253,
+    "hi": 0.14078031814025102
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 progress",
+    "cost": 438484.4785000001,
+    "solved": 0.06956250000000001,
+    "gain": -0.001805469744479371,
+    "lo": -0.00638617124017946,
+    "hi": 0.002479372954441058
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 random",
+    "cost": 447640.4241041667,
+    "solved": 0.06991666666666665,
+    "gain": -0.0020684232877116737,
+    "lo": -0.00760507762606866,
+    "hi": 0.003778927693036348
+   },
+   {
+    "cfg": "abort q0.25 N1 t5 trouble",
+    "cost": 427341.3796875,
+    "solved": 0.0743125,
+    "gain": 0.0038878998620033994,
+    "lo": -0.0019374179533829538,
+    "hi": 0.011082648441975427
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 oracle",
+    "cost": 127405.93565624997,
+    "solved": 0.11850000000000004,
+    "gain": 0.0975038772272416,
+    "lo": 0.07459531784032555,
+    "hi": 0.12444596505805759
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 progress",
+    "cost": 426115.10484374984,
+    "solved": 0.07068750000000001,
+    "gain": 0.00046498634282476914,
+    "lo": -0.005493306845093681,
+    "hi": 0.0072378457659849176
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 random",
+    "cost": 429395.04480208334,
+    "solved": 0.06962499999999999,
+    "gain": -0.0011303325058998753,
+    "lo": -0.005255774525046581,
+    "hi": 0.003545658603229161
+   },
+   {
+    "cfg": "abort q0.25 N1 t8 trouble",
+    "cost": 428252.87432812504,
+    "solved": 0.07150000000000001,
+    "gain": 0.0009251882311033383,
+    "lo": -0.0038005429713994015,
+    "hi": 0.006577442664838139
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 oracle",
+    "cost": 45373.301250000004,
+    "solved": 0.12750000000000003,
+    "gain": 0.1200226136541966,
+    "lo": 0.09217883305424016,
+    "hi": 0.1516515118182167
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 progress",
+    "cost": 439349.6625781251,
+    "solved": 0.06862500000000002,
+    "gain": -0.0028012840467891847,
+    "lo": -0.007294869867574296,
+    "hi": 0.0020269287848838614
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 random",
+    "cost": 418582.3405416665,
+    "solved": 0.06933333333333334,
+    "gain": 0.00035219703656239054,
+    "lo": -0.00769330211491928,
+    "hi": 0.008834988392345186
+   },
+   {
+    "cfg": "abort q0.5 N1 t1 trouble",
+    "cost": 428230.8850937501,
+    "solved": 0.069625,
+    "gain": -0.0009461880078667079,
+    "lo": -0.007621917289198691,
+    "hi": 0.0053718853695562205
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 oracle",
+    "cost": 185889.54843749997,
+    "solved": 0.10975000000000004,
+    "gain": 0.07911595017286459,
+    "lo": 0.05891752950409273,
+    "hi": 0.10127325253882313
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 progress",
+    "cost": 423392.783328125,
+    "solved": 0.0753125,
+    "gain": 0.005538616906813537,
+    "lo": -0.0012759322329817329,
+    "hi": 0.013724657994213723
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 random",
+    "cost": 414019.3382187501,
+    "solved": 0.07262500000000001,
+    "gain": 0.004395833040378494,
+    "lo": -0.0023314670252356953,
+    "hi": 0.011045729055422228
+   },
+   {
+    "cfg": "abort q0.5 N1 t12 trouble",
+    "cost": 393574.004078125,
+    "solved": 0.07418750000000002,
+    "gain": 0.009327663861077792,
+    "lo": 0.0009929441169648835,
+    "hi": 0.01749698818736835
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 oracle",
+    "cost": 314864.1014375,
+    "solved": 0.09950000000000002,
+    "gain": 0.047611323884055555,
+    "lo": 0.03298767922731678,
+    "hi": 0.06335586679119688
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 progress",
+    "cost": 435885.4784375001,
+    "solved": 0.07537500000000003,
+    "gain": 0.00418220554963418,
+    "lo": -0.0011626226970196858,
+    "hi": 0.009787924856496351
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 random",
+    "cost": 417872.54867708345,
+    "solved": 0.07329166666666666,
+    "gain": 0.00442750197765579,
+    "lo": -0.0016302518952132096,
+    "hi": 0.01144731724447809
+   },
+   {
+    "cfg": "abort q0.5 N1 t20 trouble",
+    "cost": 409336.0639375001,
+    "solved": 0.07687500000000001,
+    "gain": 0.009417622841859402,
+    "lo": 0.0021844656019041468,
+    "hi": 0.017635589733243463
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 oracle",
+    "cost": 64398.63350000001,
+    "solved": 0.12750000000000003,
+    "gain": 0.11688729496079375,
+    "lo": 0.08981188094855734,
+    "hi": 0.14771900312251318
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 progress",
+    "cost": 436356.7125468749,
+    "solved": 0.07112500000000001,
+    "gain": -9.95561170533954e-05,
+    "lo": -0.004457152256646941,
+    "hi": 0.004510902548156976
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 random",
+    "cost": 423833.8221354167,
+    "solved": 0.06887499999999999,
+    "gain": -0.0009715649890318229,
+    "lo": -0.008208111828265197,
+    "hi": 0.006416500812393498
+   },
+   {
+    "cfg": "abort q0.5 N1 t3 trouble",
+    "cost": 386966.1828125001,
+    "solved": 0.06712500000000002,
+    "gain": 0.003354113334576664,
+    "lo": -0.0066372975628678195,
+    "hi": 0.012909330207003777
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 oracle",
+    "cost": 88676.15575,
+    "solved": 0.12437500000000004,
+    "gain": 0.10976143083186753,
+    "lo": 0.08462993672078846,
+    "hi": 0.13938653505579712
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 progress",
+    "cost": 382886.1198124999,
+    "solved": 0.06431250000000001,
+    "gain": 0.0012139956943728603,
+    "lo": -0.009680572775689665,
+    "hi": 0.011788780945503901
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 random",
+    "cost": 423004.2890312499,
+    "solved": 0.06429166666666666,
+    "gain": -0.005418193711159716,
+    "lo": -0.013476028654132756,
+    "hi": 0.002621084311303762
+   },
+   {
+    "cfg": "abort q0.5 N1 t5 trouble",
+    "cost": 424563.92626562517,
+    "solved": 0.0733125,
+    "gain": 0.003345616001686577,
+    "lo": -0.0025894171442774755,
+    "hi": 0.01052681050098158
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 oracle",
+    "cost": 126456.86390624997,
+    "solved": 0.11712500000000003,
+    "gain": 0.09628528145503928,
+    "lo": 0.07368498462635344,
+    "hi": 0.12314832113942555
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 progress",
+    "cost": 426360.8106562501,
+    "solved": 0.07112500000000002,
+    "gain": 0.0008619947489389573,
+    "lo": -0.0052295561482180435,
+    "hi": 0.007758045635244509
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 random",
+    "cost": 407095.7872395833,
+    "solved": 0.070375,
+    "gain": 0.0032868138403174124,
+    "lo": -0.002868894943379988,
+    "hi": 0.009335463528790269
+   },
+   {
+    "cfg": "abort q0.5 N1 t8 trouble",
+    "cost": 403069.4374218751,
+    "solved": 0.07168750000000002,
+    "gain": 0.005262844425947016,
+    "lo": -0.0011455522754287317,
+    "hi": 0.010989631123231132
+   }
+  ]
+ }
+}

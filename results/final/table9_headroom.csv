@@ -1,0 +1,13 @@
+setting,regime,p̄,c_F / c_S,g_F / c_F,G_max formula,headroom vs skipping,headroom vs step cap,best gate,probe B cascade (locked),best real cascade (locked)
+Qwen-7B · ours,cached,0.505,1.99,0.35,0.2156,0.2156,0.1896,1,0.0438,0.0438
+Qwen-7B · ours,uncached,0.505,3.91,0.03,0.3901,0.3901,0.2794,1,0.057,0.057
+Qwen-7B · ours,generated,0.505,3.09,0.05,0.3623,0.3623,0.3013,1,0.1008,0.1008
+Llama-3B · ours,cached,0.206,1.73,0.37,0.1136,0.1136,0.1108,1,0.0083,0.0083
+Llama-3B · ours,uncached,0.206,3.05,0.03,0.185,0.185,0.1643,1,-0.0013,-0.0013
+Llama-3B · ours,generated,0.206,2.37,0.05,0.1764,0.1764,0.1663,1,0.0078,0.0078
+Qwen-7B · AgentGym,cached,0.362,3.07,0.3,0.2129,0.2129,0.1422,1,-0.0004,0.004
+Qwen-7B · AgentGym,uncached,0.362,7.7,0.02,0.3297,0.3297,0.1828,1,-0.0057,-0.0046
+Qwen-7B · AgentGym,generated,0.362,5.71,0.04,0.3164,0.3164,0.2071,1,-0.0011,-0.0001
+Llama-3B · AgentGym,cached,0.261,2.81,0.32,0.1581,0.1581,0.1116,1,0.0224,0.0224
+Llama-3B · AgentGym,uncached,0.261,7.27,0.02,0.2434,0.2434,0.1207,1,0.0127,0.0127
+Llama-3B · AgentGym,generated,0.261,4.76,0.04,0.2324,0.2324,0.1298,1,0.0226,0.0226

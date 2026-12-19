@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrr}
+\toprule
+ & Qwen-7B · ours · exploratory & Llama-3B · ours · exploratory & Qwen-7B · AgentGym · exploratory & Llama-3B · AgentGym · PRE-REGISTERED \\
+\midrule
+H1 probe B cascade pays & True & False & False & True \\
+H2 probe A cascade does not pay & True & True & True & True \\
+H3 step cap >= probe A cascade (Ruan metric) & False & False & True & False \\
+H4 pooled - within-task >= 0.05 at gates 1-3 & True & True & True & False \\
+H5 prune with probes does not pay & True & True & True & True \\
+\bottomrule
+\end{tabular}

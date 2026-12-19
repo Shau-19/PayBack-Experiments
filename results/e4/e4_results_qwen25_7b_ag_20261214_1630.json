@@ -1,0 +1,902 @@
+{
+ "lock_hash": "8ef8ebbabf8da7738eee4d04d5c66377c961dd2fc29c05a57ea1208193ebbbcb",
+ "auc_partA": [
+  {
+   "gate": 1,
+   "probeA pooled": 0.785,
+   "probeB pooled": 0.829,
+   "surface pooled": 0.789,
+   "probeA within-task": 0.632,
+   "gap A - surface": -0.004
+  },
+  {
+   "gate": 2,
+   "probeA pooled": 0.795,
+   "probeB pooled": 0.824,
+   "surface pooled": 0.73,
+   "probeA within-task": 0.589,
+   "gap A - surface": 0.065
+  },
+  {
+   "gate": 3,
+   "probeA pooled": 0.704,
+   "probeB pooled": 0.81,
+   "surface pooled": 0.679,
+   "probeA within-task": 0.586,
+   "gap A - surface": 0.025
+  },
+  {
+   "gate": 4,
+   "probeA pooled": 0.682,
+   "probeB pooled": 0.826,
+   "surface pooled": 0.637,
+   "probeA within-task": 0.645,
+   "gap A - surface": 0.045
+  },
+  {
+   "gate": 5,
+   "probeA pooled": 0.783,
+   "probeB pooled": 0.831,
+   "surface pooled": 0.69,
+   "probeA within-task": 0.662,
+   "gap A - surface": 0.093
+  },
+  {
+   "gate": 6,
+   "probeA pooled": 0.71,
+   "probeB pooled": 0.837,
+   "surface pooled": 0.706,
+   "probeA within-task": 0.547,
+   "gap A - surface": 0.004
+  }
+ ],
+ "repro": "                 recall        savings        \n                   mean    std    mean     std\nsignal  policy                                \nnone    step cap  0.883  0.071  53.440  11.043\nprobeA  cascade   0.874  0.071  52.598  11.435\n        single    0.946  0.043  31.434   9.462\n        uniform   0.936  0.046  30.970  17.162\nsurface cascade   0.900  0.055  41.936  12.143\n        single    0.943  0.045  25.796   9.238\n        uniform   0.935  0.066  25.734  19.745",
+ "headline": {
+  "cached": [
+   {
+    "family": "prune",
+    "signal": "random",
+    "dev_choice": "prune k8 m4 t2 random",
+    "dev_gain": -0.0094,
+    "eval_gain": -0.0438,
+    "lo": -0.0683,
+    "hi": -0.022,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "surface",
+    "dev_choice": "prune k8 m2 t5 surface",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0517,
+    "lo": -0.0931,
+    "hi": -0.0135,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "trouble",
+    "dev_choice": "prune k8 m2 t5 trouble",
+    "dev_gain": 0.0063,
+    "eval_gain": -0.0214,
+    "lo": -0.0571,
+    "hi": 0.0098,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "ptrue",
+    "dev_choice": "prune k8 m4 t5 ptrue",
+    "dev_gain": 0.0069,
+    "eval_gain": -0.0198,
+    "lo": -0.0528,
+    "hi": 0.0057,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "probeB",
+    "dev_choice": "prune k8 m4 t1 probeB",
+    "dev_gain": 0.0119,
+    "eval_gain": -0.0231,
+    "lo": -0.0543,
+    "hi": 0.0057,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "verbal",
+    "dev_choice": "prune k8 m2 t5 verbal",
+    "dev_gain": 0.014,
+    "eval_gain": -0.0325,
+    "lo": -0.0748,
+    "hi": 0.0018,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "tokconf",
+    "dev_choice": "prune k8 m4 t3 tokconf",
+    "dev_gain": 0.0142,
+    "eval_gain": -0.0262,
+    "lo": -0.0481,
+    "hi": -0.0041,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "probeA",
+    "dev_choice": "prune k8 m4 t3 probeA",
+    "dev_gain": 0.0149,
+    "eval_gain": -0.0353,
+    "lo": -0.0648,
+    "hi": -0.0111,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "oracle",
+    "dev_choice": "prune k8 m2 t2 oracle",
+    "dev_gain": 0.0582,
+    "eval_gain": 0.0587,
+    "lo": 0.0301,
+    "hi": 0.0885,
+    "sig": "+"
+   },
+   {
+    "family": "abort",
+    "signal": "verbal",
+    "dev_choice": "abort q0.25 N2 t5 verbal",
+    "dev_gain": -0.0075,
+    "eval_gain": 0.0115,
+    "lo": -0.0167,
+    "hi": 0.0277,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "surface",
+    "dev_choice": "abort q0.25 N2 t5 surface",
+    "dev_gain": -0.002,
+    "eval_gain": 0.0,
+    "lo": -0.0364,
+    "hi": 0.0192,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "probeA",
+    "dev_choice": "abort q0.25 N2 t3 probeA",
+    "dev_gain": -0.0018,
+    "eval_gain": -0.0105,
+    "lo": -0.0503,
+    "hi": 0.0074,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "tokconf",
+    "dev_choice": "abort q0.25 N2 t3 tokconf",
+    "dev_gain": 0.0004,
+    "eval_gain": -0.0327,
+    "lo": -0.0682,
+    "hi": -0.0137,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "random",
+    "dev_choice": "abort q0.25 N2 t5 random",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0032,
+    "lo": -0.0296,
+    "hi": 0.0043,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "probeB",
+    "dev_choice": "abort q0.25 N2 t3 probeB",
+    "dev_gain": 0.0008,
+    "eval_gain": -0.0169,
+    "lo": -0.0512,
+    "hi": -0.0007,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "trouble",
+    "dev_choice": "abort q0.25 N2 t5 trouble",
+    "dev_gain": 0.0044,
+    "eval_gain": 0.0021,
+    "lo": -0.0269,
+    "hi": 0.0177,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "ptrue",
+    "dev_choice": "abort q0.25 N2 t5 ptrue",
+    "dev_gain": 0.0181,
+    "eval_gain": -0.0124,
+    "lo": -0.0382,
+    "hi": -0.0012,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "oracle",
+    "dev_choice": "abort q0.5 N2 t1 oracle",
+    "dev_gain": 0.0656,
+    "eval_gain": 0.0684,
+    "lo": 0.0265,
+    "hi": 0.1142,
+    "sig": "+"
+   },
+   {
+    "family": "cascade",
+    "signal": "tokconf",
+    "dev_choice": "cascade r0.95 tokconf",
+    "dev_gain": -0.0186,
+    "eval_gain": -0.013,
+    "lo": -0.0293,
+    "hi": -0.0024,
+    "sig": "-"
+   },
+   {
+    "family": "cascade",
+    "signal": "surface",
+    "dev_choice": "cascade r0.95 surface",
+    "dev_gain": -0.0072,
+    "eval_gain": -0.0048,
+    "lo": -0.0196,
+    "hi": 0.0056,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeA",
+    "dev_choice": "cascade r0.95 probeA",
+    "dev_gain": -0.0041,
+    "eval_gain": 0.004,
+    "lo": -0.0058,
+    "hi": 0.0107,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "trouble",
+    "dev_choice": "cascade r0.9 trouble",
+    "dev_gain": -0.0009,
+    "eval_gain": -0.0016,
+    "lo": -0.0138,
+    "hi": 0.0068,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeB",
+    "dev_choice": "cascade r0.95 probeB",
+    "dev_gain": -0.0002,
+    "eval_gain": -0.0004,
+    "lo": -0.0127,
+    "hi": 0.0085,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeA",
+    "dev_choice": "cascade+restart N2 r0.9 probeA",
+    "dev_gain": -0.0104,
+    "eval_gain": -0.0112,
+    "lo": -0.0465,
+    "hi": 0.0089,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "trouble",
+    "dev_choice": "cascade+restart N1 r0.9 trouble",
+    "dev_gain": -0.0074,
+    "eval_gain": -0.0102,
+    "lo": -0.0402,
+    "hi": 0.017,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeB",
+    "dev_choice": "cascade+restart N2 r0.95 probeB",
+    "dev_gain": -0.0027,
+    "eval_gain": -0.0062,
+    "lo": -0.037,
+    "hi": 0.0207,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "tokconf",
+    "dev_choice": "cascade+restart N2 r0.9 tokconf",
+    "dev_gain": 0.0054,
+    "eval_gain": -0.0018,
+    "lo": -0.0401,
+    "hi": 0.0176,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "surface",
+    "dev_choice": "cascade+restart N2 r0.9 surface",
+    "dev_gain": 0.0262,
+    "eval_gain": -0.0204,
+    "lo": -0.05,
+    "hi": 0.0046,
+    "sig": "~0"
+   }
+  ],
+  "uncached": [
+   {
+    "family": "prune",
+    "signal": "random",
+    "dev_choice": "prune k8 m4 t2 random",
+    "dev_gain": -0.0094,
+    "eval_gain": -0.0169,
+    "lo": -0.0534,
+    "hi": -0.006,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "surface",
+    "dev_choice": "prune k8 m2 t5 surface",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0075,
+    "lo": -0.0636,
+    "hi": 0.0259,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "trouble",
+    "dev_choice": "prune k8 m2 t5 trouble",
+    "dev_gain": 0.0063,
+    "eval_gain": 0.023,
+    "lo": -0.0085,
+    "hi": 0.0356,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "ptrue",
+    "dev_choice": "prune k8 m4 t5 ptrue",
+    "dev_gain": 0.0069,
+    "eval_gain": 0.0008,
+    "lo": -0.0301,
+    "hi": 0.018,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "probeB",
+    "dev_choice": "prune k8 m4 t1 probeB",
+    "dev_gain": 0.0119,
+    "eval_gain": 0.0057,
+    "lo": -0.0331,
+    "hi": 0.024,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "verbal",
+    "dev_choice": "prune k8 m2 t5 verbal",
+    "dev_gain": 0.014,
+    "eval_gain": 0.0085,
+    "lo": -0.022,
+    "hi": 0.0218,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "tokconf",
+    "dev_choice": "prune k8 m4 t3 tokconf",
+    "dev_gain": 0.0142,
+    "eval_gain": 0.0005,
+    "lo": -0.028,
+    "hi": 0.0143,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "probeA",
+    "dev_choice": "prune k8 m4 t3 probeA",
+    "dev_gain": 0.0149,
+    "eval_gain": -0.0086,
+    "lo": -0.0557,
+    "hi": 0.0109,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "oracle",
+    "dev_choice": "prune k8 m2 t2 oracle",
+    "dev_gain": 0.0582,
+    "eval_gain": 0.106,
+    "lo": 0.0451,
+    "hi": 0.1596,
+    "sig": "+"
+   },
+   {
+    "family": "abort",
+    "signal": "verbal",
+    "dev_choice": "abort q0.25 N2 t5 verbal",
+    "dev_gain": -0.0075,
+    "eval_gain": -0.0079,
+    "lo": -0.0527,
+    "hi": 0.0122,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "surface",
+    "dev_choice": "abort q0.25 N2 t5 surface",
+    "dev_gain": -0.002,
+    "eval_gain": -0.0176,
+    "lo": -0.0724,
+    "hi": 0.0111,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "probeA",
+    "dev_choice": "abort q0.25 N2 t3 probeA",
+    "dev_gain": -0.0018,
+    "eval_gain": -0.0301,
+    "lo": -0.0856,
+    "hi": -0.0002,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "tokconf",
+    "dev_choice": "abort q0.25 N2 t3 tokconf",
+    "dev_gain": 0.0004,
+    "eval_gain": -0.0422,
+    "lo": -0.0907,
+    "hi": -0.0151,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "random",
+    "dev_choice": "abort q0.25 N2 t5 random",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0377,
+    "lo": -0.0894,
+    "hi": -0.01,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "probeB",
+    "dev_choice": "abort q0.25 N2 t3 probeB",
+    "dev_gain": 0.0008,
+    "eval_gain": -0.0311,
+    "lo": -0.0807,
+    "hi": -0.0028,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "trouble",
+    "dev_choice": "abort q0.25 N2 t5 trouble",
+    "dev_gain": 0.0044,
+    "eval_gain": -0.0237,
+    "lo": -0.074,
+    "hi": 0.0023,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "ptrue",
+    "dev_choice": "abort q0.25 N2 t5 ptrue",
+    "dev_gain": 0.0181,
+    "eval_gain": -0.0304,
+    "lo": -0.0775,
+    "hi": -0.0106,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "oracle",
+    "dev_choice": "abort q0.5 N2 t1 oracle",
+    "dev_gain": 0.0656,
+    "eval_gain": 0.1059,
+    "lo": 0.0407,
+    "hi": 0.1657,
+    "sig": "+"
+   },
+   {
+    "family": "cascade",
+    "signal": "tokconf",
+    "dev_choice": "cascade r0.95 tokconf",
+    "dev_gain": -0.0186,
+    "eval_gain": -0.0221,
+    "lo": -0.0391,
+    "hi": -0.009,
+    "sig": "-"
+   },
+   {
+    "family": "cascade",
+    "signal": "surface",
+    "dev_choice": "cascade r0.95 surface",
+    "dev_gain": -0.0072,
+    "eval_gain": -0.0129,
+    "lo": -0.0295,
+    "hi": 0.0003,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeA",
+    "dev_choice": "cascade r0.95 probeA",
+    "dev_gain": -0.0041,
+    "eval_gain": -0.0046,
+    "lo": -0.0142,
+    "hi": 0.0037,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "trouble",
+    "dev_choice": "cascade r0.9 trouble",
+    "dev_gain": -0.0009,
+    "eval_gain": -0.0102,
+    "lo": -0.0234,
+    "hi": -0.0003,
+    "sig": "-"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeB",
+    "dev_choice": "cascade r0.95 probeB",
+    "dev_gain": -0.0002,
+    "eval_gain": -0.0057,
+    "lo": -0.0193,
+    "hi": 0.0032,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeA",
+    "dev_choice": "cascade+restart N2 r0.9 probeA",
+    "dev_gain": -0.0104,
+    "eval_gain": -0.0235,
+    "lo": -0.0726,
+    "hi": 0.0032,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "trouble",
+    "dev_choice": "cascade+restart N1 r0.9 trouble",
+    "dev_gain": -0.0074,
+    "eval_gain": -0.0412,
+    "lo": -0.0836,
+    "hi": -0.0112,
+    "sig": "-"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeB",
+    "dev_choice": "cascade+restart N2 r0.95 probeB",
+    "dev_gain": -0.0027,
+    "eval_gain": 0.0043,
+    "lo": -0.038,
+    "hi": 0.0261,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "tokconf",
+    "dev_choice": "cascade+restart N2 r0.9 tokconf",
+    "dev_gain": 0.0054,
+    "eval_gain": -0.0221,
+    "lo": -0.0794,
+    "hi": 0.0094,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "surface",
+    "dev_choice": "cascade+restart N2 r0.9 surface",
+    "dev_gain": 0.0262,
+    "eval_gain": -0.0122,
+    "lo": -0.0663,
+    "hi": 0.0184,
+    "sig": "~0"
+   }
+  ],
+  "generated": [
+   {
+    "family": "prune",
+    "signal": "random",
+    "dev_choice": "prune k8 m4 t2 random",
+    "dev_gain": -0.0094,
+    "eval_gain": -0.0211,
+    "lo": -0.0464,
+    "hi": -0.0075,
+    "sig": "-"
+   },
+   {
+    "family": "prune",
+    "signal": "surface",
+    "dev_choice": "prune k8 m2 t5 surface",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0156,
+    "lo": -0.0606,
+    "hi": 0.0169,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "trouble",
+    "dev_choice": "prune k8 m2 t5 trouble",
+    "dev_gain": 0.0063,
+    "eval_gain": 0.0143,
+    "lo": -0.0178,
+    "hi": 0.034,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "ptrue",
+    "dev_choice": "prune k8 m4 t5 ptrue",
+    "dev_gain": 0.0069,
+    "eval_gain": -0.0003,
+    "lo": -0.0312,
+    "hi": 0.0221,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "probeB",
+    "dev_choice": "prune k8 m4 t1 probeB",
+    "dev_gain": 0.0119,
+    "eval_gain": 0.0032,
+    "lo": -0.0286,
+    "hi": 0.0266,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "verbal",
+    "dev_choice": "prune k8 m2 t5 verbal",
+    "dev_gain": 0.014,
+    "eval_gain": 0.0063,
+    "lo": -0.0282,
+    "hi": 0.0286,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "tokconf",
+    "dev_choice": "prune k8 m4 t3 tokconf",
+    "dev_gain": 0.0142,
+    "eval_gain": -0.0048,
+    "lo": -0.0258,
+    "hi": 0.0141,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "probeA",
+    "dev_choice": "prune k8 m4 t3 probeA",
+    "dev_gain": 0.0149,
+    "eval_gain": -0.0137,
+    "lo": -0.0495,
+    "hi": 0.0085,
+    "sig": "~0"
+   },
+   {
+    "family": "prune",
+    "signal": "oracle",
+    "dev_choice": "prune k8 m2 t2 oracle",
+    "dev_gain": 0.0582,
+    "eval_gain": 0.1083,
+    "lo": 0.0506,
+    "hi": 0.1572,
+    "sig": "+"
+   },
+   {
+    "family": "abort",
+    "signal": "verbal",
+    "dev_choice": "abort q0.25 N2 t5 verbal",
+    "dev_gain": -0.0075,
+    "eval_gain": 0.0046,
+    "lo": -0.0286,
+    "hi": 0.0241,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "surface",
+    "dev_choice": "abort q0.25 N2 t5 surface",
+    "dev_gain": -0.002,
+    "eval_gain": -0.0076,
+    "lo": -0.0512,
+    "hi": 0.0197,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "probeA",
+    "dev_choice": "abort q0.25 N2 t3 probeA",
+    "dev_gain": -0.0018,
+    "eval_gain": -0.0193,
+    "lo": -0.064,
+    "hi": 0.0071,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "tokconf",
+    "dev_choice": "abort q0.25 N2 t3 tokconf",
+    "dev_gain": 0.0004,
+    "eval_gain": -0.0328,
+    "lo": -0.0729,
+    "hi": -0.0099,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "random",
+    "dev_choice": "abort q0.25 N2 t5 random",
+    "dev_gain": 0.0006,
+    "eval_gain": -0.0254,
+    "lo": -0.0637,
+    "hi": -0.0025,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "probeB",
+    "dev_choice": "abort q0.25 N2 t3 probeB",
+    "dev_gain": 0.0008,
+    "eval_gain": -0.0213,
+    "lo": -0.0609,
+    "hi": 0.005,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "trouble",
+    "dev_choice": "abort q0.25 N2 t5 trouble",
+    "dev_gain": 0.0044,
+    "eval_gain": -0.0135,
+    "lo": -0.0513,
+    "hi": 0.0097,
+    "sig": "~0"
+   },
+   {
+    "family": "abort",
+    "signal": "ptrue",
+    "dev_choice": "abort q0.25 N2 t5 ptrue",
+    "dev_gain": 0.0181,
+    "eval_gain": -0.0192,
+    "lo": -0.0523,
+    "hi": -0.0028,
+    "sig": "-"
+   },
+   {
+    "family": "abort",
+    "signal": "oracle",
+    "dev_choice": "abort q0.5 N2 t1 oracle",
+    "dev_gain": 0.0656,
+    "eval_gain": 0.1159,
+    "lo": 0.0554,
+    "hi": 0.18,
+    "sig": "+"
+   },
+   {
+    "family": "cascade",
+    "signal": "tokconf",
+    "dev_choice": "cascade r0.95 tokconf",
+    "dev_gain": -0.0186,
+    "eval_gain": -0.0174,
+    "lo": -0.0343,
+    "hi": -0.005,
+    "sig": "-"
+   },
+   {
+    "family": "cascade",
+    "signal": "surface",
+    "dev_choice": "cascade r0.95 surface",
+    "dev_gain": -0.0072,
+    "eval_gain": -0.0091,
+    "lo": -0.0249,
+    "hi": 0.0036,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeA",
+    "dev_choice": "cascade r0.95 probeA",
+    "dev_gain": -0.0041,
+    "eval_gain": -0.0001,
+    "lo": -0.0095,
+    "hi": 0.0083,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "trouble",
+    "dev_choice": "cascade r0.9 trouble",
+    "dev_gain": -0.0009,
+    "eval_gain": -0.0053,
+    "lo": -0.0179,
+    "hi": 0.0045,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade",
+    "signal": "probeB",
+    "dev_choice": "cascade r0.95 probeB",
+    "dev_gain": -0.0002,
+    "eval_gain": -0.0011,
+    "lo": -0.014,
+    "hi": 0.0077,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeA",
+    "dev_choice": "cascade+restart N2 r0.9 probeA",
+    "dev_gain": -0.0104,
+    "eval_gain": -0.0146,
+    "lo": -0.057,
+    "hi": 0.0118,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "trouble",
+    "dev_choice": "cascade+restart N1 r0.9 trouble",
+    "dev_gain": -0.0074,
+    "eval_gain": -0.0245,
+    "lo": -0.0578,
+    "hi": 0.0024,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "probeB",
+    "dev_choice": "cascade+restart N2 r0.95 probeB",
+    "dev_gain": -0.0027,
+    "eval_gain": 0.011,
+    "lo": -0.0259,
+    "hi": 0.034,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "tokconf",
+    "dev_choice": "cascade+restart N2 r0.9 tokconf",
+    "dev_gain": 0.0054,
+    "eval_gain": -0.0131,
+    "lo": -0.0582,
+    "hi": 0.0156,
+    "sig": "~0"
+   },
+   {
+    "family": "cascade_restart",
+    "signal": "surface",
+    "dev_choice": "cascade+restart N2 r0.9 surface",
+    "dev_gain": 0.0262,
+    "eval_gain": -0.0031,
+    "lo": -0.0458,
+    "hi": 0.0234,
+    "sig": "~0"
+   }
+  ]
+ }
+}

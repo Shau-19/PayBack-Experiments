@@ -1,0 +1,7 @@
+domain,week,tasks,dev,eval,attempts per task,success,signals
+TextCraft · any,1,250,50,200,8,0.655,"ptrue, verbal, trouble"
+MuSiQue · vote,1,250,50,200,8,0.308,"ptrue, verbal, trouble"
+MuSiQue · any,1,250,50,200,8,0.308,"ptrue, verbal, trouble"
+SWE · llama-405b,2,96,19,77,8,0.251,"trouble, progress"
+SWE · llama-70b,2,500,100,400,8,0.112,"trouble, progress"
+SWE · llama-8b,2,500,100,400,4,0.074,"trouble, progress"

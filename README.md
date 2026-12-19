@@ -62,7 +62,12 @@ Each lock file holds the dev-set choices, and its SHA-256 was printed before any
 | Study 3, Llama-3.2-3B, AgentGym (pre-registered) | `e4_lock_llama32_3b_ag_20261214_1502.json` | `be658b390b2f194d66a3ca1d16da07f7794d5a164d49acd42b29c50c57c8ec5d` |
 | Study 3, Qwen-2.5-7B, AgentGym (corrected) | `e4_lock_qwen25_7b_ag_20261214_1630.json` | `8ef8ebbabf8da7738eee4d04d5c66377c961dd2fc29c05a57ea1208193ebbbcb` |
 
-**Deviation.** A first Qwen-2.5-7B AgentGym lock (`e4_lock_qwen25_7b_ag_20261214_1419.json`, `21669d46...`) was built on a run file that reached Drive incomplete (760 of 1,600 runs). It is superseded by a fresh run (`r2`) and the corrected lock above. No number in the paper comes from the superseded lock.
+**Deviations.** Three void lock files are kept in `locks/superseded/`:
+
+- an empty first Week 2 lock (the parser read 0 agent actions, so nothing was locked);
+- two identical Qwen-2.5-7B AgentGym locks (`21669d46...`), built on a run file that reached Drive incomplete (760 of 1,600 runs) and replaced by a fresh run (`r2`) and the corrected lock above.
+
+No number in the paper comes from them. `locks/README.md` gives the details.
 
 ## Data sources
 

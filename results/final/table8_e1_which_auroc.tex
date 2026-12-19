@@ -1,0 +1,11 @@
+\begin{tabular}{lrrlrrrllrr}
+\toprule
+ & pooled AUROC & within-task AUROC & prune replay & prune theory (within) & prune theory (pooled) & prune ok & restart replay & abort replay & abort closed form & abort ok \\
+λ &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+0.000000 & 0.749000 & 0.751000 & +0.0184 ± 0.0024 & 0.021300 & 0.021100 & True & +0.0236 ± 0.0028 & +0.0230 ± 0.0011 & 0.022900 & True \\
+0.500000 & 0.838000 & 0.751000 & +0.0184 ± 0.0024 & 0.021300 & 0.039500 & True & +0.0018 ± 0.0031 & +0.0398 ± 0.0010 & 0.040400 & True \\
+1.000000 & 0.872000 & 0.751000 & +0.0184 ± 0.0024 & 0.021300 & 0.045000 & True & -0.0407 ± 0.0049 & +0.0453 ± 0.0011 & 0.045800 & True \\
+2.000000 & 0.882000 & 0.751000 & +0.0184 ± 0.0024 & 0.021300 & 0.046600 & True & -0.1080 ± 0.0072 & +0.0476 ± 0.0013 & 0.048000 & True \\
+\bottomrule
+\end{tabular}

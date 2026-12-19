@@ -1,0 +1,57 @@
+{
+ "pred_hash": "f219fb373f0c5860ad9be553a90f8bcf1a8bb0a95e28b44d0cfa7cda1af9e45e",
+ "pred": {
+  "monitor_arm": {
+   "name": "prune",
+   "k": 6,
+   "t": 5,
+   "m": 3
+  },
+  "plain_n_star": 4.899116134177061,
+  "pred_success_monitor": [
+   0.6711111111111111,
+   0.6021944444444445,
+   0.7433333333333333
+  ],
+  "pred_success_plain": [
+   0.6629328795940921,
+   0.5960947187406893,
+   0.7353568602571793
+  ],
+  "pred_usd_per_question": 0.003316289200000001,
+  "pred_gain_vs_plain": [
+   0.008178231517018908,
+   -0.015715598955589445,
+   0.03260170172584162
+  ],
+  "pred_gain_vs_fair": [
+   -0.0028191457318568203,
+   -0.03366958104050368,
+   0.022175476923076757
+  ]
+ },
+ "live_gain": [
+  0.020202020202020204,
+  -0.025252525252525252,
+  0.06565656565656566
+ ],
+ "per_arm": [
+  {
+   "arm": "monitor",
+   "live_success": "0.662 [0.596,0.732]",
+   "predicted": "0.671 [0.602,0.743]",
+   "gap (live - predicted)": -0.009,
+   "live_usd/question": 0.00327,
+   "live_seconds": 14.9
+  },
+  {
+   "arm": "plain",
+   "live_success": "0.641 [0.576,0.707]",
+   "predicted": "0.663 [0.596,0.735]",
+   "gap (live - predicted)": -0.022,
+   "live_usd/question": 0.00327,
+   "live_seconds": 14.3
+  }
+ ],
+ "n_paired": 198
+}

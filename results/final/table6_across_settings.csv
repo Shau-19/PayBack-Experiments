@@ -1,0 +1,27 @@
+family,signal,mean gain,lo,hi,settings with CI > 0
+prune,probeA,-0.0329,-0.0487,-0.0185,0/4
+prune,probeB,-0.0124,-0.0253,-0.0009,0/4
+prune,surface,-0.0153,-0.0273,-0.0041,0/4
+prune,ptrue,-0.0223,-0.0368,-0.0089,0/4
+prune,verbal,-0.0138,-0.0279,-0.0006,0/4
+prune,tokconf,-0.0348,-0.0504,-0.0206,0/4
+prune,trouble,-0.0144,-0.0262,-0.0039,0/4
+prune,oracle,0.0869,0.0722,0.1008,4/4
+abort,probeA,-0.0221,-0.0394,-0.011,0/4
+abort,probeB,-0.0261,-0.0446,-0.0113,0/4
+abort,surface,-0.0225,-0.0466,-0.0058,0/4
+abort,ptrue,-0.0302,-0.0483,-0.0199,0/4
+abort,verbal,-0.0208,-0.0412,-0.0085,0/4
+abort,tokconf,-0.0318,-0.0531,-0.0163,0/4
+abort,trouble,0.0102,-0.0027,0.0174,1/4
+abort,oracle,0.0628,0.0412,0.0903,3/4
+cascade,probeA,0.0003,-0.0092,0.0083,0/4
+cascade,probeB,0.0185,0.0067,0.0264,2/4
+cascade,surface,0.0032,-0.0056,0.0101,1/4
+cascade,tokconf,-0.0074,-0.0143,-0.0021,0/4
+cascade,trouble,0.0071,-0.0002,0.0126,1/4
+cascade_restart,probeA,-0.036,-0.055,-0.0203,0/4
+cascade_restart,probeB,-0.0129,-0.0291,0.002,0/4
+cascade_restart,surface,-0.0382,-0.0708,-0.0082,0/4
+cascade_restart,tokconf,-0.0134,-0.0326,0.0,0/4
+cascade_restart,trouble,-0.0024,-0.0147,0.0078,1/4

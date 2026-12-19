@@ -1,0 +1,25 @@
+domain,regime,family,new (E4 frontier),old (Weeks 1-2)
+MuSiQue · any,cached,abort,0+ / 6− of 15,0+ / 6− of 15
+MuSiQue · any,cached,prune,0+ / 4− of 15,0+ / 4− of 15
+MuSiQue · any,uncached,abort,0+ / 7− of 15,0+ / 1− of 15
+MuSiQue · any,uncached,prune,1+ / 1− of 15,1+ / 0− of 15
+MuSiQue · vote,cached,abort,0+ / 3− of 15,0+ / 3− of 15
+MuSiQue · vote,cached,prune,0+ / 1− of 15,0+ / 0− of 15
+MuSiQue · vote,uncached,abort,4+ / 1− of 15,4+ / 0− of 15
+MuSiQue · vote,uncached,prune,0+ / 1− of 15,0+ / 1− of 15
+SWE · llama-405b,cached,abort,0+ / 8− of 12,1+ / 0− of 12
+SWE · llama-405b,cached,prune,0+ / 3− of 12,1+ / 2− of 12
+SWE · llama-405b,uncached,abort,0+ / 12− of 12,5+ / 0− of 12
+SWE · llama-405b,uncached,prune,0+ / 3− of 12,3+ / 2− of 12
+SWE · llama-70b,cached,abort,0+ / 9− of 12,0+ / 0− of 12
+SWE · llama-70b,cached,prune,3+ / 4− of 12,3+ / 2− of 12
+SWE · llama-70b,uncached,abort,0+ / 12− of 12,4+ / 0− of 12
+SWE · llama-70b,uncached,prune,2+ / 7− of 12,5+ / 0− of 12
+SWE · llama-8b,cached,abort,0+ / 2− of 12,1+ / 0− of 12
+SWE · llama-8b,cached,prune,0+ / 3− of 12,0+ / 3− of 12
+SWE · llama-8b,uncached,abort,0+ / 12− of 12,0+ / 0− of 12
+SWE · llama-8b,uncached,prune,0+ / 4− of 12,2+ / 0− of 12
+TextCraft · any,cached,abort,0+ / 10− of 15,0+ / 10− of 15
+TextCraft · any,cached,prune,0+ / 7− of 15,0+ / 7− of 15
+TextCraft · any,uncached,abort,0+ / 2− of 15,1+ / 2− of 15
+TextCraft · any,uncached,prune,0+ / 0− of 15,0+ / 0− of 15

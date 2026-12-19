@@ -1,0 +1,163 @@
+,domain,regime,family,signal,dev_choice,gain,lo,hi,sig
+0,TextCraft · any,cached,prune,random,prune k4 m2 t8 random,-0.0337,-0.0453,-0.0234,-
+1,TextCraft · any,cached,prune,ptrue,prune k8 m4 t8 ptrue,-0.0243,-0.0477,-0.0052,-
+2,TextCraft · any,cached,prune,verbal,prune k8 m4 t8 verbal,-0.0146,-0.0351,0.0005,~0
+3,TextCraft · any,cached,prune,trouble,prune k8 m4 t3 trouble,-0.0168,-0.0345,0.0004,~0
+4,TextCraft · any,cached,prune,oracle,prune k8 m1 t1 oracle,0.0406,0.0249,0.0595,+
+5,TextCraft · any,cached,abort,random,abort q0.25 N1 t8 random,-0.0238,-0.036,-0.0115,-
+6,TextCraft · any,cached,abort,ptrue,abort q0.25 N1 t5 ptrue,-0.0189,-0.0378,0.0008,~0
+7,TextCraft · any,cached,abort,verbal,abort q0.5 N2 t8 verbal,0.009,-0.0153,0.0306,~0
+8,TextCraft · any,cached,abort,trouble,abort q0.25 N2 t3 trouble,-0.0139,-0.0316,0.0004,~0
+9,TextCraft · any,cached,abort,oracle,abort q0.5 N2 t2 oracle,0.0617,0.0304,0.0932,+
+10,TextCraft · any,cached,abort1,random,abort1 q0.25 t8 random,-0.0077,-0.0182,-0.0003,-
+11,TextCraft · any,cached,abort1,ptrue,abort1 q0.5 t8 ptrue,0.0329,0.0172,0.0464,+
+12,TextCraft · any,cached,abort1,trouble,abort1 q0.25 t2 trouble,0.0108,-0.0119,0.0319,~0
+13,TextCraft · any,cached,abort1,verbal,abort1 q0.5 t8 verbal,0.0267,0.0125,0.0397,+
+14,TextCraft · any,cached,abort1,oracle,abort1 q0.25 t1 oracle,0.1669,0.1507,0.1757,+
+15,TextCraft · any,uncached,prune,random,prune k4 m2 t8 random,-0.0207,-0.03,-0.0126,-
+16,TextCraft · any,uncached,prune,ptrue,prune k8 m4 t8 ptrue,-0.0011,-0.0187,0.0125,~0
+17,TextCraft · any,uncached,prune,verbal,prune k8 m4 t8 verbal,-0.0064,-0.0248,0.0092,~0
+18,TextCraft · any,uncached,prune,trouble,prune k8 m4 t3 trouble,0.001,-0.0153,0.0175,~0
+19,TextCraft · any,uncached,prune,oracle,prune k8 m1 t1 oracle,0.1913,0.1524,0.236,+
+20,TextCraft · any,uncached,abort,random,abort q0.25 N1 t8 random,-0.0046,-0.0165,0.0085,~0
+21,TextCraft · any,uncached,abort,ptrue,abort q0.25 N1 t5 ptrue,0.0039,-0.0153,0.024,~0
+22,TextCraft · any,uncached,abort,verbal,abort q0.5 N2 t8 verbal,0.0337,0.0109,0.0616,+
+23,TextCraft · any,uncached,abort,trouble,abort q0.25 N2 t3 trouble,0.0199,-0.001,0.0402,~0
+24,TextCraft · any,uncached,abort,oracle,abort q0.5 N2 t2 oracle,0.2751,0.2352,0.3162,+
+25,TextCraft · any,uncached,abort1,random,abort1 q0.25 t8 random,-0.0035,-0.0073,0.0003,~0
+26,TextCraft · any,uncached,abort1,ptrue,abort1 q0.5 t8 ptrue,0.0372,0.0234,0.0525,+
+27,TextCraft · any,uncached,abort1,trouble,abort1 q0.25 t2 trouble,0.0095,-0.0171,0.035,~0
+28,TextCraft · any,uncached,abort1,verbal,abort1 q0.5 t8 verbal,0.0343,0.02,0.0489,+
+29,TextCraft · any,uncached,abort1,oracle,abort1 q0.25 t1 oracle,0.1549,0.128,0.1802,+
+30,MuSiQue · vote,cached,prune,ptrue,prune k4 m1 t2 ptrue,-0.0145,-0.0335,0.0029,~0
+31,MuSiQue · vote,cached,prune,verbal,prune k4 m1 t1 verbal,-0.0182,-0.0422,0.0033,~0
+32,MuSiQue · vote,cached,prune,random,prune k4 m1 t5 random,-0.0023,-0.0135,0.0029,~0
+33,MuSiQue · vote,cached,prune,trouble,prune k4 m1 t8 trouble,0.0025,-0.0109,0.0084,~0
+34,MuSiQue · vote,cached,prune,oracle,prune k8 m1 t1 oracle,0.1086,0.071,0.144,+
+35,MuSiQue · vote,cached,abort,random,abort q0.5 N1 t5 random,0.003,-0.0051,0.0101,~0
+36,MuSiQue · vote,cached,abort,trouble,abort q0.5 N3 t5 trouble,-0.0121,-0.0362,-0.0001,-
+37,MuSiQue · vote,cached,abort,ptrue,abort q0.25 N1 t3 ptrue,0.0055,-0.0107,0.0162,~0
+38,MuSiQue · vote,cached,abort,verbal,abort q0.5 N1 t5 verbal,-0.0001,-0.02,0.0172,~0
+39,MuSiQue · vote,cached,abort,oracle,abort q0.5 N1 t2 oracle,0.0493,0.0315,0.0673,+
+40,MuSiQue · vote,cached,abort1,random,abort1 q0.25 t8 random,-0.0023,-0.0058,0.0001,~0
+41,MuSiQue · vote,cached,abort1,trouble,abort1 q0.5 t8 trouble,-0.0022,-0.0101,0.0043,~0
+42,MuSiQue · vote,cached,abort1,verbal,abort1 q0.5 t5 verbal,0.0113,0.0012,0.0223,+
+43,MuSiQue · vote,cached,abort1,ptrue,abort1 q0.5 t2 ptrue,0.0278,0.0025,0.0535,+
+44,MuSiQue · vote,cached,abort1,oracle,abort1 q0.5 t1 oracle,0.104,0.0853,0.1245,+
+45,MuSiQue · vote,uncached,prune,ptrue,prune k4 m1 t2 ptrue,0.0006,-0.0169,0.0146,~0
+46,MuSiQue · vote,uncached,prune,verbal,prune k4 m1 t1 verbal,-0.0006,-0.0216,0.0174,~0
+47,MuSiQue · vote,uncached,prune,random,prune k4 m1 t5 random,-0.0009,-0.0163,0.0065,~0
+48,MuSiQue · vote,uncached,prune,trouble,prune k4 m1 t8 trouble,0.0037,-0.012,0.0114,~0
+49,MuSiQue · vote,uncached,prune,oracle,prune k8 m1 t1 oracle,0.1242,0.0869,0.1611,+
+50,MuSiQue · vote,uncached,abort,random,abort q0.5 N1 t5 random,0.0048,-0.0051,0.0119,~0
+51,MuSiQue · vote,uncached,abort,trouble,abort q0.5 N3 t5 trouble,-0.004,-0.022,0.0048,~0
+52,MuSiQue · vote,uncached,abort,ptrue,abort q0.25 N1 t3 ptrue,0.006,-0.0081,0.0174,~0
+53,MuSiQue · vote,uncached,abort,verbal,abort q0.5 N1 t5 verbal,0.0095,-0.0114,0.0259,~0
+54,MuSiQue · vote,uncached,abort,oracle,abort q0.5 N1 t2 oracle,0.065,0.0435,0.0869,+
+55,MuSiQue · vote,uncached,abort1,random,abort1 q0.25 t8 random,0.0003,-0.002,0.002,~0
+56,MuSiQue · vote,uncached,abort1,trouble,abort1 q0.5 t8 trouble,0.001,-0.0059,0.0064,~0
+57,MuSiQue · vote,uncached,abort1,verbal,abort1 q0.5 t5 verbal,0.0053,-0.0049,0.0142,~0
+58,MuSiQue · vote,uncached,abort1,ptrue,abort1 q0.5 t2 ptrue,-0.0212,-0.0464,0.0044,~0
+59,MuSiQue · vote,uncached,abort1,oracle,abort1 q0.5 t1 oracle,0.0517,0.0362,0.0744,+
+60,MuSiQue · any,cached,prune,random,prune k8 m2 t8 random,-0.0123,-0.029,0.0009,~0
+61,MuSiQue · any,cached,prune,trouble,prune k8 m4 t1 trouble,-0.0123,-0.023,-0.0034,-
+62,MuSiQue · any,cached,prune,ptrue,prune k4 m1 t5 ptrue,-0.0062,-0.0198,0.0055,~0
+63,MuSiQue · any,cached,prune,verbal,prune k8 m2 t1 verbal,-0.0278,-0.0571,-0.0013,-
+64,MuSiQue · any,cached,prune,oracle,prune k4 m1 t1 oracle,0.0448,0.031,0.0599,+
+65,MuSiQue · any,cached,abort,random,abort q0.25 N1 t8 random,0.0015,-0.0063,0.0086,~0
+66,MuSiQue · any,cached,abort,ptrue,abort q0.25 N3 t5 ptrue,-0.0078,-0.0221,0.0028,~0
+67,MuSiQue · any,cached,abort,trouble,abort q0.5 N3 t5 trouble,-0.0142,-0.0333,0.0006,~0
+68,MuSiQue · any,cached,abort,verbal,abort q0.5 N3 t5 verbal,-0.0141,-0.0349,0.0026,~0
+69,MuSiQue · any,cached,abort,oracle,abort q0.5 N1 t1 oracle,0.0411,0.0211,0.061,+
+70,MuSiQue · any,cached,abort1,trouble,abort1 q0.5 t8 trouble,-0.0022,-0.01,0.0041,~0
+71,MuSiQue · any,cached,abort1,random,abort1 q0.5 t8 random,-0.0034,-0.0092,0.0006,~0
+72,MuSiQue · any,cached,abort1,verbal,abort1 q0.5 t5 verbal,0.0113,0.0012,0.0223,+
+73,MuSiQue · any,cached,abort1,ptrue,abort1 q0.5 t2 ptrue,0.0278,0.0025,0.0535,+
+74,MuSiQue · any,cached,abort1,oracle,abort1 q0.5 t1 oracle,0.1081,0.0911,0.1263,+
+75,MuSiQue · any,uncached,prune,random,prune k8 m2 t8 random,-0.0009,-0.0155,0.0083,~0
+76,MuSiQue · any,uncached,prune,trouble,prune k8 m4 t1 trouble,0.0004,-0.0147,0.0096,~0
+77,MuSiQue · any,uncached,prune,ptrue,prune k4 m1 t5 ptrue,0.0084,-0.0092,0.0151,~0
+78,MuSiQue · any,uncached,prune,verbal,prune k8 m2 t1 verbal,-0.0139,-0.049,0.0093,~0
+79,MuSiQue · any,uncached,prune,oracle,prune k4 m1 t1 oracle,0.076,0.0493,0.0982,+
+80,MuSiQue · any,uncached,abort,random,abort q0.25 N1 t8 random,-0.0122,-0.04,0.0001,~0
+81,MuSiQue · any,uncached,abort,ptrue,abort q0.25 N3 t5 ptrue,-0.0108,-0.0323,-0.0012,-
+82,MuSiQue · any,uncached,abort,trouble,abort q0.5 N3 t5 trouble,-0.0009,-0.02,0.0097,~0
+83,MuSiQue · any,uncached,abort,verbal,abort q0.5 N3 t5 verbal,-0.007,-0.0292,0.0083,~0
+84,MuSiQue · any,uncached,abort,oracle,abort q0.5 N1 t1 oracle,0.0557,0.0273,0.0781,+
+85,MuSiQue · any,uncached,abort1,trouble,abort1 q0.5 t8 trouble,0.0016,-0.0055,0.0074,~0
+86,MuSiQue · any,uncached,abort1,random,abort1 q0.5 t8 random,0.0003,-0.004,0.0018,~0
+87,MuSiQue · any,uncached,abort1,verbal,abort1 q0.5 t5 verbal,0.0053,-0.005,0.0142,~0
+88,MuSiQue · any,uncached,abort1,ptrue,abort1 q0.5 t2 ptrue,-0.0212,-0.0464,0.0044,~0
+89,MuSiQue · any,uncached,abort1,oracle,abort1 q0.5 t1 oracle,0.0492,0.0306,0.0699,+
+90,SWE · llama-405b,cached,prune,random,prune k8 m4 t20 random,0.0064,0.0,0.012,~0
+91,SWE · llama-405b,cached,prune,trouble,prune k8 m4 t20 trouble,0.0068,0.0,0.0126,~0
+92,SWE · llama-405b,cached,prune,progress,prune k8 m1 t8 progress,-0.107,-0.1776,-0.0472,-
+93,SWE · llama-405b,cached,prune,oracle,prune k8 m1 t1 oracle,0.1147,0.0674,0.1687,+
+94,SWE · llama-405b,cached,abort,random,abort q0.25 N1 t5 random,-0.0502,-0.0838,-0.0189,-
+95,SWE · llama-405b,cached,abort,trouble,abort q0.5 N1 t3 trouble,-0.0759,-0.1203,-0.0292,-
+96,SWE · llama-405b,cached,abort,oracle,abort q0.5 N1 t8 oracle,0.0292,-0.009,0.0677,~0
+97,SWE · llama-405b,cached,abort,progress,abort q0.5 N1 t12 progress,-0.0287,-0.0606,0.006,~0
+98,SWE · llama-405b,cached,abort1,random,abort1 q0.5 t20 random,-0.0002,-0.0063,0.0048,~0
+99,SWE · llama-405b,cached,abort1,progress,abort1 q0.5 t8 progress,-0.042,-0.0672,-0.0181,-
+100,SWE · llama-405b,cached,abort1,trouble,abort1 q0.5 t20 trouble,0.0086,-0.001,0.0175,~0
+101,SWE · llama-405b,cached,abort1,oracle,abort1 q0.5 t1 oracle,0.0635,0.0405,0.0845,+
+102,SWE · llama-405b,uncached,prune,random,prune k8 m4 t20 random,-0.0008,-0.0073,0.0006,~0
+103,SWE · llama-405b,uncached,prune,trouble,prune k8 m4 t20 trouble,0.0085,0.0,0.0215,~0
+104,SWE · llama-405b,uncached,prune,progress,prune k8 m1 t8 progress,-0.1136,-0.1819,-0.053,-
+105,SWE · llama-405b,uncached,prune,oracle,prune k8 m1 t1 oracle,0.0927,0.0372,0.1695,+
+106,SWE · llama-405b,uncached,abort,random,abort q0.25 N1 t5 random,-0.1763,-0.2407,-0.1215,-
+107,SWE · llama-405b,uncached,abort,trouble,abort q0.5 N1 t3 trouble,-0.1813,-0.2488,-0.1211,-
+108,SWE · llama-405b,uncached,abort,oracle,abort q0.5 N1 t8 oracle,-0.0638,-0.1093,-0.0241,-
+109,SWE · llama-405b,uncached,abort,progress,abort q0.5 N1 t12 progress,-0.1266,-0.1779,-0.0821,-
+110,SWE · llama-405b,uncached,abort1,random,abort1 q0.5 t20 random,-0.0123,-0.0188,-0.0067,-
+111,SWE · llama-405b,uncached,abort1,progress,abort1 q0.5 t8 progress,-0.062,-0.0902,-0.0362,-
+112,SWE · llama-405b,uncached,abort1,trouble,abort1 q0.5 t20 trouble,0.0004,-0.0088,0.0101,~0
+113,SWE · llama-405b,uncached,abort1,oracle,abort1 q0.5 t1 oracle,0.0179,0.0061,0.0304,+
+114,SWE · llama-70b,cached,prune,progress,prune k8 m4 t20 progress,0.0018,0.0005,0.0028,+
+115,SWE · llama-70b,cached,prune,random,prune k8 m4 t8 random,-0.0122,-0.0237,-0.0053,-
+116,SWE · llama-70b,cached,prune,trouble,prune k8 m4 t12 trouble,0.0028,-0.0046,0.0064,~0
+117,SWE · llama-70b,cached,prune,oracle,prune k8 m1 t1 oracle,0.0567,0.0408,0.0724,+
+118,SWE · llama-70b,cached,abort,random,abort q0.25 N1 t20 random,-0.0056,-0.0127,-0.0,-
+119,SWE · llama-70b,cached,abort,progress,abort q0.25 N1 t20 progress,-0.0065,-0.0144,-0.0004,-
+120,SWE · llama-70b,cached,abort,trouble,abort q0.25 N1 t12 trouble,-0.013,-0.0214,-0.0059,-
+121,SWE · llama-70b,cached,abort,oracle,abort q0.5 N1 t1 oracle,0.0225,0.0129,0.0319,+
+122,SWE · llama-70b,cached,abort1,random,abort1 q0.25 t20 random,-0.0004,-0.0022,0.0004,~0
+123,SWE · llama-70b,cached,abort1,trouble,abort1 q0.5 t20 trouble,0.0008,-0.0018,0.0032,~0
+124,SWE · llama-70b,cached,abort1,progress,abort1 q0.5 t12 progress,0.0028,-0.0025,0.0076,~0
+125,SWE · llama-70b,cached,abort1,oracle,abort1 q0.5 t1 oracle,0.0377,0.029,0.0464,+
+126,SWE · llama-70b,uncached,prune,progress,prune k8 m4 t20 progress,0.0021,0.0005,0.0044,+
+127,SWE · llama-70b,uncached,prune,random,prune k8 m4 t8 random,-0.0085,-0.016,-0.002,-
+128,SWE · llama-70b,uncached,prune,trouble,prune k8 m4 t12 trouble,0.0019,-0.0052,0.0079,~0
+129,SWE · llama-70b,uncached,prune,oracle,prune k8 m1 t1 oracle,0.0505,0.0331,0.0688,+
+130,SWE · llama-70b,uncached,abort,random,abort q0.25 N1 t20 random,-0.0509,-0.066,-0.0387,-
+131,SWE · llama-70b,uncached,abort,progress,abort q0.25 N1 t20 progress,-0.0495,-0.0649,-0.0374,-
+132,SWE · llama-70b,uncached,abort,trouble,abort q0.25 N1 t12 trouble,-0.0504,-0.0652,-0.0384,-
+133,SWE · llama-70b,uncached,abort,oracle,abort q0.5 N1 t1 oracle,-0.0187,-0.0305,-0.0085,-
+134,SWE · llama-70b,uncached,abort1,random,abort1 q0.25 t20 random,-0.0066,-0.0101,-0.0031,-
+135,SWE · llama-70b,uncached,abort1,trouble,abort1 q0.5 t20 trouble,-0.0023,-0.0054,0.0011,~0
+136,SWE · llama-70b,uncached,abort1,progress,abort1 q0.5 t12 progress,-0.0034,-0.009,0.0016,~0
+137,SWE · llama-70b,uncached,abort1,oracle,abort1 q0.5 t1 oracle,0.0106,0.0054,0.0162,+
+138,SWE · llama-8b,cached,prune,random,prune k4 m1 t20 random,0.003,-0.0046,0.0071,~0
+139,SWE · llama-8b,cached,prune,progress,prune k4 m2 t20 progress,0.0008,-0.0065,0.0056,~0
+140,SWE · llama-8b,cached,prune,trouble,prune k4 m1 t20 trouble,0.0051,-0.0032,0.0108,~0
+141,SWE · llama-8b,cached,prune,oracle,prune k4 m1 t1 oracle,0.0455,0.0303,0.0624,+
+142,SWE · llama-8b,cached,abort,random,abort q0.25 N1 t5 random,-0.0037,-0.013,0.0011,~0
+143,SWE · llama-8b,cached,abort,trouble,abort q0.5 N1 t3 trouble,-0.0107,-0.0248,-0.0012,-
+144,SWE · llama-8b,cached,abort,progress,abort q0.25 N1 t20 progress,-0.0029,-0.0125,0.0022,~0
+145,SWE · llama-8b,cached,abort,oracle,abort q0.5 N1 t1 oracle,0.0224,0.0118,0.0321,+
+146,SWE · llama-8b,cached,abort1,random,abort1 q0.5 t20 random,0.0004,-0.0015,0.0022,~0
+147,SWE · llama-8b,cached,abort1,progress,abort1 q0.25 t20 progress,0.0029,0.0008,0.0049,+
+148,SWE · llama-8b,cached,abort1,trouble,abort1 q0.5 t3 trouble,-0.0125,-0.0214,-0.0044,-
+149,SWE · llama-8b,cached,abort1,oracle,abort1 q0.5 t1 oracle,0.0268,0.0175,0.0362,+
+150,SWE · llama-8b,uncached,prune,random,prune k4 m1 t20 random,0.0002,-0.0047,0.0054,~0
+151,SWE · llama-8b,uncached,prune,progress,prune k4 m2 t20 progress,0.0015,-0.0049,0.0077,~0
+152,SWE · llama-8b,uncached,prune,trouble,prune k4 m1 t20 trouble,0.0078,0.0004,0.0169,+
+153,SWE · llama-8b,uncached,prune,oracle,prune k4 m1 t1 oracle,0.0238,0.0111,0.0398,+
+154,SWE · llama-8b,uncached,abort,random,abort q0.25 N1 t5 random,-0.0371,-0.0548,-0.0211,-
+155,SWE · llama-8b,uncached,abort,trouble,abort q0.5 N1 t3 trouble,-0.0362,-0.0565,-0.0193,-
+156,SWE · llama-8b,uncached,abort,progress,abort q0.25 N1 t20 progress,-0.0342,-0.0507,-0.0195,-
+157,SWE · llama-8b,uncached,abort,oracle,abort q0.5 N1 t1 oracle,-0.0096,-0.0245,0.0034,~0
+158,SWE · llama-8b,uncached,abort1,random,abort1 q0.5 t20 random,-0.0006,-0.0033,0.002,~0
+159,SWE · llama-8b,uncached,abort1,progress,abort1 q0.25 t20 progress,0.0006,-0.0037,0.0043,~0
+160,SWE · llama-8b,uncached,abort1,trouble,abort1 q0.5 t3 trouble,-0.0199,-0.0311,-0.0103,-
+161,SWE · llama-8b,uncached,abort1,oracle,abort1 q0.5 t1 oracle,0.0124,0.0062,0.0187,+

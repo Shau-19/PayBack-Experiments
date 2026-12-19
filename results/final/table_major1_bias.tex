@@ -1,0 +1,758 @@
+\begin{tabular}{lllllr}
+\toprule
+ & setting & regime & family & cfg & gap \\
+\midrule
+0 & Qwen-7B · ours & cached & prune & plain n1 & 0.000000 \\
+1 & Qwen-7B · ours & cached & prune & plain n10 & 0.000000 \\
+2 & Qwen-7B · ours & cached & prune & plain n11 & 0.000000 \\
+3 & Qwen-7B · ours & cached & prune & plain n12 & 0.000000 \\
+4 & Qwen-7B · ours & cached & prune & plain n13 & 0.000000 \\
+5 & Qwen-7B · ours & cached & prune & plain n14 & 0.000000 \\
+6 & Qwen-7B · ours & cached & prune & plain n15 & 0.000000 \\
+7 & Qwen-7B · ours & cached & prune & plain n16 & 0.000000 \\
+8 & Qwen-7B · ours & cached & prune & plain n2 & 0.000000 \\
+9 & Qwen-7B · ours & cached & prune & plain n3 & 0.000000 \\
+10 & Qwen-7B · ours & cached & prune & plain n4 & 0.000000 \\
+11 & Qwen-7B · ours & cached & prune & plain n5 & 0.000000 \\
+12 & Qwen-7B · ours & cached & prune & plain n6 & 0.000000 \\
+13 & Qwen-7B · ours & cached & prune & plain n7 & 0.000000 \\
+14 & Qwen-7B · ours & cached & prune & plain n8 & 0.000000 \\
+15 & Qwen-7B · ours & cached & prune & plain n9 & 0.000000 \\
+16 & Qwen-7B · ours & cached & prune & plaincap n1 T12 & 0.000000 \\
+17 & Qwen-7B · ours & cached & prune & plaincap n1 T16 & 0.000000 \\
+18 & Qwen-7B · ours & cached & prune & plaincap n2 T16 & -0.009300 \\
+19 & Qwen-7B · ours & cached & abort & seq n10 & 0.000000 \\
+20 & Qwen-7B · ours & cached & abort & seq n13 & -0.000200 \\
+21 & Qwen-7B · ours & cached & abort & seq n14 & 0.000000 \\
+22 & Qwen-7B · ours & cached & abort & seq n15 & 0.000000 \\
+23 & Qwen-7B · ours & cached & abort & seq n16 & 0.000000 \\
+24 & Qwen-7B · ours & cached & abort & seq n3 & 0.000000 \\
+25 & Qwen-7B · ours & cached & abort & seq n4 & 0.000000 \\
+26 & Qwen-7B · ours & cached & abort & seq n5 & 0.000000 \\
+27 & Qwen-7B · ours & cached & abort & seq n6 & 0.000000 \\
+28 & Qwen-7B · ours & cached & abort & seq n7 & 0.000000 \\
+29 & Qwen-7B · ours & cached & abort & seq n9 & 0.000000 \\
+30 & Qwen-7B · ours & cached & abort & seqcap n1 T12 & -0.007400 \\
+31 & Qwen-7B · ours & cached & abort & seqcap n2 T16 & -0.001400 \\
+32 & Qwen-7B · ours & cached & abort & seqcap n4 T16 & -0.015900 \\
+33 & Qwen-7B · ours & cached & abort & cap T14 & -0.001600 \\
+34 & Qwen-7B · ours & cached & cascade & plain n10 & 0.000000 \\
+35 & Qwen-7B · ours & cached & cascade & plain n11 & 0.000000 \\
+36 & Qwen-7B · ours & cached & cascade & plain n12 & 0.000000 \\
+37 & Qwen-7B · ours & cached & cascade & plain n13 & 0.000000 \\
+38 & Qwen-7B · ours & cached & cascade & plain n14 & 0.000000 \\
+39 & Qwen-7B · ours & cached & cascade & plain n15 & 0.000000 \\
+40 & Qwen-7B · ours & cached & cascade & plain n16 & 0.000000 \\
+41 & Qwen-7B · ours & cached & cascade & plain n2 & 0.000000 \\
+42 & Qwen-7B · ours & cached & cascade & plain n3 & 0.000000 \\
+43 & Qwen-7B · ours & cached & cascade & plain n4 & 0.000000 \\
+44 & Qwen-7B · ours & cached & cascade & plain n5 & 0.000000 \\
+45 & Qwen-7B · ours & cached & cascade & plain n6 & 0.000000 \\
+46 & Qwen-7B · ours & cached & cascade & plain n7 & 0.000000 \\
+47 & Qwen-7B · ours & cached & cascade & plain n8 & 0.000000 \\
+48 & Qwen-7B · ours & cached & cascade & plain n9 & 0.000000 \\
+49 & Qwen-7B · ours & cached & cascade & cap T12 & 0.000000 \\
+50 & Qwen-7B · ours & cached & cascade & cap T13 & 0.000000 \\
+51 & Qwen-7B · ours & cached & cascade & cap T14 & -0.001600 \\
+52 & Qwen-7B · ours & cached & cascade & cap T18 & -0.001600 \\
+53 & Qwen-7B · ours & cached & cascade_restart & seq n10 & 0.000000 \\
+54 & Qwen-7B · ours & cached & cascade_restart & seq n13 & -0.000200 \\
+55 & Qwen-7B · ours & cached & cascade_restart & seq n14 & 0.000000 \\
+56 & Qwen-7B · ours & cached & cascade_restart & seq n15 & 0.000000 \\
+57 & Qwen-7B · ours & cached & cascade_restart & seq n16 & 0.000000 \\
+58 & Qwen-7B · ours & cached & cascade_restart & seq n3 & 0.000000 \\
+59 & Qwen-7B · ours & cached & cascade_restart & seq n4 & 0.000000 \\
+60 & Qwen-7B · ours & cached & cascade_restart & seq n5 & 0.000000 \\
+61 & Qwen-7B · ours & cached & cascade_restart & seq n6 & 0.000000 \\
+62 & Qwen-7B · ours & cached & cascade_restart & seq n7 & 0.000000 \\
+63 & Qwen-7B · ours & cached & cascade_restart & seq n9 & 0.000000 \\
+64 & Qwen-7B · ours & cached & cascade_restart & seqcap n1 T12 & -0.007400 \\
+65 & Qwen-7B · ours & cached & cascade_restart & seqcap n2 T16 & -0.001400 \\
+66 & Qwen-7B · ours & cached & cascade_restart & seqcap n4 T16 & -0.015900 \\
+67 & Qwen-7B · ours & cached & cascade_restart & cap T14 & -0.001600 \\
+68 & Qwen-7B · ours & uncached & prune & plain n10 & 0.000000 \\
+69 & Qwen-7B · ours & uncached & prune & plain n11 & 0.000000 \\
+70 & Qwen-7B · ours & uncached & prune & plain n12 & 0.000000 \\
+71 & Qwen-7B · ours & uncached & prune & plain n13 & 0.000000 \\
+72 & Qwen-7B · ours & uncached & prune & plain n14 & 0.000000 \\
+73 & Qwen-7B · ours & uncached & prune & plain n15 & 0.000000 \\
+74 & Qwen-7B · ours & uncached & prune & plain n16 & 0.000000 \\
+75 & Qwen-7B · ours & uncached & prune & plain n5 & 0.000000 \\
+76 & Qwen-7B · ours & uncached & prune & plain n6 & 0.000000 \\
+77 & Qwen-7B · ours & uncached & prune & plain n7 & 0.000000 \\
+78 & Qwen-7B · ours & uncached & prune & plain n8 & 0.000000 \\
+79 & Qwen-7B · ours & uncached & prune & plain n9 & 0.000000 \\
+80 & Qwen-7B · ours & uncached & prune & plaincap n1 T10 & 0.000000 \\
+81 & Qwen-7B · ours & uncached & prune & plaincap n1 T12 & 0.000000 \\
+82 & Qwen-7B · ours & uncached & prune & plaincap n1 T8 & 0.000000 \\
+83 & Qwen-7B · ours & uncached & prune & plaincap n2 T12 & 0.000000 \\
+84 & Qwen-7B · ours & uncached & prune & plaincap n4 T12 & 0.000000 \\
+85 & Qwen-7B · ours & uncached & prune & plaincap n4 T16 & 0.000000 \\
+86 & Qwen-7B · ours & uncached & abort & seq n10 & 0.000000 \\
+87 & Qwen-7B · ours & uncached & abort & seq n13 & -0.000200 \\
+88 & Qwen-7B · ours & uncached & abort & seq n14 & 0.000000 \\
+89 & Qwen-7B · ours & uncached & abort & seq n15 & 0.000000 \\
+90 & Qwen-7B · ours & uncached & abort & seq n16 & 0.000000 \\
+91 & Qwen-7B · ours & uncached & abort & seq n7 & 0.000000 \\
+92 & Qwen-7B · ours & uncached & abort & seq n9 & 0.000000 \\
+93 & Qwen-7B · ours & uncached & abort & seqcap n1 T12 & -0.007600 \\
+94 & Qwen-7B · ours & uncached & abort & seqcap n2 T12 & 0.000000 \\
+95 & Qwen-7B · ours & uncached & abort & seqcap n4 T12 & 0.000000 \\
+96 & Qwen-7B · ours & uncached & abort & seqcap n4 T16 & -0.012400 \\
+97 & Qwen-7B · ours & uncached & abort & seqcap n8 T12 & 0.000000 \\
+98 & Qwen-7B · ours & uncached & abort & seqcap n8 T16 & -0.001000 \\
+99 & Qwen-7B · ours & uncached & abort & cap T10 & -0.000800 \\
+100 & Qwen-7B · ours & uncached & abort & cap T7 & -0.000700 \\
+101 & Qwen-7B · ours & uncached & abort & cap T8 & 0.000000 \\
+102 & Qwen-7B · ours & uncached & cascade & plain n10 & 0.000000 \\
+103 & Qwen-7B · ours & uncached & cascade & plain n11 & 0.000000 \\
+104 & Qwen-7B · ours & uncached & cascade & plain n12 & 0.000000 \\
+105 & Qwen-7B · ours & uncached & cascade & plain n13 & 0.000000 \\
+106 & Qwen-7B · ours & uncached & cascade & plain n14 & 0.000000 \\
+107 & Qwen-7B · ours & uncached & cascade & plain n15 & 0.000000 \\
+108 & Qwen-7B · ours & uncached & cascade & plain n16 & 0.000000 \\
+109 & Qwen-7B · ours & uncached & cascade & plain n2 & 0.000000 \\
+110 & Qwen-7B · ours & uncached & cascade & plain n3 & 0.000000 \\
+111 & Qwen-7B · ours & uncached & cascade & plain n4 & 0.000000 \\
+112 & Qwen-7B · ours & uncached & cascade & plain n5 & 0.000000 \\
+113 & Qwen-7B · ours & uncached & cascade & plain n6 & 0.000000 \\
+114 & Qwen-7B · ours & uncached & cascade & plain n7 & 0.000000 \\
+115 & Qwen-7B · ours & uncached & cascade & plain n8 & 0.000000 \\
+116 & Qwen-7B · ours & uncached & cascade & plain n9 & 0.000000 \\
+117 & Qwen-7B · ours & uncached & cascade & cap T10 & -0.000800 \\
+118 & Qwen-7B · ours & uncached & cascade & cap T12 & 0.000000 \\
+119 & Qwen-7B · ours & uncached & cascade & cap T13 & 0.000000 \\
+120 & Qwen-7B · ours & uncached & cascade & cap T14 & -0.001400 \\
+121 & Qwen-7B · ours & uncached & cascade & cap T7 & 0.000000 \\
+122 & Qwen-7B · ours & uncached & cascade & cap T8 & 0.000000 \\
+123 & Qwen-7B · ours & uncached & cascade_restart & seq n10 & 0.000000 \\
+124 & Qwen-7B · ours & uncached & cascade_restart & seq n13 & -0.000200 \\
+125 & Qwen-7B · ours & uncached & cascade_restart & seq n14 & 0.000000 \\
+126 & Qwen-7B · ours & uncached & cascade_restart & seq n15 & 0.000000 \\
+127 & Qwen-7B · ours & uncached & cascade_restart & seq n16 & 0.000000 \\
+128 & Qwen-7B · ours & uncached & cascade_restart & seq n7 & 0.000000 \\
+129 & Qwen-7B · ours & uncached & cascade_restart & seq n9 & 0.000000 \\
+130 & Qwen-7B · ours & uncached & cascade_restart & seqcap n1 T12 & -0.007600 \\
+131 & Qwen-7B · ours & uncached & cascade_restart & seqcap n2 T12 & 0.000000 \\
+132 & Qwen-7B · ours & uncached & cascade_restart & seqcap n4 T12 & 0.000000 \\
+133 & Qwen-7B · ours & uncached & cascade_restart & seqcap n4 T16 & -0.012400 \\
+134 & Qwen-7B · ours & uncached & cascade_restart & seqcap n8 T12 & 0.000000 \\
+135 & Qwen-7B · ours & uncached & cascade_restart & seqcap n8 T16 & -0.001000 \\
+136 & Qwen-7B · ours & uncached & cascade_restart & cap T10 & -0.000800 \\
+137 & Qwen-7B · ours & uncached & cascade_restart & cap T7 & -0.000700 \\
+138 & Qwen-7B · ours & uncached & cascade_restart & cap T8 & 0.000000 \\
+139 & Qwen-7B · ours & generated & prune & plain n10 & 0.000000 \\
+140 & Qwen-7B · ours & generated & prune & plain n11 & 0.000000 \\
+141 & Qwen-7B · ours & generated & prune & plain n12 & 0.000000 \\
+142 & Qwen-7B · ours & generated & prune & plain n13 & 0.000000 \\
+143 & Qwen-7B · ours & generated & prune & plain n14 & 0.000000 \\
+144 & Qwen-7B · ours & generated & prune & plain n15 & 0.000000 \\
+145 & Qwen-7B · ours & generated & prune & plain n16 & 0.000000 \\
+146 & Qwen-7B · ours & generated & prune & plain n2 & 0.000000 \\
+147 & Qwen-7B · ours & generated & prune & plain n3 & 0.000000 \\
+148 & Qwen-7B · ours & generated & prune & plain n4 & 0.000000 \\
+149 & Qwen-7B · ours & generated & prune & plain n5 & 0.000000 \\
+150 & Qwen-7B · ours & generated & prune & plain n6 & 0.000000 \\
+151 & Qwen-7B · ours & generated & prune & plain n7 & 0.000000 \\
+152 & Qwen-7B · ours & generated & prune & plain n8 & 0.000000 \\
+153 & Qwen-7B · ours & generated & prune & plain n9 & 0.000000 \\
+154 & Qwen-7B · ours & generated & prune & plaincap n1 T10 & 0.000000 \\
+155 & Qwen-7B · ours & generated & prune & plaincap n1 T12 & 0.000000 \\
+156 & Qwen-7B · ours & generated & prune & plaincap n1 T8 & 0.000000 \\
+157 & Qwen-7B · ours & generated & prune & plaincap n2 T12 & 0.000000 \\
+158 & Qwen-7B · ours & generated & prune & plaincap n2 T16 & 0.000000 \\
+159 & Qwen-7B · ours & generated & prune & plaincap n4 T16 & -0.006900 \\
+160 & Qwen-7B · ours & generated & abort & seq n10 & 0.000000 \\
+161 & Qwen-7B · ours & generated & abort & seq n13 & -0.000200 \\
+162 & Qwen-7B · ours & generated & abort & seq n14 & 0.000000 \\
+163 & Qwen-7B · ours & generated & abort & seq n15 & 0.000000 \\
+164 & Qwen-7B · ours & generated & abort & seq n16 & 0.000000 \\
+165 & Qwen-7B · ours & generated & abort & seq n6 & 0.000000 \\
+166 & Qwen-7B · ours & generated & abort & seq n7 & 0.000000 \\
+167 & Qwen-7B · ours & generated & abort & seq n9 & 0.000000 \\
+168 & Qwen-7B · ours & generated & abort & seqcap n1 T10 & -0.001000 \\
+169 & Qwen-7B · ours & generated & abort & seqcap n1 T12 & -0.007100 \\
+170 & Qwen-7B · ours & generated & abort & seqcap n2 T12 & 0.000000 \\
+171 & Qwen-7B · ours & generated & abort & seqcap n2 T16 & -0.000100 \\
+172 & Qwen-7B · ours & generated & abort & seqcap n4 T12 & 0.000000 \\
+173 & Qwen-7B · ours & generated & abort & seqcap n4 T16 & -0.001800 \\
+174 & Qwen-7B · ours & generated & abort & cap T10 & -0.001400 \\
+175 & Qwen-7B · ours & generated & abort & cap T8 & 0.000000 \\
+176 & Qwen-7B · ours & generated & cascade & plain n10 & 0.000000 \\
+177 & Qwen-7B · ours & generated & cascade & plain n11 & 0.000000 \\
+178 & Qwen-7B · ours & generated & cascade & plain n12 & 0.000000 \\
+179 & Qwen-7B · ours & generated & cascade & plain n13 & 0.000000 \\
+180 & Qwen-7B · ours & generated & cascade & plain n14 & 0.000000 \\
+181 & Qwen-7B · ours & generated & cascade & plain n15 & 0.000000 \\
+182 & Qwen-7B · ours & generated & cascade & plain n16 & 0.000000 \\
+183 & Qwen-7B · ours & generated & cascade & plain n2 & 0.000000 \\
+184 & Qwen-7B · ours & generated & cascade & plain n3 & 0.000000 \\
+185 & Qwen-7B · ours & generated & cascade & plain n4 & 0.000000 \\
+186 & Qwen-7B · ours & generated & cascade & plain n5 & 0.000000 \\
+187 & Qwen-7B · ours & generated & cascade & plain n6 & 0.000000 \\
+188 & Qwen-7B · ours & generated & cascade & plain n7 & 0.000000 \\
+189 & Qwen-7B · ours & generated & cascade & plain n8 & 0.000000 \\
+190 & Qwen-7B · ours & generated & cascade & plain n9 & 0.000000 \\
+191 & Qwen-7B · ours & generated & cascade & cap T10 & -0.001400 \\
+192 & Qwen-7B · ours & generated & cascade & cap T12 & 0.000000 \\
+193 & Qwen-7B · ours & generated & cascade & cap T13 & 0.000000 \\
+194 & Qwen-7B · ours & generated & cascade & cap T14 & -0.001500 \\
+195 & Qwen-7B · ours & generated & cascade & cap T18 & -0.000600 \\
+196 & Qwen-7B · ours & generated & cascade & cap T8 & 0.000000 \\
+197 & Qwen-7B · ours & generated & cascade_restart & seq n10 & 0.000000 \\
+198 & Qwen-7B · ours & generated & cascade_restart & seq n13 & -0.000200 \\
+199 & Qwen-7B · ours & generated & cascade_restart & seq n14 & 0.000000 \\
+200 & Qwen-7B · ours & generated & cascade_restart & seq n15 & 0.000000 \\
+201 & Qwen-7B · ours & generated & cascade_restart & seq n16 & 0.000000 \\
+202 & Qwen-7B · ours & generated & cascade_restart & seq n6 & 0.000000 \\
+203 & Qwen-7B · ours & generated & cascade_restart & seq n7 & 0.000000 \\
+204 & Qwen-7B · ours & generated & cascade_restart & seq n9 & 0.000000 \\
+205 & Qwen-7B · ours & generated & cascade_restart & seqcap n1 T10 & -0.001000 \\
+206 & Qwen-7B · ours & generated & cascade_restart & seqcap n1 T12 & -0.007100 \\
+207 & Qwen-7B · ours & generated & cascade_restart & seqcap n2 T12 & 0.000000 \\
+208 & Qwen-7B · ours & generated & cascade_restart & seqcap n2 T16 & -0.000100 \\
+209 & Qwen-7B · ours & generated & cascade_restart & seqcap n4 T12 & 0.000000 \\
+210 & Qwen-7B · ours & generated & cascade_restart & seqcap n4 T16 & -0.001800 \\
+211 & Qwen-7B · ours & generated & cascade_restart & cap T10 & -0.001400 \\
+212 & Qwen-7B · ours & generated & cascade_restart & cap T8 & 0.000000 \\
+213 & Llama-3B · ours & cached & prune & plain n10 & 0.000000 \\
+214 & Llama-3B · ours & cached & prune & plain n11 & 0.000000 \\
+215 & Llama-3B · ours & cached & prune & plain n12 & 0.000000 \\
+216 & Llama-3B · ours & cached & prune & plain n13 & 0.000000 \\
+217 & Llama-3B · ours & cached & prune & plain n14 & 0.000000 \\
+218 & Llama-3B · ours & cached & prune & plain n15 & 0.000000 \\
+219 & Llama-3B · ours & cached & prune & plain n16 & 0.000000 \\
+220 & Llama-3B · ours & cached & prune & plain n3 & 0.000000 \\
+221 & Llama-3B · ours & cached & prune & plain n5 & 0.000000 \\
+222 & Llama-3B · ours & cached & prune & plain n6 & 0.000000 \\
+223 & Llama-3B · ours & cached & prune & plain n9 & 0.000000 \\
+224 & Llama-3B · ours & cached & prune & plaincap n1 T12 & -0.003300 \\
+225 & Llama-3B · ours & cached & prune & plaincap n1 T16 & 0.000000 \\
+226 & Llama-3B · ours & cached & prune & plaincap n2 T16 & 0.000000 \\
+227 & Llama-3B · ours & cached & prune & plaincap n4 T16 & -0.010700 \\
+228 & Llama-3B · ours & cached & prune & plaincap n8 T16 & -0.023300 \\
+229 & Llama-3B · ours & cached & abort & seq n10 & -0.002300 \\
+230 & Llama-3B · ours & cached & abort & seq n13 & -0.000400 \\
+231 & Llama-3B · ours & cached & abort & seq n16 & 0.000000 \\
+232 & Llama-3B · ours & cached & abort & seq n5 & -0.002900 \\
+233 & Llama-3B · ours & cached & abort & seq n6 & 0.000000 \\
+234 & Llama-3B · ours & cached & abort & seqcap n1 T10 & -0.004000 \\
+235 & Llama-3B · ours & cached & abort & seqcap n2 T16 & -0.003300 \\
+236 & Llama-3B · ours & cached & abort & seqcap n4 T16 & -0.016400 \\
+237 & Llama-3B · ours & cached & abort & seqcap n8 T16 & -0.027400 \\
+238 & Llama-3B · ours & cached & abort & cap T14 & -0.007900 \\
+239 & Llama-3B · ours & cached & cascade & plain n10 & 0.000000 \\
+240 & Llama-3B · ours & cached & cascade & plain n11 & 0.000000 \\
+241 & Llama-3B · ours & cached & cascade & plain n12 & 0.000000 \\
+242 & Llama-3B · ours & cached & cascade & plain n13 & 0.000000 \\
+243 & Llama-3B · ours & cached & cascade & plain n14 & 0.000000 \\
+244 & Llama-3B · ours & cached & cascade & plain n15 & 0.000000 \\
+245 & Llama-3B · ours & cached & cascade & plain n16 & 0.000000 \\
+246 & Llama-3B · ours & cached & cascade & plain n2 & 0.000000 \\
+247 & Llama-3B · ours & cached & cascade & plain n3 & 0.000000 \\
+248 & Llama-3B · ours & cached & cascade & plain n4 & 0.000000 \\
+249 & Llama-3B · ours & cached & cascade & plain n5 & 0.000000 \\
+250 & Llama-3B · ours & cached & cascade & plain n6 & 0.000000 \\
+251 & Llama-3B · ours & cached & cascade & plain n7 & 0.000000 \\
+252 & Llama-3B · ours & cached & cascade & plain n8 & 0.000000 \\
+253 & Llama-3B · ours & cached & cascade & plain n9 & 0.000000 \\
+254 & Llama-3B · ours & cached & cascade & cap T14 & -0.005500 \\
+255 & Llama-3B · ours & cached & cascade & cap T17 & 0.000000 \\
+256 & Llama-3B · ours & cached & cascade_restart & seq n10 & -0.002300 \\
+257 & Llama-3B · ours & cached & cascade_restart & seq n13 & -0.000400 \\
+258 & Llama-3B · ours & cached & cascade_restart & seq n16 & 0.000000 \\
+259 & Llama-3B · ours & cached & cascade_restart & seq n5 & -0.002900 \\
+260 & Llama-3B · ours & cached & cascade_restart & seq n6 & 0.000000 \\
+261 & Llama-3B · ours & cached & cascade_restart & seqcap n1 T10 & -0.004000 \\
+262 & Llama-3B · ours & cached & cascade_restart & seqcap n2 T16 & -0.003300 \\
+263 & Llama-3B · ours & cached & cascade_restart & seqcap n4 T16 & -0.016400 \\
+264 & Llama-3B · ours & cached & cascade_restart & seqcap n8 T16 & -0.027400 \\
+265 & Llama-3B · ours & cached & cascade_restart & cap T14 & -0.007900 \\
+266 & Llama-3B · ours & uncached & prune & plain n10 & 0.000000 \\
+267 & Llama-3B · ours & uncached & prune & plain n11 & 0.000000 \\
+268 & Llama-3B · ours & uncached & prune & plain n12 & 0.000000 \\
+269 & Llama-3B · ours & uncached & prune & plain n13 & 0.000000 \\
+270 & Llama-3B · ours & uncached & prune & plain n14 & 0.000000 \\
+271 & Llama-3B · ours & uncached & prune & plain n15 & 0.000000 \\
+272 & Llama-3B · ours & uncached & prune & plain n16 & 0.000000 \\
+273 & Llama-3B · ours & uncached & prune & plaincap n1 T8 & 0.000000 \\
+274 & Llama-3B · ours & uncached & prune & plaincap n2 T10 & 0.000000 \\
+275 & Llama-3B · ours & uncached & prune & plaincap n2 T12 & -0.001700 \\
+276 & Llama-3B · ours & uncached & prune & plaincap n2 T8 & 0.000000 \\
+277 & Llama-3B · ours & uncached & prune & plaincap n4 T10 & 0.000000 \\
+278 & Llama-3B · ours & uncached & prune & plaincap n4 T12 & 0.000000 \\
+279 & Llama-3B · ours & uncached & prune & plaincap n8 T12 & 0.000000 \\
+280 & Llama-3B · ours & uncached & prune & plaincap n8 T16 & 0.000000 \\
+281 & Llama-3B · ours & uncached & abort & seq n10 & -0.002900 \\
+282 & Llama-3B · ours & uncached & abort & seq n13 & -0.000400 \\
+283 & Llama-3B · ours & uncached & abort & seq n16 & 0.000000 \\
+284 & Llama-3B · ours & uncached & abort & seqcap n1 T10 & -0.001500 \\
+285 & Llama-3B · ours & uncached & abort & seqcap n1 T8 & -0.003800 \\
+286 & Llama-3B · ours & uncached & abort & seqcap n2 T10 & 0.000000 \\
+287 & Llama-3B · ours & uncached & abort & seqcap n2 T12 & -0.000500 \\
+288 & Llama-3B · ours & uncached & abort & seqcap n4 T10 & 0.000000 \\
+289 & Llama-3B · ours & uncached & abort & seqcap n4 T12 & 0.000000 \\
+290 & Llama-3B · ours & uncached & abort & seqcap n8 T10 & 0.000000 \\
+291 & Llama-3B · ours & uncached & abort & seqcap n8 T12 & 0.000000 \\
+292 & Llama-3B · ours & uncached & abort & seqcap n8 T16 & 0.000000 \\
+293 & Llama-3B · ours & uncached & cascade & plain n10 & 0.000000 \\
+294 & Llama-3B · ours & uncached & cascade & plain n11 & 0.000000 \\
+295 & Llama-3B · ours & uncached & cascade & plain n12 & 0.000000 \\
+296 & Llama-3B · ours & uncached & cascade & plain n13 & 0.000000 \\
+297 & Llama-3B · ours & uncached & cascade & plain n14 & 0.000000 \\
+298 & Llama-3B · ours & uncached & cascade & plain n15 & 0.000000 \\
+299 & Llama-3B · ours & uncached & cascade & plain n16 & 0.000000 \\
+300 & Llama-3B · ours & uncached & cascade & plain n2 & 0.000000 \\
+301 & Llama-3B · ours & uncached & cascade & plain n3 & 0.000000 \\
+302 & Llama-3B · ours & uncached & cascade & plain n4 & 0.000000 \\
+303 & Llama-3B · ours & uncached & cascade & plain n5 & 0.000000 \\
+304 & Llama-3B · ours & uncached & cascade & plain n6 & 0.000000 \\
+305 & Llama-3B · ours & uncached & cascade & plain n7 & 0.000000 \\
+306 & Llama-3B · ours & uncached & cascade & plain n8 & 0.000000 \\
+307 & Llama-3B · ours & uncached & cascade & plain n9 & 0.000000 \\
+308 & Llama-3B · ours & uncached & cascade & cap T12 & -0.003000 \\
+309 & Llama-3B · ours & uncached & cascade & cap T14 & -0.004700 \\
+310 & Llama-3B · ours & uncached & cascade & cap T7 & 0.000000 \\
+311 & Llama-3B · ours & uncached & cascade & cap T8 & -0.000100 \\
+312 & Llama-3B · ours & uncached & cascade & cap T9 & -0.003900 \\
+313 & Llama-3B · ours & uncached & cascade_restart & seq n10 & -0.002900 \\
+314 & Llama-3B · ours & uncached & cascade_restart & seq n13 & -0.000400 \\
+315 & Llama-3B · ours & uncached & cascade_restart & seq n16 & 0.000000 \\
+316 & Llama-3B · ours & uncached & cascade_restart & seqcap n1 T10 & -0.001500 \\
+317 & Llama-3B · ours & uncached & cascade_restart & seqcap n1 T8 & -0.003800 \\
+318 & Llama-3B · ours & uncached & cascade_restart & seqcap n2 T10 & 0.000000 \\
+319 & Llama-3B · ours & uncached & cascade_restart & seqcap n2 T12 & -0.000500 \\
+320 & Llama-3B · ours & uncached & cascade_restart & seqcap n4 T10 & 0.000000 \\
+321 & Llama-3B · ours & uncached & cascade_restart & seqcap n4 T12 & 0.000000 \\
+322 & Llama-3B · ours & uncached & cascade_restart & seqcap n8 T10 & 0.000000 \\
+323 & Llama-3B · ours & uncached & cascade_restart & seqcap n8 T12 & 0.000000 \\
+324 & Llama-3B · ours & uncached & cascade_restart & seqcap n8 T16 & 0.000000 \\
+325 & Llama-3B · ours & generated & prune & plain n10 & 0.000000 \\
+326 & Llama-3B · ours & generated & prune & plain n11 & 0.000000 \\
+327 & Llama-3B · ours & generated & prune & plain n12 & 0.000000 \\
+328 & Llama-3B · ours & generated & prune & plain n13 & 0.000000 \\
+329 & Llama-3B · ours & generated & prune & plain n14 & 0.000000 \\
+330 & Llama-3B · ours & generated & prune & plain n15 & 0.000000 \\
+331 & Llama-3B · ours & generated & prune & plain n16 & 0.000000 \\
+332 & Llama-3B · ours & generated & prune & plaincap n1 T12 & -0.001200 \\
+333 & Llama-3B · ours & generated & prune & plaincap n1 T8 & -0.000200 \\
+334 & Llama-3B · ours & generated & prune & plaincap n2 T12 & 0.000000 \\
+335 & Llama-3B · ours & generated & prune & plaincap n2 T16 & 0.000000 \\
+336 & Llama-3B · ours & generated & prune & plaincap n4 T12 & 0.000000 \\
+337 & Llama-3B · ours & generated & prune & plaincap n4 T16 & 0.000000 \\
+338 & Llama-3B · ours & generated & prune & plaincap n8 T12 & -0.029700 \\
+339 & Llama-3B · ours & generated & prune & plaincap n8 T16 & -0.008400 \\
+340 & Llama-3B · ours & generated & abort & seq n10 & -0.002200 \\
+341 & Llama-3B · ours & generated & abort & seq n13 & -0.000400 \\
+342 & Llama-3B · ours & generated & abort & seq n16 & 0.000000 \\
+343 & Llama-3B · ours & generated & abort & seqcap n1 T10 & 0.000000 \\
+344 & Llama-3B · ours & generated & abort & seqcap n1 T8 & -0.004800 \\
+345 & Llama-3B · ours & generated & abort & seqcap n2 T10 & -0.000700 \\
+346 & Llama-3B · ours & generated & abort & seqcap n2 T12 & 0.000000 \\
+347 & Llama-3B · ours & generated & abort & seqcap n2 T16 & -0.003700 \\
+348 & Llama-3B · ours & generated & abort & seqcap n4 T12 & 0.000000 \\
+349 & Llama-3B · ours & generated & abort & seqcap n4 T16 & 0.000000 \\
+350 & Llama-3B · ours & generated & abort & seqcap n8 T12 & -0.022800 \\
+351 & Llama-3B · ours & generated & abort & seqcap n8 T16 & -0.006300 \\
+352 & Llama-3B · ours & generated & cascade & plain n10 & 0.000000 \\
+353 & Llama-3B · ours & generated & cascade & plain n11 & 0.000000 \\
+354 & Llama-3B · ours & generated & cascade & plain n12 & 0.000000 \\
+355 & Llama-3B · ours & generated & cascade & plain n13 & 0.000000 \\
+356 & Llama-3B · ours & generated & cascade & plain n14 & 0.000000 \\
+357 & Llama-3B · ours & generated & cascade & plain n15 & 0.000000 \\
+358 & Llama-3B · ours & generated & cascade & plain n16 & 0.000000 \\
+359 & Llama-3B · ours & generated & cascade & plain n2 & 0.000000 \\
+360 & Llama-3B · ours & generated & cascade & plain n3 & 0.000000 \\
+361 & Llama-3B · ours & generated & cascade & plain n4 & 0.000000 \\
+362 & Llama-3B · ours & generated & cascade & plain n5 & 0.000000 \\
+363 & Llama-3B · ours & generated & cascade & plain n6 & 0.000000 \\
+364 & Llama-3B · ours & generated & cascade & plain n7 & 0.000000 \\
+365 & Llama-3B · ours & generated & cascade & plain n8 & 0.000000 \\
+366 & Llama-3B · ours & generated & cascade & plain n9 & 0.000000 \\
+367 & Llama-3B · ours & generated & cascade & cap T14 & -0.005500 \\
+368 & Llama-3B · ours & generated & cascade & cap T8 & -0.000700 \\
+369 & Llama-3B · ours & generated & cascade & cap T9 & -0.004700 \\
+370 & Llama-3B · ours & generated & cascade_restart & seq n10 & -0.002200 \\
+371 & Llama-3B · ours & generated & cascade_restart & seq n13 & -0.000400 \\
+372 & Llama-3B · ours & generated & cascade_restart & seq n16 & 0.000000 \\
+373 & Llama-3B · ours & generated & cascade_restart & seqcap n1 T10 & 0.000000 \\
+374 & Llama-3B · ours & generated & cascade_restart & seqcap n1 T8 & -0.004800 \\
+375 & Llama-3B · ours & generated & cascade_restart & seqcap n2 T10 & -0.000700 \\
+376 & Llama-3B · ours & generated & cascade_restart & seqcap n2 T12 & 0.000000 \\
+377 & Llama-3B · ours & generated & cascade_restart & seqcap n2 T16 & -0.003700 \\
+378 & Llama-3B · ours & generated & cascade_restart & seqcap n4 T12 & 0.000000 \\
+379 & Llama-3B · ours & generated & cascade_restart & seqcap n4 T16 & 0.000000 \\
+380 & Llama-3B · ours & generated & cascade_restart & seqcap n8 T12 & -0.022800 \\
+381 & Llama-3B · ours & generated & cascade_restart & seqcap n8 T16 & -0.006300 \\
+382 & Qwen-7B · AgentGym & cached & prune & plain n10 & 0.000000 \\
+383 & Qwen-7B · AgentGym & cached & prune & plain n11 & 0.000000 \\
+384 & Qwen-7B · AgentGym & cached & prune & plain n12 & 0.000000 \\
+385 & Qwen-7B · AgentGym & cached & prune & plain n13 & 0.000000 \\
+386 & Qwen-7B · AgentGym & cached & prune & plain n14 & 0.000000 \\
+387 & Qwen-7B · AgentGym & cached & prune & plain n15 & 0.000000 \\
+388 & Qwen-7B · AgentGym & cached & prune & plain n16 & 0.000000 \\
+389 & Qwen-7B · AgentGym & cached & prune & plain n2 & 0.000000 \\
+390 & Qwen-7B · AgentGym & cached & prune & plain n3 & 0.000000 \\
+391 & Qwen-7B · AgentGym & cached & prune & plain n4 & 0.000000 \\
+392 & Qwen-7B · AgentGym & cached & prune & plain n5 & 0.000000 \\
+393 & Qwen-7B · AgentGym & cached & prune & plain n6 & 0.000000 \\
+394 & Qwen-7B · AgentGym & cached & prune & plain n7 & 0.000000 \\
+395 & Qwen-7B · AgentGym & cached & prune & plain n8 & 0.000000 \\
+396 & Qwen-7B · AgentGym & cached & prune & plain n9 & 0.000000 \\
+397 & Qwen-7B · AgentGym & cached & prune & plaincap n1 T10 & 0.000000 \\
+398 & Qwen-7B · AgentGym & cached & prune & plaincap n1 T6 & -0.002700 \\
+399 & Qwen-7B · AgentGym & cached & prune & plaincap n1 T8 & 0.000000 \\
+400 & Qwen-7B · AgentGym & cached & prune & plaincap n2 T10 & 0.000000 \\
+401 & Qwen-7B · AgentGym & cached & prune & plaincap n2 T12 & 0.000000 \\
+402 & Qwen-7B · AgentGym & cached & abort & seq n11 & -0.000100 \\
+403 & Qwen-7B · AgentGym & cached & abort & seq n12 & -0.003200 \\
+404 & Qwen-7B · AgentGym & cached & abort & seq n16 & 0.000000 \\
+405 & Qwen-7B · AgentGym & cached & abort & seq n4 & 0.000000 \\
+406 & Qwen-7B · AgentGym & cached & abort & seq n6 & 0.000000 \\
+407 & Qwen-7B · AgentGym & cached & abort & seqcap n1 T10 & 0.000000 \\
+408 & Qwen-7B · AgentGym & cached & abort & seqcap n1 T8 & 0.000000 \\
+409 & Qwen-7B · AgentGym & cached & abort & seqcap n2 T10 & 0.000000 \\
+410 & Qwen-7B · AgentGym & cached & abort & seqcap n4 T12 & -0.004900 \\
+411 & Qwen-7B · AgentGym & cached & abort & cap T7 & -0.006200 \\
+412 & Qwen-7B · AgentGym & cached & cascade & plain n10 & 0.000000 \\
+413 & Qwen-7B · AgentGym & cached & cascade & plain n11 & 0.000000 \\
+414 & Qwen-7B · AgentGym & cached & cascade & plain n12 & 0.000000 \\
+415 & Qwen-7B · AgentGym & cached & cascade & plain n13 & 0.000000 \\
+416 & Qwen-7B · AgentGym & cached & cascade & plain n14 & 0.000000 \\
+417 & Qwen-7B · AgentGym & cached & cascade & plain n15 & 0.000000 \\
+418 & Qwen-7B · AgentGym & cached & cascade & plain n16 & 0.000000 \\
+419 & Qwen-7B · AgentGym & cached & cascade & plain n2 & 0.000000 \\
+420 & Qwen-7B · AgentGym & cached & cascade & plain n3 & 0.000000 \\
+421 & Qwen-7B · AgentGym & cached & cascade & plain n4 & 0.000000 \\
+422 & Qwen-7B · AgentGym & cached & cascade & plain n5 & 0.000000 \\
+423 & Qwen-7B · AgentGym & cached & cascade & plain n6 & 0.000000 \\
+424 & Qwen-7B · AgentGym & cached & cascade & plain n7 & 0.000000 \\
+425 & Qwen-7B · AgentGym & cached & cascade & plain n8 & 0.000000 \\
+426 & Qwen-7B · AgentGym & cached & cascade & plain n9 & 0.000000 \\
+427 & Qwen-7B · AgentGym & cached & cascade & cap T10 & 0.000000 \\
+428 & Qwen-7B · AgentGym & cached & cascade & cap T11 & 0.000000 \\
+429 & Qwen-7B · AgentGym & cached & cascade & cap T7 & -0.003200 \\
+430 & Qwen-7B · AgentGym & cached & cascade_restart & seq n11 & -0.000100 \\
+431 & Qwen-7B · AgentGym & cached & cascade_restart & seq n12 & -0.003200 \\
+432 & Qwen-7B · AgentGym & cached & cascade_restart & seq n16 & 0.000000 \\
+433 & Qwen-7B · AgentGym & cached & cascade_restart & seq n4 & 0.000000 \\
+434 & Qwen-7B · AgentGym & cached & cascade_restart & seq n6 & 0.000000 \\
+435 & Qwen-7B · AgentGym & cached & cascade_restart & seqcap n1 T10 & 0.000000 \\
+436 & Qwen-7B · AgentGym & cached & cascade_restart & seqcap n1 T8 & 0.000000 \\
+437 & Qwen-7B · AgentGym & cached & cascade_restart & seqcap n2 T10 & 0.000000 \\
+438 & Qwen-7B · AgentGym & cached & cascade_restart & seqcap n4 T12 & -0.004900 \\
+439 & Qwen-7B · AgentGym & cached & cascade_restart & cap T7 & -0.006200 \\
+440 & Qwen-7B · AgentGym & uncached & prune & plain n10 & 0.000000 \\
+441 & Qwen-7B · AgentGym & uncached & prune & plain n11 & 0.000000 \\
+442 & Qwen-7B · AgentGym & uncached & prune & plain n12 & 0.000000 \\
+443 & Qwen-7B · AgentGym & uncached & prune & plain n13 & 0.000000 \\
+444 & Qwen-7B · AgentGym & uncached & prune & plain n14 & 0.000000 \\
+445 & Qwen-7B · AgentGym & uncached & prune & plain n15 & 0.000000 \\
+446 & Qwen-7B · AgentGym & uncached & prune & plain n16 & 0.000000 \\
+447 & Qwen-7B · AgentGym & uncached & prune & plaincap n1 T4 & 0.000000 \\
+448 & Qwen-7B · AgentGym & uncached & prune & plaincap n1 T6 & -0.000700 \\
+449 & Qwen-7B · AgentGym & uncached & prune & plaincap n1 T8 & 0.000000 \\
+450 & Qwen-7B · AgentGym & uncached & prune & plaincap n2 T10 & 0.000000 \\
+451 & Qwen-7B · AgentGym & uncached & prune & plaincap n2 T6 & -0.025800 \\
+452 & Qwen-7B · AgentGym & uncached & prune & plaincap n2 T8 & 0.000000 \\
+453 & Qwen-7B · AgentGym & uncached & prune & plaincap n4 T10 & 0.000000 \\
+454 & Qwen-7B · AgentGym & uncached & prune & plaincap n8 T10 & 0.000000 \\
+455 & Qwen-7B · AgentGym & uncached & prune & plaincap n8 T16 & -0.008100 \\
+456 & Qwen-7B · AgentGym & uncached & abort & seq n11 & -0.000100 \\
+457 & Qwen-7B · AgentGym & uncached & abort & seq n12 & -0.003200 \\
+458 & Qwen-7B · AgentGym & uncached & abort & seq n16 & 0.000000 \\
+459 & Qwen-7B · AgentGym & uncached & abort & seqcap n1 T6 & -0.006600 \\
+460 & Qwen-7B · AgentGym & uncached & abort & seqcap n2 T10 & 0.000000 \\
+461 & Qwen-7B · AgentGym & uncached & abort & seqcap n2 T6 & -0.025100 \\
+462 & Qwen-7B · AgentGym & uncached & abort & seqcap n2 T8 & -0.003700 \\
+463 & Qwen-7B · AgentGym & uncached & abort & seqcap n4 T10 & 0.000000 \\
+464 & Qwen-7B · AgentGym & uncached & abort & seqcap n8 T10 & 0.000000 \\
+465 & Qwen-7B · AgentGym & uncached & abort & seqcap n8 T16 & -0.007900 \\
+466 & Qwen-7B · AgentGym & uncached & abort & cap T3 & 0.000000 \\
+467 & Qwen-7B · AgentGym & uncached & abort & cap T4 & -0.002600 \\
+468 & Qwen-7B · AgentGym & uncached & abort & cap T7 & -0.005100 \\
+469 & Qwen-7B · AgentGym & uncached & cascade & plain n10 & 0.000000 \\
+470 & Qwen-7B · AgentGym & uncached & cascade & plain n11 & 0.000000 \\
+471 & Qwen-7B · AgentGym & uncached & cascade & plain n12 & 0.000000 \\
+472 & Qwen-7B · AgentGym & uncached & cascade & plain n13 & 0.000000 \\
+473 & Qwen-7B · AgentGym & uncached & cascade & plain n14 & 0.000000 \\
+474 & Qwen-7B · AgentGym & uncached & cascade & plain n15 & 0.000000 \\
+475 & Qwen-7B · AgentGym & uncached & cascade & plain n16 & 0.000000 \\
+476 & Qwen-7B · AgentGym & uncached & cascade & plain n2 & 0.000000 \\
+477 & Qwen-7B · AgentGym & uncached & cascade & plain n3 & 0.000000 \\
+478 & Qwen-7B · AgentGym & uncached & cascade & plain n4 & 0.000000 \\
+479 & Qwen-7B · AgentGym & uncached & cascade & plain n5 & 0.000000 \\
+480 & Qwen-7B · AgentGym & uncached & cascade & plain n6 & 0.000000 \\
+481 & Qwen-7B · AgentGym & uncached & cascade & plain n7 & 0.000000 \\
+482 & Qwen-7B · AgentGym & uncached & cascade & plain n8 & 0.000000 \\
+483 & Qwen-7B · AgentGym & uncached & cascade & plain n9 & 0.000000 \\
+484 & Qwen-7B · AgentGym & uncached & cascade & cap T10 & 0.000000 \\
+485 & Qwen-7B · AgentGym & uncached & cascade & cap T11 & 0.000000 \\
+486 & Qwen-7B · AgentGym & uncached & cascade & cap T3 & 0.000000 \\
+487 & Qwen-7B · AgentGym & uncached & cascade & cap T4 & 0.000000 \\
+488 & Qwen-7B · AgentGym & uncached & cascade & cap T6 & -0.006400 \\
+489 & Qwen-7B · AgentGym & uncached & cascade & cap T7 & -0.002400 \\
+490 & Qwen-7B · AgentGym & uncached & cascade_restart & seq n11 & -0.000100 \\
+491 & Qwen-7B · AgentGym & uncached & cascade_restart & seq n12 & -0.003200 \\
+492 & Qwen-7B · AgentGym & uncached & cascade_restart & seq n16 & 0.000000 \\
+493 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n1 T6 & -0.006600 \\
+494 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n2 T10 & 0.000000 \\
+495 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n2 T6 & -0.025100 \\
+496 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n2 T8 & -0.003700 \\
+497 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n4 T10 & 0.000000 \\
+498 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n8 T10 & 0.000000 \\
+499 & Qwen-7B · AgentGym & uncached & cascade_restart & seqcap n8 T16 & -0.007900 \\
+500 & Qwen-7B · AgentGym & uncached & cascade_restart & cap T3 & 0.000000 \\
+501 & Qwen-7B · AgentGym & uncached & cascade_restart & cap T4 & -0.002600 \\
+502 & Qwen-7B · AgentGym & uncached & cascade_restart & cap T7 & -0.005100 \\
+503 & Qwen-7B · AgentGym & generated & prune & plain n10 & 0.000000 \\
+504 & Qwen-7B · AgentGym & generated & prune & plain n11 & 0.000000 \\
+505 & Qwen-7B · AgentGym & generated & prune & plain n12 & 0.000000 \\
+506 & Qwen-7B · AgentGym & generated & prune & plain n13 & 0.000000 \\
+507 & Qwen-7B · AgentGym & generated & prune & plain n14 & 0.000000 \\
+508 & Qwen-7B · AgentGym & generated & prune & plain n15 & 0.000000 \\
+509 & Qwen-7B · AgentGym & generated & prune & plain n16 & 0.000000 \\
+510 & Qwen-7B · AgentGym & generated & prune & plain n8 & 0.000000 \\
+511 & Qwen-7B · AgentGym & generated & prune & plain n9 & 0.000000 \\
+512 & Qwen-7B · AgentGym & generated & prune & plaincap n1 T4 & 0.000000 \\
+513 & Qwen-7B · AgentGym & generated & prune & plaincap n1 T6 & -0.002400 \\
+514 & Qwen-7B · AgentGym & generated & prune & plaincap n1 T8 & 0.000000 \\
+515 & Qwen-7B · AgentGym & generated & prune & plaincap n2 T10 & 0.000000 \\
+516 & Qwen-7B · AgentGym & generated & prune & plaincap n2 T6 & -0.034600 \\
+517 & Qwen-7B · AgentGym & generated & prune & plaincap n2 T8 & -0.004300 \\
+518 & Qwen-7B · AgentGym & generated & prune & plaincap n4 T10 & 0.000000 \\
+519 & Qwen-7B · AgentGym & generated & prune & plaincap n4 T12 & 0.000000 \\
+520 & Qwen-7B · AgentGym & generated & prune & plaincap n8 T10 & -0.018500 \\
+521 & Qwen-7B · AgentGym & generated & prune & plaincap n8 T16 & -0.017800 \\
+522 & Qwen-7B · AgentGym & generated & abort & seq n11 & -0.000100 \\
+523 & Qwen-7B · AgentGym & generated & abort & seq n12 & -0.003200 \\
+524 & Qwen-7B · AgentGym & generated & abort & seq n16 & 0.000000 \\
+525 & Qwen-7B · AgentGym & generated & abort & seq n6 & 0.000000 \\
+526 & Qwen-7B · AgentGym & generated & abort & seqcap n1 T6 & -0.008000 \\
+527 & Qwen-7B · AgentGym & generated & abort & seqcap n1 T8 & 0.000000 \\
+528 & Qwen-7B · AgentGym & generated & abort & seqcap n2 T10 & 0.000000 \\
+529 & Qwen-7B · AgentGym & generated & abort & seqcap n2 T6 & -0.033700 \\
+530 & Qwen-7B · AgentGym & generated & abort & seqcap n2 T8 & -0.009400 \\
+531 & Qwen-7B · AgentGym & generated & abort & seqcap n4 T10 & 0.000000 \\
+532 & Qwen-7B · AgentGym & generated & abort & seqcap n4 T12 & 0.000000 \\
+533 & Qwen-7B · AgentGym & generated & abort & seqcap n8 T10 & -0.011900 \\
+534 & Qwen-7B · AgentGym & generated & abort & cap T3 & 0.000000 \\
+535 & Qwen-7B · AgentGym & generated & abort & cap T4 & -0.002600 \\
+536 & Qwen-7B · AgentGym & generated & abort & cap T7 & -0.006100 \\
+537 & Qwen-7B · AgentGym & generated & cascade & plain n10 & 0.000000 \\
+538 & Qwen-7B · AgentGym & generated & cascade & plain n11 & 0.000000 \\
+539 & Qwen-7B · AgentGym & generated & cascade & plain n12 & 0.000000 \\
+540 & Qwen-7B · AgentGym & generated & cascade & plain n13 & 0.000000 \\
+541 & Qwen-7B · AgentGym & generated & cascade & plain n14 & 0.000000 \\
+542 & Qwen-7B · AgentGym & generated & cascade & plain n15 & 0.000000 \\
+543 & Qwen-7B · AgentGym & generated & cascade & plain n16 & 0.000000 \\
+544 & Qwen-7B · AgentGym & generated & cascade & plain n2 & 0.000000 \\
+545 & Qwen-7B · AgentGym & generated & cascade & plain n3 & 0.000000 \\
+546 & Qwen-7B · AgentGym & generated & cascade & plain n4 & 0.000000 \\
+547 & Qwen-7B · AgentGym & generated & cascade & plain n5 & 0.000000 \\
+548 & Qwen-7B · AgentGym & generated & cascade & plain n6 & 0.000000 \\
+549 & Qwen-7B · AgentGym & generated & cascade & plain n7 & 0.000000 \\
+550 & Qwen-7B · AgentGym & generated & cascade & plain n8 & 0.000000 \\
+551 & Qwen-7B · AgentGym & generated & cascade & plain n9 & 0.000000 \\
+552 & Qwen-7B · AgentGym & generated & cascade & cap T10 & 0.000000 \\
+553 & Qwen-7B · AgentGym & generated & cascade & cap T11 & 0.000000 \\
+554 & Qwen-7B · AgentGym & generated & cascade & cap T3 & 0.000000 \\
+555 & Qwen-7B · AgentGym & generated & cascade & cap T4 & 0.000000 \\
+556 & Qwen-7B · AgentGym & generated & cascade & cap T6 & -0.007200 \\
+557 & Qwen-7B · AgentGym & generated & cascade & cap T7 & -0.003100 \\
+558 & Qwen-7B · AgentGym & generated & cascade_restart & seq n11 & -0.000100 \\
+559 & Qwen-7B · AgentGym & generated & cascade_restart & seq n12 & -0.003200 \\
+560 & Qwen-7B · AgentGym & generated & cascade_restart & seq n16 & 0.000000 \\
+561 & Qwen-7B · AgentGym & generated & cascade_restart & seq n6 & 0.000000 \\
+562 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n1 T6 & -0.008000 \\
+563 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n1 T8 & 0.000000 \\
+564 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n2 T10 & 0.000000 \\
+565 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n2 T6 & -0.033700 \\
+566 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n2 T8 & -0.009400 \\
+567 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n4 T10 & 0.000000 \\
+568 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n4 T12 & 0.000000 \\
+569 & Qwen-7B · AgentGym & generated & cascade_restart & seqcap n8 T10 & -0.011900 \\
+570 & Qwen-7B · AgentGym & generated & cascade_restart & cap T3 & 0.000000 \\
+571 & Qwen-7B · AgentGym & generated & cascade_restart & cap T4 & -0.002600 \\
+572 & Qwen-7B · AgentGym & generated & cascade_restart & cap T7 & -0.006100 \\
+573 & Llama-3B · AgentGym & cached & prune & plain n11 & 0.000000 \\
+574 & Llama-3B · AgentGym & cached & prune & plain n12 & 0.000000 \\
+575 & Llama-3B · AgentGym & cached & prune & plain n13 & 0.000000 \\
+576 & Llama-3B · AgentGym & cached & prune & plain n14 & 0.000000 \\
+577 & Llama-3B · AgentGym & cached & prune & plain n15 & 0.000000 \\
+578 & Llama-3B · AgentGym & cached & prune & plain n16 & 0.000000 \\
+579 & Llama-3B · AgentGym & cached & prune & plain n3 & 0.000000 \\
+580 & Llama-3B · AgentGym & cached & prune & plaincap n1 T10 & -0.001100 \\
+581 & Llama-3B · AgentGym & cached & prune & plaincap n1 T8 & 0.000000 \\
+582 & Llama-3B · AgentGym & cached & prune & plaincap n2 T10 & -0.001200 \\
+583 & Llama-3B · AgentGym & cached & prune & plaincap n2 T12 & 0.000000 \\
+584 & Llama-3B · AgentGym & cached & prune & plaincap n2 T16 & 0.000000 \\
+585 & Llama-3B · AgentGym & cached & prune & plaincap n4 T16 & 0.000000 \\
+586 & Llama-3B · AgentGym & cached & prune & plaincap n8 T16 & 0.000000 \\
+587 & Llama-3B · AgentGym & cached & abort & seq n13 & 0.000000 \\
+588 & Llama-3B · AgentGym & cached & abort & seq n15 & 0.000000 \\
+589 & Llama-3B · AgentGym & cached & abort & seq n16 & 0.000000 \\
+590 & Llama-3B · AgentGym & cached & abort & seq n9 & 0.000000 \\
+591 & Llama-3B · AgentGym & cached & abort & seqcap n1 T10 & -0.006800 \\
+592 & Llama-3B · AgentGym & cached & abort & seqcap n1 T8 & -0.000700 \\
+593 & Llama-3B · AgentGym & cached & abort & seqcap n2 T10 & -0.001200 \\
+594 & Llama-3B · AgentGym & cached & abort & seqcap n2 T12 & 0.000000 \\
+595 & Llama-3B · AgentGym & cached & abort & seqcap n4 T12 & -0.000700 \\
+596 & Llama-3B · AgentGym & cached & abort & seqcap n4 T16 & 0.000000 \\
+597 & Llama-3B · AgentGym & cached & abort & seqcap n8 T16 & 0.000000 \\
+598 & Llama-3B · AgentGym & cached & cascade & plain n10 & 0.000000 \\
+599 & Llama-3B · AgentGym & cached & cascade & plain n11 & 0.000000 \\
+600 & Llama-3B · AgentGym & cached & cascade & plain n12 & 0.000000 \\
+601 & Llama-3B · AgentGym & cached & cascade & plain n13 & 0.000000 \\
+602 & Llama-3B · AgentGym & cached & cascade & plain n14 & 0.000000 \\
+603 & Llama-3B · AgentGym & cached & cascade & plain n15 & 0.000000 \\
+604 & Llama-3B · AgentGym & cached & cascade & plain n16 & 0.000000 \\
+605 & Llama-3B · AgentGym & cached & cascade & plain n2 & 0.000000 \\
+606 & Llama-3B · AgentGym & cached & cascade & plain n3 & 0.000000 \\
+607 & Llama-3B · AgentGym & cached & cascade & plain n4 & 0.000000 \\
+608 & Llama-3B · AgentGym & cached & cascade & plain n5 & 0.000000 \\
+609 & Llama-3B · AgentGym & cached & cascade & plain n6 & 0.000000 \\
+610 & Llama-3B · AgentGym & cached & cascade & plain n7 & 0.000000 \\
+611 & Llama-3B · AgentGym & cached & cascade & plain n8 & 0.000000 \\
+612 & Llama-3B · AgentGym & cached & cascade & plain n9 & 0.000000 \\
+613 & Llama-3B · AgentGym & cached & cascade & cap T10 & -0.001400 \\
+614 & Llama-3B · AgentGym & cached & cascade & cap T14 & -0.001100 \\
+615 & Llama-3B · AgentGym & cached & cascade & cap T15 & 0.000000 \\
+616 & Llama-3B · AgentGym & cached & cascade & cap T7 & -0.000800 \\
+617 & Llama-3B · AgentGym & cached & cascade_restart & seq n13 & 0.000000 \\
+618 & Llama-3B · AgentGym & cached & cascade_restart & seq n15 & 0.000000 \\
+619 & Llama-3B · AgentGym & cached & cascade_restart & seq n16 & 0.000000 \\
+620 & Llama-3B · AgentGym & cached & cascade_restart & seq n9 & 0.000000 \\
+621 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n1 T10 & -0.006800 \\
+622 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n1 T8 & -0.000700 \\
+623 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n2 T10 & -0.001200 \\
+624 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n2 T12 & 0.000000 \\
+625 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n4 T12 & -0.000700 \\
+626 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n4 T16 & 0.000000 \\
+627 & Llama-3B · AgentGym & cached & cascade_restart & seqcap n8 T16 & 0.000000 \\
+628 & Llama-3B · AgentGym & uncached & prune & plain n12 & 0.000000 \\
+629 & Llama-3B · AgentGym & uncached & prune & plain n13 & 0.000000 \\
+630 & Llama-3B · AgentGym & uncached & prune & plain n14 & 0.000000 \\
+631 & Llama-3B · AgentGym & uncached & prune & plain n15 & 0.000000 \\
+632 & Llama-3B · AgentGym & uncached & prune & plain n16 & 0.000000 \\
+633 & Llama-3B · AgentGym & uncached & prune & plaincap n1 T4 & 0.000000 \\
+634 & Llama-3B · AgentGym & uncached & prune & plaincap n1 T6 & -0.020100 \\
+635 & Llama-3B · AgentGym & uncached & prune & plaincap n2 T6 & 0.000000 \\
+636 & Llama-3B · AgentGym & uncached & prune & plaincap n4 T10 & 0.000000 \\
+637 & Llama-3B · AgentGym & uncached & prune & plaincap n4 T12 & 0.000000 \\
+638 & Llama-3B · AgentGym & uncached & prune & plaincap n4 T6 & 0.000000 \\
+639 & Llama-3B · AgentGym & uncached & prune & plaincap n4 T8 & 0.000000 \\
+640 & Llama-3B · AgentGym & uncached & prune & plaincap n8 T12 & -0.001000 \\
+641 & Llama-3B · AgentGym & uncached & prune & plaincap n8 T16 & 0.000000 \\
+642 & Llama-3B · AgentGym & uncached & abort & seq n13 & 0.000000 \\
+643 & Llama-3B · AgentGym & uncached & abort & seq n15 & 0.000000 \\
+644 & Llama-3B · AgentGym & uncached & abort & seq n16 & 0.000000 \\
+645 & Llama-3B · AgentGym & uncached & abort & seqcap n1 T4 & 0.000000 \\
+646 & Llama-3B · AgentGym & uncached & abort & seqcap n1 T6 & -0.028000 \\
+647 & Llama-3B · AgentGym & uncached & abort & seqcap n2 T6 & -0.000300 \\
+648 & Llama-3B · AgentGym & uncached & abort & seqcap n4 T10 & -0.001400 \\
+649 & Llama-3B · AgentGym & uncached & abort & seqcap n4 T12 & -0.001000 \\
+650 & Llama-3B · AgentGym & uncached & abort & seqcap n4 T6 & 0.000000 \\
+651 & Llama-3B · AgentGym & uncached & abort & seqcap n8 T12 & -0.003100 \\
+652 & Llama-3B · AgentGym & uncached & abort & seqcap n8 T16 & 0.000000 \\
+653 & Llama-3B · AgentGym & uncached & abort & cap T2 & 0.000000 \\
+654 & Llama-3B · AgentGym & uncached & cascade & plain n10 & 0.000000 \\
+655 & Llama-3B · AgentGym & uncached & cascade & plain n11 & 0.000000 \\
+656 & Llama-3B · AgentGym & uncached & cascade & plain n12 & 0.000000 \\
+657 & Llama-3B · AgentGym & uncached & cascade & plain n13 & 0.000000 \\
+658 & Llama-3B · AgentGym & uncached & cascade & plain n14 & 0.000000 \\
+659 & Llama-3B · AgentGym & uncached & cascade & plain n15 & 0.000000 \\
+660 & Llama-3B · AgentGym & uncached & cascade & plain n16 & 0.000000 \\
+661 & Llama-3B · AgentGym & uncached & cascade & plain n2 & 0.000000 \\
+662 & Llama-3B · AgentGym & uncached & cascade & plain n3 & 0.000000 \\
+663 & Llama-3B · AgentGym & uncached & cascade & plain n4 & 0.000000 \\
+664 & Llama-3B · AgentGym & uncached & cascade & plain n5 & 0.000000 \\
+665 & Llama-3B · AgentGym & uncached & cascade & plain n6 & 0.000000 \\
+666 & Llama-3B · AgentGym & uncached & cascade & plain n7 & 0.000000 \\
+667 & Llama-3B · AgentGym & uncached & cascade & plain n8 & 0.000000 \\
+668 & Llama-3B · AgentGym & uncached & cascade & plain n9 & 0.000000 \\
+669 & Llama-3B · AgentGym & uncached & cascade & cap T10 & -0.001100 \\
+670 & Llama-3B · AgentGym & uncached & cascade & cap T14 & -0.002000 \\
+671 & Llama-3B · AgentGym & uncached & cascade & cap T2 & 0.000000 \\
+672 & Llama-3B · AgentGym & uncached & cascade & cap T5 & 0.000000 \\
+673 & Llama-3B · AgentGym & uncached & cascade & cap T6 & 0.000000 \\
+674 & Llama-3B · AgentGym & uncached & cascade & cap T7 & -0.000300 \\
+675 & Llama-3B · AgentGym & uncached & cascade_restart & seq n13 & 0.000000 \\
+676 & Llama-3B · AgentGym & uncached & cascade_restart & seq n15 & 0.000000 \\
+677 & Llama-3B · AgentGym & uncached & cascade_restart & seq n16 & 0.000000 \\
+678 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n1 T4 & 0.000000 \\
+679 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n1 T6 & -0.028000 \\
+680 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n2 T6 & -0.000300 \\
+681 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n4 T10 & -0.001400 \\
+682 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n4 T12 & -0.001000 \\
+683 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n4 T6 & 0.000000 \\
+684 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n8 T12 & -0.003100 \\
+685 & Llama-3B · AgentGym & uncached & cascade_restart & seqcap n8 T16 & 0.000000 \\
+686 & Llama-3B · AgentGym & uncached & cascade_restart & cap T2 & 0.000000 \\
+687 & Llama-3B · AgentGym & generated & prune & plain n11 & 0.000000 \\
+688 & Llama-3B · AgentGym & generated & prune & plain n12 & 0.000000 \\
+689 & Llama-3B · AgentGym & generated & prune & plain n13 & 0.000000 \\
+690 & Llama-3B · AgentGym & generated & prune & plain n14 & 0.000000 \\
+691 & Llama-3B · AgentGym & generated & prune & plain n15 & 0.000000 \\
+692 & Llama-3B · AgentGym & generated & prune & plain n16 & 0.000000 \\
+693 & Llama-3B · AgentGym & generated & prune & plaincap n1 T4 & 0.000000 \\
+694 & Llama-3B · AgentGym & generated & prune & plaincap n1 T6 & -0.011500 \\
+695 & Llama-3B · AgentGym & generated & prune & plaincap n2 T10 & -0.004400 \\
+696 & Llama-3B · AgentGym & generated & prune & plaincap n2 T12 & -0.006200 \\
+697 & Llama-3B · AgentGym & generated & prune & plaincap n2 T6 & 0.000000 \\
+698 & Llama-3B · AgentGym & generated & prune & plaincap n2 T8 & 0.000000 \\
+699 & Llama-3B · AgentGym & generated & prune & plaincap n4 T10 & -0.000900 \\
+700 & Llama-3B · AgentGym & generated & prune & plaincap n4 T12 & 0.000000 \\
+701 & Llama-3B · AgentGym & generated & prune & plaincap n4 T16 & 0.000000 \\
+702 & Llama-3B · AgentGym & generated & prune & plaincap n8 T16 & 0.000000 \\
+703 & Llama-3B · AgentGym & generated & abort & seq n13 & 0.000000 \\
+704 & Llama-3B · AgentGym & generated & abort & seq n15 & 0.000000 \\
+705 & Llama-3B · AgentGym & generated & abort & seq n16 & 0.000000 \\
+706 & Llama-3B · AgentGym & generated & abort & seqcap n1 T4 & 0.000000 \\
+707 & Llama-3B · AgentGym & generated & abort & seqcap n1 T6 & -0.020500 \\
+708 & Llama-3B · AgentGym & generated & abort & seqcap n1 T8 & -0.035500 \\
+709 & Llama-3B · AgentGym & generated & abort & seqcap n2 T6 & 0.000000 \\
+710 & Llama-3B · AgentGym & generated & abort & seqcap n2 T8 & -0.002000 \\
+711 & Llama-3B · AgentGym & generated & abort & seqcap n4 T10 & -0.001900 \\
+712 & Llama-3B · AgentGym & generated & abort & seqcap n4 T12 & 0.000000 \\
+713 & Llama-3B · AgentGym & generated & abort & seqcap n4 T6 & 0.000000 \\
+714 & Llama-3B · AgentGym & generated & abort & seqcap n8 T12 & -0.009100 \\
+715 & Llama-3B · AgentGym & generated & abort & seqcap n8 T16 & 0.000000 \\
+716 & Llama-3B · AgentGym & generated & abort & cap T2 & 0.000000 \\
+717 & Llama-3B · AgentGym & generated & cascade & plain n10 & 0.000000 \\
+718 & Llama-3B · AgentGym & generated & cascade & plain n11 & 0.000000 \\
+719 & Llama-3B · AgentGym & generated & cascade & plain n12 & 0.000000 \\
+720 & Llama-3B · AgentGym & generated & cascade & plain n13 & 0.000000 \\
+721 & Llama-3B · AgentGym & generated & cascade & plain n14 & 0.000000 \\
+722 & Llama-3B · AgentGym & generated & cascade & plain n15 & 0.000000 \\
+723 & Llama-3B · AgentGym & generated & cascade & plain n16 & 0.000000 \\
+724 & Llama-3B · AgentGym & generated & cascade & plain n2 & 0.000000 \\
+725 & Llama-3B · AgentGym & generated & cascade & plain n3 & 0.000000 \\
+726 & Llama-3B · AgentGym & generated & cascade & plain n4 & 0.000000 \\
+727 & Llama-3B · AgentGym & generated & cascade & plain n5 & 0.000000 \\
+728 & Llama-3B · AgentGym & generated & cascade & plain n6 & 0.000000 \\
+729 & Llama-3B · AgentGym & generated & cascade & plain n7 & 0.000000 \\
+730 & Llama-3B · AgentGym & generated & cascade & plain n8 & 0.000000 \\
+731 & Llama-3B · AgentGym & generated & cascade & plain n9 & 0.000000 \\
+732 & Llama-3B · AgentGym & generated & cascade & cap T10 & -0.001500 \\
+733 & Llama-3B · AgentGym & generated & cascade & cap T14 & -0.001300 \\
+734 & Llama-3B · AgentGym & generated & cascade & cap T2 & 0.000000 \\
+735 & Llama-3B · AgentGym & generated & cascade & cap T5 & 0.000000 \\
+736 & Llama-3B · AgentGym & generated & cascade & cap T6 & -0.000500 \\
+737 & Llama-3B · AgentGym & generated & cascade & cap T7 & -0.000800 \\
+738 & Llama-3B · AgentGym & generated & cascade_restart & seq n13 & 0.000000 \\
+739 & Llama-3B · AgentGym & generated & cascade_restart & seq n15 & 0.000000 \\
+740 & Llama-3B · AgentGym & generated & cascade_restart & seq n16 & 0.000000 \\
+741 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n1 T4 & 0.000000 \\
+742 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n1 T6 & -0.020500 \\
+743 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n1 T8 & -0.035500 \\
+744 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n2 T6 & 0.000000 \\
+745 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n2 T8 & -0.002000 \\
+746 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n4 T10 & -0.001900 \\
+747 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n4 T12 & 0.000000 \\
+748 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n4 T6 & 0.000000 \\
+749 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n8 T12 & -0.009100 \\
+750 & Llama-3B · AgentGym & generated & cascade_restart & seqcap n8 T16 & 0.000000 \\
+751 & Llama-3B · AgentGym & generated & cascade_restart & cap T2 & 0.000000 \\
+\bottomrule
+\end{tabular}
